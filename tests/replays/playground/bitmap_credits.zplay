@@ -1,3 +1,27 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:37432e6e90a81050903a09a9b4ee57757e352af6566a00417d50d50a94ac05db
-size 656
+M debug true
+M frames 0
+M length 9
+M qst playground.qst
+M qst_hash D54FAAA151B3E992E57289BB621ACFA4
+M qst_modified true
+M script_trace true
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 11
+M sync_rng true
+M test_mode true
+M time_created Sat Mar 30 16:31:23 2024
+M time_updated Wed Feb 26 23:09:41 2025
+M uuid 198d642e-bf0d-453b-9e35-e97f5aed00e8
+M version latest
+M zc_version_created 3.0.0-prerelease.44+2024-03-12.local
+M zc_version_updated 3.0.0-prerelease.91+2025-02-21.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1673604305
+R 0 2 257 1972132457
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=11
+C 0 h 80 50
+C 0 g EvA

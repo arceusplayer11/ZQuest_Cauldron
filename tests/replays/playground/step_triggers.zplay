@@ -1,3 +1,2205 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:379dbae0e3e5a9cc85edf928bea6603d5b036d7d827bfb2a5773e5b056ab1d31
-size 30281
+M author Majora
+M debug true
+M frames 1201
+M length 2187
+M qst playground.qst
+M qst_hash D54FAAA151B3E992E57289BB621ACFA4
+M qst_modified true
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 20
+M sync_rng true
+M test_mode true
+M time_created Fri Jul 28 11:55:31 2023
+M time_updated Wed Feb 26 23:09:33 2025
+M uuid e1753a41-ad84-42fd-a3c8-59604f40ad72
+M version latest
+M zc_version_created nightly-2023-07-27
+M zc_version_updated 3.0.0-prerelease.91+2025-02-21.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1690570531
+R 0 2 257 1989098683
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=20
+C 0 h 18 18
+C 0 g B~{
+C 1 g FE}
+C 2 g E9O
+C 3 g HdT
+C 4 g CW7
+C 5 g Dj.
+C 6 g yS
+C 7 g HU/
+C 8 g HH^
+C 9 g B(X
+C 10 g 1l
+C 11 g CFT
+C 12 g Bis
+C 13 g ED~
+C 14 g DQk
+C 15 g Fi(
+C 16 g 1"
+C 17 g FDp
+C 18 g Cc]
+C 19 g ByN
+C 20 g w[
+C 21 g F*^
+C 22 g E91
+C 23 g ERS
+C 24 g CKX
+C 25 g H/.
+C 26 g Bxl
+C 27 g Cc+
+C 28 g C;
+C 29 g D~$
+C 30 g C0;
+C 31 g D.3
+C 32 g BBl
+C 33 g t}
+C 34 g QA
+C 35 g E"q
+C 36 g FeC
+C 37 g Hk4
+C 38 g GS|
+C 39 g G>^
+C 40 g DO6
+C 41 g F{)
+C 42 g gU
+C 43 g ?h
+C 44 g Btx
+C 45 g E_?
+C 46 g ea
+C 47 g C"n
+C 48 g F[:
+C 49 g EY)
+C 50 g Co3
+C 51 g CH>
+C 52 g BFR
+C 53 g +&
+C 54 g D26
+C 55 g Fd#
+C 56 g qd
+C 57 g GE3
+C 58 g HIy
+C 59 g COD
+C 60 g E.d
+C 61 g #o
+C 62 g CsS
+C 63 g HdI
+C 64 g G>h
+C 65 g bW
+C 66 g FZ]
+C 107 h 18 1a
+C 107 g D%h
+D 107 Down
+C 108 h 18 1b
+C 108 g Gn?
+C 109 h 18 1d
+C 109 g E:9
+C 110 h 18 1e
+C 110 g Dbx
+U 111 Down
+C 140 h 1a 1e
+C 140 g E5T
+D 140 Right
+C 141 h 1b 1e
+C 141 g FS9
+C 142 h 1d 1e
+C 142 g FQ"
+C 143 h 1e 1e
+C 143 g BRG
+C 144 h 20 1e
+C 144 g FX]
+C 145 h 21 1e
+C 145 g FxY
+C 146 sfx Floor Crumbling
+C 146 h 23 1e
+C 146 g Dq#
+C 147 h 24 1e
+C 147 g B4j
+C 148 h 26 1e
+C 148 g Bz%
+C 149 h 27 1e
+C 149 g FWV
+C 150 h 29 1e
+C 150 g G?!
+C 151 h 2a 1e
+C 151 g B=]
+C 152 h 2c 1e
+C 152 g z3
+C 153 h 2d 1e
+C 153 g Bwq
+C 154 h 2f 1e
+C 154 g CaA
+C 155 h 30 1e
+C 155 g Ez|
+C 156 h 32 1e
+C 156 g Cyn
+C 157 sfx Floor Crumbling
+C 157 h 33 1e
+C 157 g Esg
+C 158 h 35 1e
+C 158 g GIf
+C 159 h 36 1e
+C 159 g Fu6
+C 160 h 38 1e
+C 160 g E,&
+C 161 h 39 1e
+C 161 g Heu
+C 162 h 3b 1e
+C 162 g Ec6
+C 163 h 3c 1e
+C 163 g 0#
+C 164 h 3e 1e
+C 164 g CR#
+C 165 h 3f 1e
+C 165 g FB:
+C 166 h 41 1e
+C 166 g CuB
+C 167 sfx Floor Crumbling
+C 167 h 42 1e
+C 167 g E?i
+C 168 h 44 1e
+C 168 g FN0
+C 169 h 45 1e
+C 169 g fC
+C 170 h 47 1e
+C 170 g G/I
+C 171 h 48 1e
+C 171 g DrS
+C 172 h 4a 1e
+C 172 g FD#
+C 173 h 4b 1e
+C 173 g HrU
+C 174 h 4d 1e
+C 174 g DcG
+C 175 h 4e 1e
+C 175 g ^e
+C 176 h 50 1e
+C 176 g DbF
+C 177 h 51 1e
+C 177 g F?0
+C 178 sfx Floor Crumbling
+C 178 h 53 1e
+C 178 g DU7
+C 179 h 54 1e
+C 179 g GbH
+C 180 h 56 1e
+C 180 g EBQ
+C 181 h 57 1e
+C 181 g B)[
+C 182 h 59 1e
+C 182 g EkW
+C 183 h 5a 1e
+C 183 g J9
+C 184 h 5c 1e
+C 184 g Gy6
+C 185 h 5d 1e
+C 185 g HZP
+C 186 h 5f 1e
+C 186 g F]Q
+C 187 h 60 1e
+C 187 g )}
+C 188 h 62 1e
+C 188 g Bo%
+C 189 sfx Floor Crumbling
+C 189 h 63 1e
+C 189 g Ef9
+C 190 h 65 1e
+C 190 g FHy
+C 191 h 66 1e
+C 191 g Brw
+C 192 h 68 1e
+C 192 g C,0
+C 193 h 69 1e
+C 193 g Fe#
+C 194 h 6b 1e
+C 194 g D$r
+C 195 h 6c 1e
+C 195 g HYM
+C 196 h 6e 1e
+C 196 g E>;
+C 197 h 6f 1e
+C 197 g ET7
+C 198 h 71 1e
+C 198 g Gd9
+C 199 sfx Floor Crumbling
+C 199 h 72 1e
+C 199 g Gxu
+C 200 h 74 1e
+C 200 g HZ/
+C 201 h 75 1e
+C 201 g Gl2
+C 202 h 77 1e
+C 202 g FJp
+C 203 h 78 1e
+C 203 g EPN
+C 204 h 7a 1e
+C 204 g C^E
+C 205 h 7b 1e
+C 205 g F~e
+C 206 h 7d 1e
+C 206 g E;H
+C 207 h 7e 1e
+C 207 g BE^
+C 208 h 80 1e
+C 208 g Eh&
+C 209 h 81 1e
+C 209 g =#
+C 210 sfx Floor Crumbling
+C 210 h 83 1e
+C 210 g HaG
+C 211 h 84 1e
+C 211 g Cp1
+C 212 h 86 1e
+C 212 g C/]
+C 213 h 87 1e
+C 213 g FsB
+C 214 h 89 1e
+C 214 g C@q
+C 215 h 8a 1e
+C 215 g DV_
+C 216 h 8c 1e
+C 216 g Bc$
+C 217 h 8d 1e
+C 217 g Rw
+C 218 h 8f 1e
+C 218 g C}b
+C 219 h 90 1e
+C 219 g B>Z
+C 220 h 92 1e
+C 220 g HXM
+C 221 sfx Floor Crumbling
+C 221 h 93 1e
+C 221 g CB5
+C 222 h 95 1e
+C 222 g G.)
+C 223 h 96 1e
+C 223 g B|9
+C 224 h 98 1e
+C 224 g Dn4
+C 225 h 99 1e
+C 225 g vF
+C 226 h 9b 1e
+C 226 g Ene
+C 227 h 9c 1e
+C 227 g F/x
+C 228 h 9e 1e
+C 228 g GjV
+C 229 h 9f 1e
+C 229 g D(M
+C 230 h a1 1e
+C 230 g BsH
+C 231 sfx Floor Crumbling
+C 231 h a2 1e
+C 231 g Cra
+C 232 h a4 1e
+C 232 g DMZ
+C 233 h a5 1e
+C 233 g HTZ
+C 234 h a7 1e
+C 234 g Gi/
+C 235 h a8 1e
+C 235 g Fm_
+C 236 h aa 1e
+C 236 g H&_
+C 237 h ab 1e
+C 237 g BI4
+C 238 h ad 1e
+C 238 g E8>
+C 239 h ae 1e
+C 239 g Fej
+C 240 h b0 1e
+C 240 g Bs"
+C 241 h b1 1e
+C 241 g EbN
+C 242 sfx Floor Crumbling
+C 242 h b3 1e
+C 242 g FHU
+C 243 h b4 1e
+C 243 g FK5
+C 244 h b6 1e
+C 244 g G#|
+C 245 h b7 1e
+C 245 g CG?
+C 246 h b9 1e
+C 246 g Fk"
+C 247 h ba 1e
+C 247 g SO
+C 248 h bc 1e
+C 248 g E`[
+C 249 h bd 1e
+C 249 g F@S
+C 250 h bf 1e
+C 250 g H>d
+C 251 h c0 1e
+C 251 g HAq
+C 252 h c2 1e
+C 252 g B*}
+C 253 sfx Floor Crumbling
+C 253 h c3 1e
+C 253 g GqG
+C 254 h c5 1e
+C 254 g CRc
+C 255 h c6 1e
+C 255 g FXi
+C 256 h c8 1e
+C 256 g E4Z
+C 257 h c9 1e
+C 257 g G6k
+C 258 h cb 1e
+C 258 g DHs
+C 259 h cc 1e
+C 259 g Hzm
+C 260 h ce 1e
+C 260 g D1*
+C 261 h cf 1e
+C 261 g E<?
+C 262 h d1 1e
+C 262 g eD
+C 263 h d2 1e
+C 263 g FtA
+C 264 h d4 1e
+C 264 g Eb5
+U 265 Right
+C 280 h d4 20
+C 280 g |X
+D 280 Down
+C 281 h d4 21
+C 281 g B9I
+C 282 sfx Floor Crumbling
+C 282 h d4 23
+C 282 g CGj
+C 283 sfx Block Shatter
+C 283 h d4 24
+C 283 g GK4
+C 284 h d4 26
+C 284 g H,_
+C 285 h d4 27
+C 285 g DO.
+C 286 h d4 29
+C 286 g DLE
+C 287 h d4 2a
+C 287 g H0"
+C 288 h d4 2c
+C 288 g Dg;
+C 289 h d4 2d
+C 289 g .@
+C 290 h d4 2f
+C 290 g E_+
+C 291 h d4 30
+C 291 g HNK
+C 292 h d4 32
+C 292 g GYi
+C 293 sfx Floor Crumbling
+C 293 h d4 33
+C 293 g Cm6
+C 294 h d4 35
+C 294 g GSu
+C 295 h d4 36
+C 295 g I>
+C 296 h d4 38
+C 296 g Dbz
+C 297 h d4 39
+C 297 g F$0
+C 298 h d4 3b
+C 298 g B?m
+C 299 h d4 3c
+C 299 g `v
+C 300 h d4 3e
+C 300 g Dh<
+C 301 h d4 3f
+C 301 g G(^
+C 302 h d4 41
+C 302 g F$A
+C 303 sfx Floor Crumbling
+C 303 h d4 42
+C 303 g G:2
+C 304 h d4 44
+C 304 g BBP
+C 305 h d4 45
+C 305 g E8K
+C 306 h d4 47
+C 306 g cl
+C 307 h d4 48
+C 307 g HCF
+C 308 h d4 4a
+C 308 g CXk
+C 309 h d4 4b
+C 309 g B7v
+C 310 h d4 4d
+C 310 g F:Q
+C 311 h d4 4e
+C 311 g D7H
+C 312 h d4 50
+C 312 g jn
+C 313 h d4 51
+C 313 g GKz
+C 314 sfx Floor Crumbling
+C 314 h d4 53
+C 314 g y.
+C 315 h d4 54
+C 315 g C7b
+C 316 h d4 56
+C 316 g HzN
+C 317 h d4 57
+C 317 g GG"
+C 318 h d4 59
+C 318 g V2
+C 319 h d4 5a
+C 319 g ;8
+C 320 h d4 5c
+C 320 g DoN
+C 321 h d4 5d
+C 321 g V2
+C 322 h d4 5f
+C 322 g yE
+C 323 h d4 60
+C 323 g H+)
+C 324 h d4 62
+C 324 g Fi{
+C 325 sfx Floor Crumbling
+C 325 h d4 63
+C 325 g C"k
+C 326 h d4 65
+C 326 g E2F
+C 327 h d4 66
+C 327 g E>3
+C 328 h d4 68
+C 328 g Dk0
+C 329 h d4 69
+C 329 g D%*
+C 330 h d4 6b
+C 330 g GKm
+C 331 h d4 6c
+C 331 g {h
+C 332 h d4 6e
+C 332 g BW1
+C 333 h d4 6f
+C 333 g Eb!
+C 334 h d4 71
+C 334 g #K
+C 335 h d2 72
+C 335 g DmR
+D 335 Left
+C 336 h d1 73
+C 336 g W(
+C 337 h d0 73
+C 337 g FzP
+U 337 Down
+C 338 h ce 73
+C 338 g B%N
+C 339 sfx Floor Crumbling
+C 339 sfx Floor Crumbling
+C 339 h cd 73
+C 339 g 19
+C 340 h cb 73
+C 340 g C?M
+C 341 h ca 73
+C 341 g FAC
+C 342 h c8 73
+C 342 g vI
+C 343 h c7 73
+C 343 g mp
+C 344 h c5 73
+C 344 g E)l
+C 345 h c4 73
+C 345 g _3
+C 346 h c2 73
+C 346 g G&h
+C 347 h c1 73
+C 347 g Ds@
+C 348 h bf 73
+C 348 g B@9
+C 349 sfx Floor Crumbling
+C 349 sfx Floor Crumbling
+C 349 h be 73
+C 349 g Ey!
+C 350 h bc 73
+C 350 g E5}
+C 351 h bb 73
+C 351 g GSn
+C 352 h b9 73
+C 352 g Cwx
+C 353 h b8 73
+C 353 g H2B
+C 354 h b6 73
+C 354 g DZ:
+C 355 h b5 73
+C 355 g Eee
+C 356 h b3 73
+C 356 g FrU
+C 357 h b2 73
+C 357 g EA1
+C 358 h b0 73
+C 358 g F]]
+C 359 h af 73
+C 359 g Eil
+C 360 sfx Floor Crumbling
+C 360 sfx Floor Crumbling
+C 360 h ad 73
+C 360 g F)3
+C 361 h ac 73
+C 361 g H,,
+C 362 h aa 73
+C 362 g H[{
+C 363 h a9 73
+C 363 g HQh
+C 364 h a7 73
+C 364 g BHG
+C 365 h a6 73
+C 365 g Gw:
+C 366 h a4 73
+C 366 g FFY
+C 367 h a3 73
+C 367 g BrN
+C 368 h a1 73
+C 368 g HNv
+C 369 h a0 73
+C 369 g GVj
+C 370 h 9e 73
+C 370 g G1c
+C 371 sfx Floor Crumbling
+C 371 sfx Floor Crumbling
+C 371 h 9d 73
+C 371 g F$u
+C 372 h 9b 73
+C 372 g H3,
+C 373 h 9a 73
+C 373 g G!q
+C 374 h 98 73
+C 374 g DKQ
+C 375 h 97 73
+C 375 g ,&
+C 376 h 95 73
+C 376 g HID
+C 377 h 94 73
+C 377 g HCv
+C 378 h 92 73
+C 378 g I(
+C 379 h 91 73
+C 379 g F^Z
+C 380 h 8f 73
+C 380 g +9
+C 381 sfx Floor Crumbling
+C 381 sfx Floor Crumbling
+C 381 h 8e 73
+C 381 g F;:
+C 382 h 8c 73
+C 382 g D.I
+C 383 h 8b 73
+C 383 g BcC
+C 384 h 89 73
+C 384 g F7$
+C 385 h 88 73
+C 385 g B(0
+C 386 h 86 73
+C 386 g D~m
+C 387 h 85 73
+C 387 g Gs^
+C 388 h 83 73
+C 388 g GLa
+C 389 h 82 72
+C 389 g B[+
+D 389 Up
+C 390 h 81 71
+C 390 g H7v
+C 391 h 80 6f
+C 391 g E4n
+C 392 h 7f 6e
+C 392 g EbW
+C 393 sfx Floor Crumbling
+C 393 h 7e 6d
+C 393 g E<U
+C 394 h 7d 6c
+C 394 g F?4
+C 395 h 7c 6c
+C 395 g X8
+U 395 Up
+C 396 h 7a 6c
+C 396 g Ca^
+C 397 h 79 6c
+C 397 g GH$
+C 398 h 77 6c
+C 398 g G<O
+C 399 h 76 6c
+C 399 g BsN
+C 400 h 74 6c
+C 400 g HeB
+C 401 h 73 6c
+C 401 g 3.
+C 402 h 71 6c
+C 402 g :z
+C 403 h 70 6c
+C 403 g B4]
+C 404 h 6e 6c
+C 404 g C8_
+C 405 sfx Floor Crumbling
+C 405 h 6d 6c
+C 405 g ENr
+C 406 h 6b 6c
+C 406 g BkQ
+C 407 h 6a 6c
+C 407 g ;h
+C 408 h 68 6c
+C 408 g F3I
+C 409 h 67 6c
+C 409 g Cg&
+C 410 h 65 6c
+C 410 g G{b
+C 411 h 64 6c
+C 411 g FS@
+C 412 h 62 6c
+C 412 g C<b
+C 413 h 61 6c
+C 413 g Y4
+C 414 h 5f 6c
+C 414 g H)"
+C 415 sfx Floor Crumbling
+C 415 h 5e 6c
+C 415 g E]F
+C 416 h 5c 6c
+C 416 g E&A
+C 417 h 5b 6c
+C 417 g EZN
+C 418 h 59 6c
+C 418 g F!i
+C 419 h 58 6c
+C 419 g C6r
+C 420 h 56 6c
+C 420 g Hql
+C 421 h 55 6c
+C 421 g E6R
+C 422 h 53 6c
+C 422 g Cf5
+C 423 h 52 6c
+C 423 g ECs
+C 424 h 50 6c
+C 424 g E`j
+C 425 h 4f 6c
+C 425 g C9
+C 426 sfx Floor Crumbling
+C 426 h 4d 6c
+C 426 g GyN
+C 427 h 4c 6c
+C 427 g ERd
+C 428 h 4a 6c
+C 428 g Cb"
+C 429 h 49 6c
+C 429 g Er&
+C 430 h 47 6c
+C 430 g DsT
+C 431 h 46 6c
+C 431 g BFy
+C 432 h 44 6c
+C 432 g Hqm
+C 433 h 43 6c
+C 433 g Dq.
+C 434 h 41 6c
+C 434 g F#:
+C 435 h 40 6c
+C 435 g B]&
+C 436 h 3e 6c
+C 436 g E6K
+C 437 sfx Floor Crumbling
+C 437 h 3d 6c
+C 437 g C5l
+C 438 h 3b 6c
+C 438 g =y
+C 439 h 3a 6c
+C 439 g F,v
+C 440 h 38 6c
+C 440 g DxH
+C 441 h 37 6c
+C 441 g Dl)
+C 442 h 35 6b
+C 442 g B~,
+D 442 Up
+C 443 h 34 6a
+C 443 g HrT
+C 444 h 33 69
+C 444 g HUp
+C 445 h 32 68
+C 445 g BAt
+C 446 h 31 67
+C 446 g Gu[
+C 447 sfx Floor Crumbling
+C 447 sfx Floor Crumbling
+C 447 h 30 66
+C 447 g +(
+C 448 h 2f 65
+C 448 g Gm5
+C 449 sfx Floor Crumbling
+C 449 sfx Floor Crumbling
+C 449 h 2e 64
+C 449 g HPI
+C 450 h 2d 63
+C 450 g DUG
+C 451 h 2c 62
+C 451 g GlG
+C 452 h 2b 61
+C 452 g E4T
+C 453 h 2a 60
+C 453 g EMy
+C 454 h 29 5e
+C 454 g F)x
+C 455 h 29 5d
+C 455 g Df.
+U 455 Left
+C 456 h 29 5b
+C 456 g E@R
+C 457 h 29 5a
+C 457 g C,}
+C 458 h 29 58
+C 458 g F~>
+C 459 h 29 57
+C 459 g H%T
+C 460 sfx Floor Crumbling
+C 460 sfx Floor Crumbling
+C 460 h 29 55
+C 460 g HKe
+C 461 h 2a 54
+C 461 g H%a
+D 461 Right
+C 462 h 2b 53
+C 462 g H2}
+C 463 h 2c 53
+C 463 g E6T
+U 463 Up
+C 464 h 2e 53
+C 464 g F`y
+C 465 h 2f 53
+C 465 g C&p
+C 466 h 31 53
+C 466 g G);
+C 467 sfx Floor Crumbling
+C 467 h 32 53
+C 467 g G5&
+C 468 h 34 53
+C 468 g Gj)
+C 469 h 35 53
+C 469 g Exd
+C 470 h 37 53
+C 470 g r`
+C 471 h 38 53
+C 471 g EXi
+C 472 h 3a 53
+C 472 g D[M
+C 473 h 3b 53
+C 473 g eq
+C 474 h 3d 53
+C 474 g E~>
+C 475 h 3e 53
+C 475 g HR(
+C 476 h 40 53
+C 476 g Ew,
+C 477 sfx Block Shatter
+C 477 h 41 53
+C 477 g BEs
+C 478 sfx Floor Crumbling
+C 478 sfx Floor Crumbling
+C 478 h 43 53
+C 478 g HiE
+C 479 h 44 53
+C 479 g HDS
+C 480 h 46 53
+C 480 g D#W
+C 481 h 47 53
+C 481 g B?&
+C 482 h 49 53
+C 482 g H9t
+C 483 h 4a 53
+C 483 g E@n
+C 484 h 4c 53
+C 484 g D[r
+C 485 h 4d 53
+C 485 g Gjv
+C 486 h 4f 53
+C 486 g GO<
+C 487 h 50 53
+C 487 g H[{
+C 488 h 52 53
+C 488 g DEo
+C 489 sfx Floor Crumbling
+C 489 sfx Floor Crumbling
+C 489 h 53 53
+C 489 g B}Y
+C 490 h 55 53
+C 490 g ?c
+C 491 h 56 53
+C 491 g B~6
+C 492 h 58 53
+C 492 g C#l
+C 493 h 59 53
+C 493 g 7J
+C 494 h 5b 53
+C 494 g C([
+C 495 h 5c 53
+C 495 g F.=
+C 496 h 5e 53
+C 496 g ELU
+C 497 h 5f 53
+C 497 g G<v
+C 498 h 61 53
+C 498 g H%A
+C 499 sfx Floor Crumbling
+C 499 h 62 53
+C 499 g >u
+C 500 h 64 53
+C 500 g Fk&
+C 501 h 65 53
+C 501 g B}X
+C 502 h 67 53
+C 502 g 2y
+C 503 h 68 53
+C 503 g E#n
+C 504 h 6a 53
+C 504 g Gx(
+C 505 h 6b 53
+C 505 g G$~
+C 506 h 6d 53
+C 506 g GpE
+C 507 h 6e 53
+C 507 g H.0
+C 508 h 70 53
+C 508 g GK@
+C 509 h 71 53
+C 509 g FED
+C 510 sfx Floor Crumbling
+C 510 h 73 53
+C 510 g FoS
+C 511 h 74 53
+C 511 g Df%
+C 512 h 76 53
+C 512 g D^E
+C 513 h 77 53
+C 513 g E3i
+C 514 h 79 53
+C 514 g Cy/
+C 515 h 7a 53
+C 515 g Chv
+C 516 h 7c 53
+C 516 g Dq;
+C 517 h 7d 53
+C 517 g E!4
+C 518 h 7f 53
+C 518 g GdQ
+C 519 h 80 53
+C 519 g Huh
+C 520 h 82 53
+C 520 g E;5
+C 521 sfx Floor Crumbling
+C 521 sfx Floor Crumbling
+C 521 h 83 53
+C 521 g GzI
+C 522 h 85 53
+C 522 g HJ$
+C 523 h 86 53
+C 523 g Hgv
+C 524 h 88 53
+C 524 g Gi:
+C 525 h 89 53
+C 525 g mO
+C 526 h 8b 53
+C 526 g B!r
+C 527 h 8c 53
+C 527 g ?c
+C 528 h 8e 53
+C 528 g F1w
+C 529 h 8f 53
+C 529 g Bd>
+C 530 h 91 53
+C 530 g Re
+C 531 sfx Floor Crumbling
+C 531 sfx Floor Crumbling
+C 531 h 92 53
+C 531 g +X
+C 532 h 94 53
+C 532 g Bg!
+C 533 h 95 53
+C 533 g E+R
+C 534 h 97 53
+C 534 g DxZ
+C 535 h 98 53
+C 535 g B3d
+C 536 h 9a 53
+C 536 g BSr
+C 537 h 9b 53
+C 537 g G;R
+C 538 h 9d 53
+C 538 g D$S
+C 539 h 9e 53
+C 539 g GVJ
+C 540 h a0 53
+C 540 g z0
+C 541 h a1 53
+C 541 g F*R
+C 542 sfx Floor Crumbling
+C 542 sfx Floor Crumbling
+C 542 h a3 53
+C 542 g CZ!
+C 543 h a4 53
+C 543 g F}q
+C 544 h a6 53
+C 544 g FU{
+C 545 h a7 53
+C 545 g E<>
+C 546 h a9 53
+C 546 g Cpo
+C 547 h aa 53
+C 547 g H>J
+C 548 h ac 53
+C 548 g G+^
+C 549 h ad 53
+C 549 g FTM
+C 550 h af 53
+C 550 g F[1
+C 551 h b0 53
+C 551 g G^k
+C 552 h b2 53
+C 552 g DTh
+C 553 sfx Floor Crumbling
+C 553 sfx Floor Crumbling
+C 553 h b3 53
+C 553 g H%B
+C 554 h b5 53
+C 554 g F;k
+C 555 h b6 53
+C 555 g sp
+C 556 h b8 53
+C 556 g CZD
+C 557 h b9 53
+C 557 g CBf
+C 558 h ba 52
+C 558 g EJ`
+D 558 Up
+C 559 h bb 51
+C 559 g G)[
+C 560 h bd 50
+C 560 g Exu
+C 561 h be 4f
+C 561 g F43
+C 562 h bf 4e
+C 562 g E3T
+C 563 h c0 4d
+C 563 g H*j
+C 564 h c0 4b
+C 564 g EU+
+U 564 Right
+C 565 h c0 4a
+C 565 g DTW
+C 566 h c0 48
+C 566 g Gsb
+C 567 h c0 47
+C 567 g BV
+C 568 sfx Floor Crumbling
+C 568 h c0 45
+C 568 g G#)
+C 569 h c0 44
+C 569 g Fvo
+C 570 h c0 42
+C 570 g $!
+C 571 h c0 41
+C 571 g c]
+C 572 h c0 3f
+C 572 g FS5
+C 573 h c0 3e
+C 573 g D!D
+C 574 h c0 3c
+C 574 g un
+C 575 h bf 3b
+C 575 g D8n
+D 575 Left
+C 576 sfx Floor Crumbling
+C 576 h be 3a
+C 576 g Byx
+C 577 h bd 39
+C 577 g DD.
+C 578 h bb 38
+C 578 g DgH
+C 579 h ba 37
+C 579 g HTc
+C 580 sfx Floor Crumbling
+C 580 sfx Floor Crumbling
+C 580 h b9 36
+C 580 g CHx
+C 581 h b8 35
+C 581 g H+}
+C 582 h b7 34
+C 582 g DA#
+C 583 h b6 33
+C 583 g HXQ
+C 584 h b5 32
+C 584 g FH[
+C 585 h b4 31
+C 585 g Cr&
+C 586 h b3 30
+C 586 g E36
+C 587 h b2 2f
+C 587 g Gg8
+C 588 h b1 2e
+C 588 g ~[
+C 589 h b0 2d
+C 589 g BF`
+C 590 h af 2c
+C 590 g G0%
+C 591 sfx Floor Crumbling
+C 591 h ae 2a
+C 591 g F|%
+C 592 h ad 29
+C 592 g C+j
+C 593 h ac 28
+C 593 g Et^
+C 594 h ab 27
+C 594 g G"6
+C 595 sfx Block Shatter
+C 595 sfx Block Shatter
+C 595 h a9 26
+C 595 g B/l
+C 596 h a8 25
+C 596 g Gij
+C 597 h a7 24
+C 597 g BSS
+C 598 h a6 23
+C 598 g GfC
+C 599 h a5 22
+C 599 g Djp
+C 600 h a4 21
+C 600 g D0h
+C 601 h a3 20
+C 601 g F0`
+C 602 h a2 1f
+C 602 g E@f
+C 603 h a1 1e
+C 603 g CvE
+C 604 h a0 1d
+C 604 g D%k
+C 605 h 9f 1c
+C 605 g Cb,
+C 606 sfx Block Shatter
+C 606 h 9e 1b
+C 606 g Dmg
+C 607 h 9c 1b
+C 607 g CtR
+U 607 Up
+C 608 h 9b 1b
+C 608 g HS3
+C 609 h 99 1b
+C 609 g B*X
+C 610 h 98 1b
+C 610 g GdA
+C 611 h 96 1b
+C 611 g F8{
+C 612 h 95 1b
+C 612 g Cvu
+C 613 h 93 1b
+C 613 g C`|
+C 614 h 92 1b
+C 614 g HD@
+C 615 h 90 1b
+C 615 g DA(
+C 616 h 8f 1b
+C 616 g Cgp
+C 617 sfx Block Shatter
+C 617 h 8d 1b
+C 617 g Yf
+C 618 h 8c 1b
+C 618 g D$k
+C 619 h 8a 1b
+C 619 g B4u
+C 620 h 89 1b
+C 620 g Hw?
+C 621 h 87 1b
+C 621 g D!a
+C 622 h 86 1b
+C 622 g Br>
+C 623 h 84 1b
+C 623 g &]
+C 624 h 83 1b
+C 624 g ED4
+C 625 h 81 1b
+C 625 g Ho0
+C 626 h 80 1b
+C 626 g ps
+C 627 h 7e 1b
+C 627 g B8o
+C 628 sfx Block Shatter
+C 628 h 7d 1b
+C 628 g C{q
+C 629 h 7b 1b
+C 629 g D9[
+C 630 h 7a 1b
+C 630 g Bu/
+C 631 h 78 1b
+C 631 g pG
+C 632 h 77 1b
+C 632 g EGw
+C 633 h 75 1b
+C 633 g FGj
+C 634 h 74 1b
+C 634 g Fri
+C 635 h 72 1b
+C 635 g Diz
+C 636 h 71 1b
+C 636 g FrG
+C 637 h 6f 1b
+C 637 g CDL
+C 638 sfx Block Shatter
+C 638 h 6e 1b
+C 638 g CG/
+C 639 h 6c 1b
+C 639 g F}k
+C 640 h 6b 1b
+C 640 g Gde
+C 641 h 69 1b
+C 641 g Ho}
+C 642 h 68 1b
+C 642 g F$W
+C 643 h 66 1b
+C 643 g H$r
+C 644 h 65 1b
+C 644 g FU:
+C 645 h 63 1b
+C 645 g F([
+C 646 h 62 1b
+C 646 g B=!
+C 647 h 60 1b
+C 647 g Xm
+C 648 h 5f 1b
+C 648 g FkT
+C 649 sfx Block Shatter
+C 649 h 5d 1b
+C 649 g FMM
+C 650 h 5c 1b
+C 650 g Dp*
+C 651 h 5a 1b
+C 651 g F2d
+C 652 h 59 1b
+C 652 g F{5
+C 653 h 57 1b
+C 653 g K7
+C 654 h 56 1b
+C 654 g CZh
+C 655 h 54 1b
+C 655 g f;
+C 656 h 53 1b
+C 656 g DOV
+C 657 h 51 1b
+C 657 g GSe
+C 658 h 50 1b
+C 658 g Frh
+C 659 h 4e 1b
+C 659 g GLh
+C 660 sfx Block Shatter
+C 660 h 4d 1b
+C 660 g G}X
+C 661 h 4b 1b
+C 661 g 2F
+C 662 h 4a 1b
+C 662 g uE
+C 663 h 48 1b
+C 663 g DWS
+C 664 h 47 1b
+C 664 g Cdx
+C 665 h 45 1b
+C 665 g G/C
+C 666 h 44 1c
+C 666 g D>X
+D 666 Down
+C 667 h 43 1d
+C 667 g CcP
+C 668 h 42 1e
+C 668 g Bq7
+C 669 h 41 1f
+C 669 g F`l
+C 670 h 40 20
+C 670 g G_8
+C 671 h 3f 21
+C 671 g F.l
+C 672 sfx Block Shatter
+C 672 sfx Floor Crumbling
+C 672 sfx Floor Crumbling
+C 672 h 3e 22
+C 672 g eE
+C 673 h 3d 23
+C 673 g E/u
+C 674 h 3c 24
+C 674 g CzF
+C 675 h 3b 25
+C 675 g FI>
+C 676 h 3a 26
+C 676 g CQ[
+C 677 h 39 27
+C 677 g f$
+C 678 h 37 28
+C 678 g G/~
+C 679 h 36 29
+C 679 g D1f
+C 680 h 35 2a
+C 680 g HSN
+C 681 h 34 2c
+C 681 g BLQ
+C 682 h 33 2d
+C 682 g G>M
+C 683 h 32 2e
+C 683 g C>z
+C 684 h 31 2f
+C 684 g 7^
+C 685 h 30 30
+C 685 g GYg
+C 686 h 2f 31
+C 686 g H6)
+C 687 sfx Floor Crumbling
+C 687 sfx Floor Crumbling
+C 687 sfx Floor Crumbling
+C 687 h 2e 32
+C 687 g Dgx
+C 688 h 2d 33
+C 688 g DF8
+C 689 h 2c 34
+C 689 g Ds:
+C 690 h 2b 35
+C 690 g Bb>
+C 691 h 2a 36
+C 691 g DYR
+C 692 h 29 37
+C 692 g Cuk
+C 693 h 28 38
+C 693 g Di5
+C 694 h 27 39
+C 694 g G2R
+C 695 h 25 3a
+C 695 g GS;
+C 696 h 24 3b
+C 696 g Fcp
+C 697 h 23 3c
+C 697 g C%H
+C 698 h 22 3e
+C 698 g CM]
+C 699 h 22 3f
+C 699 g 4@
+U 699 Left
+C 700 h 22 41
+C 700 g GW8
+C 701 sfx Block Shatter
+C 701 sfx Block Shatter
+C 701 h 22 42
+C 701 g H(5
+C 702 h 22 44
+C 702 g C9v
+C 703 h 22 45
+C 703 g $@
+C 704 h 22 47
+C 704 g Hvo
+C 705 h 22 48
+C 705 g FHk
+C 706 h 22 4a
+C 706 g BCQ
+C 707 h 22 4b
+C 707 g Hk5
+C 708 h 22 4d
+C 708 g C$t
+C 709 h 22 4e
+C 709 g Fdb
+C 710 h 22 50
+C 710 g BGi
+C 711 h 22 51
+C 711 g Fmv
+C 712 sfx Block Shatter
+C 712 sfx Block Shatter
+C 712 h 22 53
+C 712 g CH@
+C 713 h 22 54
+C 713 g GV1
+C 714 h 22 56
+C 714 g B*y
+C 715 h 22 57
+C 715 g Gh#
+C 716 h 22 59
+C 716 g GeZ
+C 717 h 22 5a
+C 717 g F,(
+C 718 h 22 5c
+C 718 g Ccs
+C 719 h 22 5d
+C 719 g C<`
+C 720 h 22 5f
+C 720 g F[Q
+C 721 h 22 60
+C 721 g EC$
+C 722 h 22 62
+C 722 g D.m
+C 723 sfx Block Shatter
+C 723 sfx Block Shatter
+C 723 h 22 63
+C 723 g HwW
+C 724 h 22 65
+C 724 g FL}
+C 725 h 22 66
+C 725 g CgL
+C 726 h 22 68
+C 726 g j6
+C 727 h 22 69
+C 727 g Fs+
+C 728 h 22 6b
+C 728 g C[;
+C 729 h 22 6c
+C 729 g CL`
+C 730 h 22 6e
+C 730 g G^(
+C 731 h 22 6f
+C 731 g E9e
+C 732 h 22 71
+C 732 g FrQ
+C 733 sfx Floor Crumbling
+C 733 sfx Floor Crumbling
+C 733 h 22 72
+C 733 g CR.
+C 734 h 22 74
+C 734 g Ex`
+C 735 h 22 75
+C 735 g HYU
+C 736 h 22 77
+C 736 g G:v
+C 737 h 22 78
+C 737 g D=F
+C 738 h 23 79
+C 738 g H0w
+D 738 Right
+C 739 h 24 7a
+C 739 g G!o
+C 740 h 25 7b
+C 740 g D4P
+C 741 h 27 7b
+C 741 g HBM
+U 741 Down
+C 742 h 28 7b
+C 742 g DeL
+C 743 h 2a 7b
+C 743 g C9#
+C 744 h 2b 7b
+C 744 g EKp
+C 745 h 2d 7b
+C 745 g E3%
+C 746 h 2e 7b
+C 746 g BpQ
+C 747 h 30 7b
+C 747 g GLQ
+C 748 h 31 7b
+C 748 g C27
+C 749 sfx Floor Crumbling
+C 749 h 33 7b
+C 749 g Gyv
+C 750 h 34 7b
+C 750 g FVT
+C 751 h 36 7b
+C 751 g DNn
+C 752 h 37 7b
+C 752 g H[S
+C 753 h 39 7b
+C 753 g CGU
+C 754 h 3a 7b
+C 754 g Cgv
+C 755 h 3c 7b
+C 755 g ,R
+C 756 h 3d 7b
+C 756 g GyW
+C 757 h 3f 7b
+C 757 g D9j
+C 758 h 40 7b
+C 758 g Bw5
+C 759 h 42 7b
+C 759 g EKW
+C 760 sfx Floor Crumbling
+C 760 h 43 7b
+C 760 g HCv
+C 761 h 45 7b
+C 761 g HPR
+C 762 h 46 7b
+C 762 g DK&
+C 763 h 48 7b
+C 763 g C4A
+C 764 h 49 7b
+C 764 g CAm
+C 765 h 4b 7b
+C 765 g G;n
+C 766 h 4c 7b
+C 766 g ]%
+C 767 h 4e 7b
+C 767 g C1{
+C 768 h 4f 7b
+C 768 g GP]
+C 769 h 51 7b
+C 769 g F!%
+C 770 sfx Floor Crumbling
+C 770 h 52 7b
+C 770 g Bj+
+C 771 h 54 7b
+C 771 g Ir
+C 772 h 55 7b
+C 772 g C>d
+C 773 h 57 7b
+C 773 g B+y
+C 774 h 58 7b
+C 774 g DB4
+C 775 h 5a 7b
+C 775 g GOr
+C 776 h 5b 7b
+C 776 g Eou
+C 777 h 5d 7b
+C 777 g q}
+C 778 h 5e 7b
+C 778 g H5~
+C 779 h 60 7b
+C 779 g Hr3
+C 780 h 61 7b
+C 780 g B9P
+C 781 sfx Floor Crumbling
+C 781 h 63 7b
+C 781 g Cf~
+C 782 h 64 7b
+C 782 g HK6
+C 783 h 66 7b
+C 783 g F]T
+C 784 h 67 7b
+C 784 g CMg
+C 785 h 69 7b
+C 785 g G3q
+C 786 h 6a 7b
+C 786 g G0H
+C 787 h 6c 7b
+C 787 g E`q
+C 788 h 6d 7b
+C 788 g C`C
+C 789 h 6f 7b
+C 789 g B.4
+C 790 h 70 7b
+C 790 g Cds
+C 791 h 72 7b
+C 791 g DRM
+C 792 sfx Block Shatter
+C 792 h 73 7b
+C 792 g CpG
+C 793 h 75 7b
+C 793 g C:@
+C 794 h 76 7b
+C 794 g Fa>
+C 795 h 78 7b
+C 795 g Gl5
+C 796 h 79 7b
+C 796 g t}
+C 797 h 7b 7b
+C 797 g E"D
+C 798 h 7c 7a
+C 798 g C//
+D 798 Up
+C 799 h 7d 79
+C 799 g C!C
+C 800 h 7e 78
+C 800 g CT.
+C 801 h 7f 77
+C 801 g Eai
+C 802 sfx Block Shatter
+C 802 sfx Block Shatter
+C 802 h 80 76
+C 802 g 8a
+C 803 h 81 75
+C 803 g DDQ
+C 804 sfx Block Shatter
+C 804 sfx Block Shatter
+C 804 h 82 74
+C 804 g FFu
+C 805 h 83 73
+C 805 g FaV
+C 806 h 85 72
+C 806 g Eq9
+C 807 h 86 71
+C 807 g Es8
+C 808 h 87 70
+C 808 g Fyl
+C 809 h 88 6f
+C 809 g GmP
+C 810 h 89 6d
+C 810 g $M
+C 811 h 8a 6c
+C 811 g E)4
+C 812 h 8b 6b
+C 812 g D7I
+C 813 h 8c 6a
+C 813 g CiQ
+C 814 h 8d 69
+C 814 g DdN
+C 815 h 8e 68
+C 815 g Ebi
+C 816 h 8f 67
+C 816 g GZb
+C 817 sfx Block Shatter
+C 817 sfx Block Shatter
+C 817 h 90 66
+C 817 g G*H
+C 818 h 91 65
+C 818 g DeT
+C 819 sfx Block Shatter
+C 819 sfx Block Shatter
+C 819 h 92 64
+C 819 g G>X
+C 820 h 93 63
+C 820 g DKX
+C 821 h 94 62
+C 821 g CBK
+C 822 h 95 61
+C 822 g BAC
+C 823 h 97 60
+C 823 g BeU
+C 824 h 98 5f
+C 824 g D,F
+C 825 h 99 5e
+C 825 g D;j
+C 826 h 9a 5c
+C 826 g Fib
+C 827 h 9b 5b
+C 827 g E1z
+C 828 h 9c 5a
+C 828 g (^
+C 829 h 9d 59
+C 829 g F<^
+C 830 h 9e 58
+C 830 g ec
+C 831 h 9f 57
+C 831 g BAR
+C 832 sfx Block Shatter
+C 832 sfx Block Shatter
+C 832 h a0 56
+C 832 g B89
+C 833 h a2 56
+C 833 g BK)
+U 833 Up
+C 834 sfx Block Shatter
+C 834 sfx Block Shatter
+C 834 h a3 56
+C 834 g FXq
+C 835 h a5 56
+C 835 g E2~
+C 836 h a6 56
+C 836 g GG9
+C 837 h a8 56
+C 837 g F(.
+C 838 h a9 56
+C 838 g HL>
+C 839 h ab 56
+C 839 g Dx}
+C 840 h ac 56
+C 840 g C8!
+C 841 h ae 56
+C 841 g GMG
+C 842 h af 56
+C 842 g D3W
+C 843 h b1 56
+C 843 g EA)
+C 844 sfx Block Shatter
+C 844 sfx Block Shatter
+C 844 h b2 56
+C 844 g CEQ
+C 845 h b4 56
+C 845 g D0N
+C 846 h b5 56
+C 846 g BkF
+C 847 h b7 56
+C 847 g Fpl
+C 848 h b8 56
+C 848 g <)
+C 849 h ba 56
+C 849 g B?"
+C 850 h bb 56
+C 850 g C!A
+C 851 h bd 56
+C 851 g F$,
+C 852 h be 56
+C 852 g i{
+C 853 h c0 56
+C 853 g ?+
+C 854 h c1 56
+C 854 g CQg
+C 855 sfx Block Shatter
+C 855 sfx Block Shatter
+C 855 h c3 56
+C 855 g EN]
+C 856 h c4 56
+C 856 g Fa|
+C 857 h c6 56
+C 857 g E#e
+C 858 h c7 56
+C 858 g B{E
+C 859 h c9 56
+C 859 g Hf6
+C 860 h ca 56
+C 860 g C5h
+C 861 h cc 56
+C 861 g FEP
+C 862 h cd 56
+C 862 g D#N
+C 863 h cf 56
+C 863 g ,"
+C 864 h d0 56
+C 864 g D_Z
+C 865 h d2 56
+C 865 g Gy)
+C 866 h d3 56
+C 866 g DJv
+C 867 h d5 56
+C 867 g HUu
+C 868 h d6 56
+C 868 g EYy
+C 869 h d7 55
+C 869 g FiE
+D 869 Up
+C 870 h d8 54
+C 870 g DJx
+C 871 h d9 53
+C 871 g E9Y
+C 872 h da 52
+C 872 g F[(
+C 873 h db 51
+C 873 g DME
+C 874 h dc 50
+C 874 g Dvp
+C 875 h de 4f
+C 875 g rc
+C 876 h df 4e
+C 876 g B_e
+C 877 h e0 4d
+C 877 g EI,
+C 878 h e0 4c
+C 878 g B?;
+C 879 h e0 4a
+C 879 g H5z
+U 879 Right
+C 880 h e0 49
+C 880 g H1|
+C 881 h e0 47
+C 881 g v1
+C 882 h e0 46
+C 882 g Q6
+C 883 h e0 44
+C 883 g CTL
+C 884 h e0 43
+C 884 g FCz
+C 885 h e0 41
+C 885 g HH9
+C 886 h e0 40
+C 886 g B"!
+C 887 h e0 3e
+C 887 g GZ6
+C 888 h e0 3d
+C 888 g G>d
+C 889 h e0 3b
+C 889 g G6W
+C 890 h e0 3a
+C 890 g Fb*
+C 891 h e0 38
+C 891 g Hw7
+C 892 h e0 37
+C 892 g HO%
+C 893 h e0 35
+C 893 g DXm
+C 894 h e0 34
+C 894 g CbB
+C 895 h e0 32
+C 895 g G*=
+C 896 h e0 31
+C 896 g 2[
+C 897 h e0 2f
+C 897 g DuH
+C 898 h e0 2e
+C 898 g GK}
+C 899 h e0 2c
+C 899 g nk
+C 900 h e0 2b
+C 900 g BH.
+C 901 h e0 29
+C 901 g FNZ
+C 902 h e0 28
+C 902 g HzV
+C 903 h e0 26
+C 903 g C/}
+C 904 h e0 25
+C 904 g C}v
+C 905 h e0 23
+C 905 g EPy
+C 906 h e0 22
+C 906 g D6B
+C 907 h e0 20
+C 907 g BMy
+C 908 h e0 1f
+C 908 g Eau
+C 909 h e0 1d
+C 909 g C.i
+C 910 h e0 1c
+C 910 g Bh!
+C 911 h e0 1a
+C 911 g HXD
+C 912 h e0 19
+C 912 g vl
+C 913 h e0 17
+C 913 g EE%
+C 914 h e0 16
+C 914 g Gaz
+C 915 h e0 14
+C 915 g FPC
+C 916 h e0 13
+C 916 g E,i
+C 917 h e0 11
+C 917 g BgB
+C 918 h e0 10
+C 918 g FLn
+C 919 h e0 e
+C 919 g CH@
+C 920 h e0 d
+C 920 g HaM
+C 921 h e0 b
+C 921 g B7{
+C 922 h e0 a
+C 922 g Bhj
+C 923 h df 8
+C 923 g H9{
+D 923 Left
+C 924 h de 8
+C 924 g D0M
+C 925 h dd 8
+C 925 g D<8
+C 926 h dc 8
+C 926 g E5x
+C 927 h da 8
+C 927 g H/<
+U 927 Up
+C 928 h d9 8
+C 928 g BIz
+C 929 h d7 8
+C 929 g DNF
+C 930 h d6 8
+C 930 g EMr
+C 931 h d4 8
+C 931 g i.
+C 932 h d3 8
+C 932 g C_
+C 933 h d1 8
+C 933 g E7m
+C 934 h d0 8
+C 934 g C{J
+C 935 h ce 8
+C 935 g GtI
+C 936 h cd 8
+C 936 g GE.
+C 937 h cb 8
+C 937 g Ft5
+C 938 h ca 8
+C 938 g Ct_
+C 939 h c8 8
+C 939 g Hu[
+C 940 h c7 8
+C 940 g F<U
+C 941 h c5 8
+C 941 g Bg1
+C 942 h c4 8
+C 942 g z9
+C 943 h c2 8
+C 943 g F.)
+C 944 h c1 8
+C 944 g Ez&
+C 945 h bf 8
+C 945 g E.q
+C 946 h be 8
+C 946 g G2]
+C 947 h bc 8
+C 947 g )X
+C 948 h bb 9
+C 948 g GtF
+D 948 Down
+C 949 h ba a
+C 949 g Gx_
+C 950 h ba c
+C 950 g W{
+U 950 Left
+C 951 h ba d
+C 951 g COk
+C 952 h ba f
+C 952 g DR+
+C 953 h ba 10
+C 953 g W?
+C 954 h ba 12
+C 954 g <$
+C 955 sfx Block Shatter
+C 955 h ba 13
+C 955 g ERX
+C 956 h ba 15
+C 956 g EDS
+C 957 h ba 16
+C 957 g G(g
+C 958 h ba 18
+C 958 g Ec7
+C 959 h ba 19
+C 959 g H3g
+C 960 h ba 1b
+C 960 g FRr
+C 961 h ba 1c
+C 961 g G*l
+C 962 h ba 1e
+C 962 g DP?
+C 963 h ba 1f
+C 963 g "m
+C 964 h ba 21
+C 964 g F}}
+C 965 sfx Block Shatter
+C 965 sfx Block Shatter
+C 965 h ba 22
+C 965 g HYU
+C 966 h ba 24
+C 966 g EG^
+C 967 h ba 25
+C 967 g Hb
+C 968 h ba 27
+C 968 g G^r
+C 969 h ba 28
+C 969 g H5Y
+C 970 h ba 2a
+C 970 g jF
+C 971 h ba 2b
+C 971 g F4M
+C 972 h ba 2d
+C 972 g C"6
+C 973 h ba 2e
+C 973 g D}`
+C 974 h ba 30
+C 974 g 1?
+C 975 h ba 31
+C 975 g OF
+C 976 sfx Block Shatter
+C 976 sfx Block Shatter
+C 976 h b9 32
+C 976 g F28
+D 976 Left
+C 977 h b8 32
+C 977 g DM7
+U 977 Down
+C 978 h b6 32
+C 978 g 7|
+C 979 h b5 32
+C 979 g F@)
+C 980 h b3 32
+C 980 g FmV
+C 981 h b2 32
+C 981 g H/~
+C 982 h b0 32
+C 982 g w+
+C 983 h af 32
+C 983 g C%`
+C 984 sfx Block Shatter
+C 984 sfx Floor Crumbling
+C 984 h ad 32
+C 984 g DEi
+C 985 h ac 32
+C 985 g E}l
+C 986 h aa 32
+C 986 g BlW
+C 987 h a9 32
+C 987 g r_
+C 988 h a7 32
+C 988 g DVO
+C 989 h a6 32
+C 989 g F!{
+C 990 h a4 32
+C 990 g DJ_
+C 991 h a3 32
+C 991 g GL2
+C 992 h a1 32
+C 992 g G|.
+C 993 h a0 32
+C 993 g Gj;
+C 994 h 9e 32
+C 994 g C6W
+C 995 sfx Floor Crumbling
+C 995 sfx Floor Crumbling
+C 995 h 9d 32
+C 995 g F,v
+C 996 h 9b 32
+C 996 g D~!
+C 997 h 9a 32
+C 997 g E7U
+C 998 h 98 32
+C 998 g Dr^
+C 999 h 97 32
+C 999 g G]/
+C 1000 h 95 32
+C 1000 g EUH
+C 1001 h 94 32
+C 1001 g G3*
+C 1002 h 92 32
+C 1002 g DEc
+C 1003 h 91 32
+C 1003 g BYi
+C 1004 h 8f 32
+C 1004 g C3s
+C 1005 sfx Floor Crumbling
+C 1005 sfx Floor Crumbling
+C 1005 h 8e 32
+C 1005 g HS^
+C 1006 h 8c 32
+C 1006 g By8
+C 1007 h 8b 32
+C 1007 g G!V
+C 1008 h 89 32
+C 1008 g %}
+C 1009 h 88 32
+C 1009 g Fwb
+C 1010 h 86 32
+C 1010 g E^E
+C 1011 h 85 32
+C 1011 g G#G
+C 1012 h 83 32
+C 1012 g H.|
+C 1013 h 82 32
+C 1013 g $1
+C 1014 h 80 32
+C 1014 g Hy<
+C 1015 h 7f 32
+C 1015 g D`H
+C 1016 sfx Floor Crumbling
+C 1016 sfx Floor Crumbling
+C 1016 h 7d 32
+C 1016 g FO^
+C 1017 h 7c 32
+C 1017 g ta
+C 1018 h 7a 32
+C 1018 g B23
+C 1019 h 79 32
+C 1019 g D3C
+C 1020 h 77 32
+C 1020 g QS
+C 1021 h 76 32
+C 1021 g uV
+C 1022 h 74 32
+C 1022 g FY^
+C 1023 h 73 32
+C 1023 g E)M
+C 1024 h 71 32
+C 1024 g Gi|
+C 1025 h 70 32
+C 1025 g B;}
+C 1026 h 6e 32
+C 1026 g HQS
+C 1027 sfx Floor Crumbling
+C 1027 sfx Floor Crumbling
+C 1027 h 6d 32
+C 1027 g EoJ
+C 1028 h 6b 32
+C 1028 g F[(
+C 1029 h 6a 32
+C 1029 g C"Q
+C 1030 h 69 31
+C 1030 g EBp
+D 1030 Up
+C 1031 h 67 30
+C 1031 g FcR
+C 1032 h 66 2f
+C 1032 g EeO
+C 1033 h 65 2e
+C 1033 g EG:
+C 1034 h 64 2d
+C 1034 g H&"
+C 1035 h 63 2c
+C 1035 g ]Y
+C 1036 h 62 2b
+C 1036 g KZ
+C 1037 h 61 2a
+C 1037 g C]0
+C 1038 h 60 29
+C 1038 g C@h
+C 1039 h 5f 29
+C 1039 g E7k
+U 1039 Up
+C 1040 sfx Floor Crumbling
+C 1040 h 5d 29
+C 1040 g *O
+C 1041 h 5c 29
+C 1041 g E7i
+C 1042 h 5a 29
+C 1042 g Etd
+C 1043 h 59 29
+C 1043 g EPF
+C 1044 h 57 29
+C 1044 g Cww
+C 1045 h 56 29
+C 1045 g G>2
+C 1046 h 54 29
+C 1046 g O]
+C 1047 h 53 29
+C 1047 g BGZ
+C 1048 h 51 29
+C 1048 g CvO
+C 1049 h 50 29
+C 1049 g Dyc
+C 1050 h 4e 29
+C 1050 g Gt4
+C 1051 sfx Block Shatter
+C 1051 h 4d 29
+C 1051 g C,z
+C 1052 h 4b 29
+C 1052 g GhF
+C 1053 h 4a 29
+C 1053 g C<#
+C 1054 h 48 29
+C 1054 g CSu
+C 1055 h 47 29
+C 1055 g Bh1
+C 1056 h 45 29
+C 1056 g B?N
+C 1057 h 44 29
+C 1057 g Gz_
+C 1058 h 42 29
+C 1058 g FXI
+C 1059 h 41 29
+C 1059 g EMj
+C 1060 h 3f 29
+C 1060 g DL8
+C 1061 sfx Block Shatter
+C 1061 h 3e 29
+C 1061 g G[e
+C 1062 h 3c 29
+C 1062 g H4n
+C 1063 h 3b 29
+C 1063 g Bm8
+C 1064 h 39 29
+C 1064 g F3o
+C 1065 h 38 29
+C 1065 g FF]
+C 1066 h 36 29
+C 1066 g G2q
+C 1067 h 35 29
+C 1067 g E=O
+C 1068 h 33 29
+C 1068 g G5g
+C 1069 h 32 29
+C 1069 g D=h
+C 1070 h 30 29
+C 1070 g HC1
+C 1071 h 2f 29
+C 1071 g ]?
+C 1072 sfx Block Shatter
+C 1072 h 2d 29
+C 1072 g FM!
+C 1073 h 2c 29
+C 1073 g BPD
+C 1074 h 2a 29
+C 1074 g Ht?
+C 1075 h 29 29
+C 1075 g EeO
+C 1076 h 27 29
+C 1076 g DzH
+C 1077 h 26 29
+C 1077 g Dl6
+C 1078 h 24 29
+C 1078 g CK`
+C 1079 h 23 29
+C 1079 g C|g
+C 1080 h 21 29
+C 1080 g GIR
+C 1081 h 20 29
+C 1081 g FRF
+C 1082 h 1e 29
+C 1082 g H),
+C 1083 h 1d 29
+C 1083 g G11
+C 1084 h 1b 29
+C 1084 g Dz(
+C 1085 h 1a 29
+C 1085 g F)W
+C 1086 h 18 29
+C 1086 g EJ_
+C 1087 h 17 29
+C 1087 g Crp
+C 1088 h 15 29
+C 1088 g B8M
+C 1089 h 14 29
+C 1089 g qe
+C 1090 h 12 29
+C 1090 g Ff<
+C 1091 h 11 29
+C 1091 g Dt#
+C 1092 h 10 29
+C 1092 g /i
+C 1100 h 10 28
+C 1100 g Fc"
+D 1100 Up
+U 1100 Left
+C 1101 h 10 26
+C 1101 g D_{
+C 1102 h 10 25
+C 1102 g Gt?
+C 1103 h 10 23
+C 1103 g F#8
+C 1104 h 10 22
+C 1104 g G8o
+U 1105 Up
+C 1117 h 10 20
+C 1117 g B2W
+D 1117 Up
+C 1118 h 10 1f
+C 1118 g C$W
+C 1119 h 10 1d
+C 1119 g mU
+C 1120 h 10 1c
+C 1120 g GQy
+C 1121 h 10 1a
+C 1121 g HXL
+C 1122 h 10 19
+C 1122 g GE<
+C 1123 h 10 17
+C 1123 g HC)
+C 1124 h 10 16
+C 1124 g C5:
+C 1125 h 10 14
+C 1125 g E<o
+C 1126 h 10 13
+C 1126 g Fz0
+C 1127 h 10 11
+C 1127 g Du`
+C 1128 h 10 10
+C 1128 g F6f
+C 1129 h 10 e
+C 1129 g H)#
+C 1130 h 10 d
+C 1130 g Gm:
+U 1131 Up
+C 1138 h 12 d
+C 1138 g DOL
+D 1138 Right
+C 1139 h 13 d
+C 1139 g HqF
+C 1140 h 15 d
+C 1140 g Eir
+C 1141 h 16 d
+C 1141 g HbR
+C 1142 h 18 d
+C 1142 g Bre
+C 1143 h 19 d
+C 1143 g F0T
+C 1144 h 1a e
+C 1144 g jN
+D 1144 Down
+C 1145 h 1a f
+C 1145 g B70
+U 1145 Right
+C 1146 h 1a 11
+C 1146 g Ds@
+C 1147 h 1a 12
+C 1147 g Cl#
+C 1148 h 1a 14
+C 1148 g F49
+C 1149 h 1a 15
+C 1149 g FFv
+C 1150 h 1a 17
+C 1150 g Gxv
+U 1151 Down
+Q 1201 3

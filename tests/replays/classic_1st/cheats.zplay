@@ -1,3 +1,461 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fa98720de1c1b07d782663828532df1c3199cf9cd6dfbdc02f3d857ce17a7b1d
-size 6153
+M debug true
+M frames 548
+M length 445
+M qst classic_1st.qst
+M qst_hash 5833FF169985B186D58058417E918408
+M qst_title Original NES 1st Quest
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 119
+M sync_rng true
+M test_mode true
+M time_created Tue Nov 22 01:10:16 2022
+M time_updated Wed Jul 17 23:41:02 2024
+M uuid 0dd6c775-1117-422d-82ed-c89401597822
+M version 6
+M zc_version_updated 3.0.0-prerelease.58+2024-07-07.local
+K 0 84 85 82 83 26 24 67 1 19 75 17 23 5 18
+C 0 init_game
+R 0 0 1 1669108216
+R 0 2 257 1967636368
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=119
+C 0 h 40 20
+C 0 g C_N
+C 5 g EO;
+C 10 g FjH
+C 15 g H63
+C 20 g HTv
+C 25 g GH8
+C 30 g Zo
+C 35 g Ci,
+C 40 g H0x
+C 45 g F:0
+C 50 g G}~
+C 55 g GT^
+C 60 g Gt!
+C 65 g G?1
+C 70 g Hrx
+C 75 g fe
+C 80 g C)&
+C 87 h 40 21
+C 87 g Fn@
+D 87 Down
+C 88 h 40 22
+C 88 g F"]
+C 89 h 40 24
+C 89 g E$G
+C 90 h 40 25
+C 90 g H^E
+C 91 h 40 27
+C 91 g B]#
+C 92 h 40 28
+C 92 g HfV
+C 93 h 40 29
+C 93 g EO|
+C 94 h 40 2a
+C 94 g E4B
+C 95 h 40 2c
+C 95 g FxP
+C 96 h 40 2d
+C 96 g GUD
+C 97 h 40 2f
+C 97 g HA2
+C 98 h 40 30
+C 98 g C~s
+C 99 h 40 31
+C 99 g u<
+C 100 h 40 32
+C 100 g 1Q
+C 101 h 40 34
+C 101 g ErR
+C 102 h 40 35
+C 102 g XJ
+C 103 h 40 37
+C 103 g GS~
+C 104 h 40 38
+C 104 g Cx1
+D 104 Right
+C 105 h 40 39
+C 105 g Hm`
+C 106 h 40 3a
+C 106 g Db6
+C 107 h 40 3c
+C 107 g F:d
+U 107 Down
+C 108 h 40 3d
+C 108 g BOt
+C 109 h 40 3f
+C 109 g G"A
+C 110 h 40 40
+C 110 g GsA
+C 111 h 41 40
+C 111 g F@S
+C 112 h 42 40
+C 112 g E7P
+C 113 h 44 40
+C 113 g Dt(
+C 114 h 45 40
+C 114 g BFQ
+C 115 h 47 40
+C 115 g F@u
+C 116 h 48 40
+C 116 g GDB
+U 117 Right
+X 131 Clock
+C 131 g Eh&
+C 132 g pa
+C 134 g GDB
+C 136 g G:%
+C 138 g Eh&
+C 140 g pa
+C 142 g GDB
+C 144 g G:%
+C 146 g Eh&
+C 148 g pa
+C 150 h 49 40
+C 150 g FJb
+D 150 Right
+C 151 h 4a 40
+C 151 g Ehf
+C 152 h 4c 40
+C 152 g EEa
+C 153 h 4d 40
+C 153 g Em9
+C 154 h 4f 40
+C 154 g C{H
+C 155 h 50 40
+C 155 g HpR
+C 156 h 51 40
+C 156 g DLB
+C 157 h 52 40
+C 157 g H4]
+C 158 h 54 40
+C 158 g FA}
+C 159 h 55 40
+C 159 g Box
+C 160 h 57 40
+C 160 g G$W
+C 161 h 58 40
+C 161 g Hu<
+C 162 h 59 40
+C 162 g HvV
+C 163 h 5a 40
+C 163 g ERT
+C 164 h 5c 40
+C 164 g Eb^
+C 165 h 5d 40
+C 165 g eY
+C 166 h 5f 40
+C 166 g Gu9
+U 167 Right
+C 168 g D/)
+C 170 g Dj+
+C 172 g D#y
+C 174 g Gu9
+C 176 g D/)
+C 178 g Dj+
+X 180 MaxBombs 16
+X 180 Bombs 16
+C 180 getitem Bomb (Normal)
+C 180 getitem Bomb (Super)
+C 180 g Dlh
+C 182 g CVg
+C 184 g Ef`
+C 186 g BVZ
+C 188 g Dlh
+C 190 g CVg
+C 192 g Ef`
+C 194 g BVZ
+C 196 g Dlh
+C 198 g CVg
+C 200 g Ef`
+C 202 g BVZ
+C 204 g Dlh
+C 206 g CVg
+C 208 g Ef`
+C 210 g BVZ
+X 212 Fast
+C 212 g Dlh
+C 214 g CVg
+C 216 g Ef`
+C 218 g BVZ
+C 220 g Dlh
+C 222 g CVg
+C 224 g Ef`
+C 226 g BVZ
+C 228 g Dlh
+C 230 g CVg
+C 232 g Ef`
+C 233 h 60 49
+C 233 g G`W
+D 233 Down
+C 234 h 60 54
+C 234 g E%!
+C 235 h 60 5f
+C 235 g S?
+C 236 h 60 69
+C 236 g Gh8
+C 237 h 60 74
+C 237 g GW>
+C 238 h 60 7f
+C 238 g HCB
+C 239 h 60 80
+C 239 g Hf2
+C 240 g G5]
+C 241 g ~;
+C 242 g (<
+C 243 g B`q
+C 244 g Dox
+C 246 g Fu0
+C 247 g Hf2
+C 248 g ~;
+C 249 g G5]
+C 250 g (<
+U 251 Down
+C 252 g Dox
+C 254 h 6a 80
+C 254 g G?I
+D 254 Right
+C 255 h 75 80
+C 255 g BJF
+C 256 h 80 80
+C 256 g HfT
+C 257 h 8a 80
+C 257 g B%~
+C 258 h 95 80
+C 258 g yd
+C 259 h a0 80
+C 259 g D")
+C 260 h aa 80
+C 260 g CsO
+C 261 h b5 80
+C 261 g C1y
+C 262 h c0 80
+C 262 g ?B
+C 263 h ca 80
+C 263 g Ck:
+C 264 h d0 80
+C 264 g DN.
+U 265 Right
+C 266 g CWS
+C 268 g G:Z
+C 270 g E/O
+C 272 g DN.
+C 274 g CWS
+C 276 g G:Z
+C 278 g E/O
+C 280 g DN.
+C 282 g CWS
+C 284 g G:Z
+C 286 g E/O
+C 288 g DN.
+C 290 g CWS
+C 292 g G:Z
+C 294 g E/O
+X 295 PlayerData arrows=10 ene_damage_multiplier=8 max_arrows=20 rupies=100 items[10]=1 items[14]=1 items[24]=1
+C 295 getitem Candle 1 (Blue)
+C 295 getitem Arrow 2 (Silver)
+C 295 getitem Boomerang 2 (Magic)
+C 295 g CT%
+C 296 g H23
+C 298 g Bdm
+C 300 g B7>
+C 302 g CT%
+C 304 g H23
+C 306 g Bdm
+C 308 g B7>
+C 310 g CT%
+C 312 g H23
+C 314 g Bdm
+C 316 g B7>
+C 318 g CT%
+C 320 g H23
+C 322 g Bdm
+C 324 g B7>
+C 326 h c6 80
+C 326 g Cu(
+D 326 Left
+C 327 h bb 80
+C 327 g Fjt
+C 328 h b0 80
+C 328 g C|(
+C 329 h a6 80
+C 329 g CTa
+C 330 h 9b 80
+C 330 g EgW
+C 331 h 90 80
+C 331 g E@8
+C 332 h 86 80
+C 332 g BTh
+C 333 h 7b 80
+C 333 g C95
+C 334 h 70 80
+C 334 g B6)
+C 335 h 66 80
+C 335 g Gt*
+C 336 h 5b 80
+C 336 g HPX
+C 337 h 50 80
+C 337 g E2B
+C 338 h 46 80
+C 338 g Cq+
+C 339 h 3b 80
+C 339 g BA0
+C 340 h 30 80
+C 340 g DLy
+C 341 h 26 80
+C 341 g Hg}
+C 342 h 20 7b
+C 342 g B1f
+D 342 Up
+C 343 h 20 70
+C 343 g C=5
+C 344 h 20 66
+C 344 g E0d
+C 345 h 20 5b
+C 345 g Gz9
+C 346 h 20 50
+C 346 g Brd
+U 346 Left
+C 347 h 20 46
+C 347 g EP_
+C 348 h 20 3b
+C 348 g BTb
+C 349 h 20 38
+C 349 g EL3
+C 350 g Em~
+C 352 g Bo0
+U 352 Up
+C 354 g E$=
+C 356 g H+p
+C 358 g Em~
+C 360 g Bo0
+C 362 g E$=
+C 364 g H+p
+C 366 g Em~
+C 368 g Bo0
+C 370 g E$=
+C 372 g H+p
+C 374 h 20 42
+C 374 g CWK
+D 374 Down
+C 375 h 20 4d
+C 375 g gh
+C 376 h 20 58
+C 376 g FAQ
+C 377 h 20 62
+C 377 g [c
+C 378 h 20 6d
+C 378 g !n
+C 379 h 20 78
+C 379 g FMK
+C 380 h 20 80
+C 380 g CmO
+U 381 Down
+C 382 g E8a
+C 384 g H]d
+C 386 h 2a 80
+C 386 g B^E
+D 386 Right
+C 387 h 35 80
+C 387 g Cq1
+C 388 h 40 80
+C 388 g E"p
+C 389 h 4a 80
+C 389 g G1(
+C 390 h 55 80
+C 390 g CV4
+C 391 h 60 80
+C 391 g Gw*
+C 392 h 6a 80
+C 392 g DIW
+U 393 Right
+C 394 g H3^
+C 396 g CL)
+C 398 g Hb?
+C 400 g DIW
+C 402 g H3^
+C 404 g CL)
+X 406 PlayerData triforce=5
+C 406 g Hb?
+C 408 g DIW
+C 410 g H3^
+C 412 g CL)
+C 414 g Hb?
+C 416 g DIW
+C 418 g H3^
+C 420 g CL)
+C 422 g Hb?
+C 424 g DIW
+C 426 g H3^
+C 428 g Hm$
+D 428 Start
+C 429 g Cil
+C 430 g y:
+C 431 g C`m
+C 432 g c6
+C 433 g C[<
+C 434 g Bm(
+C 435 g W?
+C 436 g ELu
+C 437 g CY?
+C 438 g t[
+C 439 g ck
+C 440 g FGu
+C 441 g G8?
+C 442 g En)
+C 443 g EZZ
+C 444 g C9y
+C 445 g B2L
+C 446 g BVk
+C 447 g DSE
+C 448 g GeO
+C 449 g Y[
+C 450 g C;>
+C 451 g pc
+C 452 g GC$
+C 453 g F3s
+C 454 g H%J
+C 455 g D*k
+C 456 g Es+
+C 457 g CSi
+C 458 g F^U
+C 459 g B$8
+C 460 g DP?
+C 461 g D7F
+C 462 g Df>
+C 463 g <4
+C 464 g CFE
+C 465 g HoB
+C 466 g E[x
+C 467 g CCg
+C 468 g CdF
+C 469 g Ejd
+C 470 g G~"
+C 471 g Bm8
+C 472 g s%
+C 473 g De=
+C 474 g Ds+
+C 475 g D[v
+C 476 g C~i
+C 477 g Cj^
+C 478 g HPr
+C 479 g C,%
+C 480 g DaQ
+C 481 g GvH
+C 482 g GB&
+C 483 g EiE
+C 484 g G@I
+C 485 g m,
+U 485 Start
+C 488 g B6v
+C 496 g m,
+C 504 g B6v
+C 512 g m,
+C 520 g B6v
+C 528 g m,
+C 536 g B6v
+C 544 g m,
+Q 548 3

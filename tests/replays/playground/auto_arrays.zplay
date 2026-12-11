@@ -1,3 +1,85 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:166d658d643476cc8cf2e2f2c4896f3097339be14ce23e0b4e7f20880dd09e4f
-size 2066
+M debug true
+M frames 67
+M length 66
+M name arrays
+M qst playground.qst
+M qst_hash 89634F1633E2BE6FBD609276A61D103F
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 15
+M sync_rng true
+M test_mode true
+M time_created Sat Oct 12 19:16:12 2024
+M time_updated Sun Feb 15 17:44:30 2026
+M uuid 694b9db1-1058-4c77-861a-a8567e0c2fac
+M version latest
+M zc_version_created 3.0.0-prerelease.72+2024-09-28.local
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1728785772
+R 0 2 257 2027313925
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=15
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g CA#
+C 3 g E"[
+C 4 g {4
+C 30 g x2
+C 31 g F15
+C 32 g C%d
+C 33 g D2G
+C 34 g H/K
+C 35 g BdM
+C 36 g DPj
+C 37 g Hu1
+C 38 g GmI
+C 39 g CoU
+C 40 g BI8
+C 41 g H2j
+C 42 g G)<
+C 43 g H%}
+C 44 g Bl7
+C 45 g B~
+C 46 g B<c
+C 47 g $:
+C 48 g B$w
+C 49 g Blf
+C 50 g Fc@
+C 51 g NO
+C 52 g D^9
+C 53 g Gvb
+C 54 g g]
+C 55 g DB*
+C 56 g D:E
+C 57 g fG
+C 58 g E6%
+C 59 g EH7
+C 60 g EoZ
+C 61 g Fm7
+C 62 g F,m
+C 66 Trace: [Test] Running arrays
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/arrays.zs:25
+C 67 Trace: world
+C 67   at tests/scripts/playground/auto/arrays.zs:77
+C 67 Trace: world2
+C 67   at tests/scripts/playground/auto/arrays.zs:79
+C 67 Trace: world3
+C 67   at tests/scripts/playground/auto/arrays.zs:81
+C 67 Trace: some string: name
+C 67   at tests/scripts/playground/auto/arrays.zs:84
+C 67 Error: ResizeArray(), Screen->ComboD[] | Internal array not valid for this operation
+C 67   at tests/scripts/playground/auto/arrays.zs:116
+C 67 Error: lweapon::InitD[] | Invalid internal array: the object this array refers to has expired
+C 67   at tests/scripts/playground/auto/arrays.zs:144
+C 67 Trace: [Test] done
+C 67   at tests/scripts/playground/auto/test_runner.zs:17
+C 67   at tests/scripts/playground/auto/test_runner.zs:107

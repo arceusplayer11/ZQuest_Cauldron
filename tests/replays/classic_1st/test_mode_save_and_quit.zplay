@@ -1,3 +1,98 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:25dc919707daff576a5ab0037593fd2cbb1c11588f7a64205d1d071320ab9eed
-size 1600
+M author Connor
+M debug true
+M frames 730
+M length 87
+M qst classic_1st.qst
+M qst_hash 5833FF169985B186D58058417E918408
+M qst_title Original NES 1st Quest
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 119
+M sync_rng true
+M test_mode true
+M time_created Mon May  5 13:10:49 2025
+M time_updated Mon May  5 13:14:54 2025
+M uuid e52a72d5-de4a-4a2d-a766-a296d0df8ac0
+M version 40
+M zc_version_created 3.0.0-prerelease.101+2025-04-20.local
+M zc_version_updated 3.0.0-prerelease.101+2025-04-20.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1746475849
+R 0 2 257 2045004002
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=119
+C 0 h 40 20
+C 0 g BJ:
+C 5 g Cv1
+C 10 g HCh
+C 15 g E8?
+C 20 g E]8
+C 25 g Bot
+C 30 g Hl9
+C 35 g ETZ
+C 40 g Cv~
+C 45 g B~F
+C 50 g FAq
+C 55 g C20
+C 60 g E~J
+C 65 g CZ#
+C 70 g H;]
+C 75 g F1l
+C 80 g C7R
+X 100 MaxBombs 8
+X 100 Bombs 8
+C 100 getitem Bomb (Normal)
+C 100 getitem Bomb (Super)
+C 100 g DIc
+Q 164 1
+C 164 g Fm
+C 190 sfx Shield is hit
+C 190 g F63
+D 190 Down
+U 192 Down
+D 300 Start
+C 303 g CSY
+C 307 g F63
+C 311 g CSY
+C 315 g F63
+U 315 Start
+C 319 g CSY
+C 323 g F63
+C 327 g CSY
+C 331 g F63
+C 335 g CSY
+C 339 g F63
+C 343 g CSY
+C 347 g F63
+C 351 g CSY
+C 355 g F63
+C 359 g CSY
+C 363 g F63
+C 365 game_over selection made
+C 365 g DHz
+C 366 game_over
+C 366 save game
+C 367 init_game
+R 367 0 1 1746476042
+R 367 2 257 1873024833
+C 367 dmap=0
+C 367 scr=119
+C 367 g HUv
+C 372 g D~l
+C 377 g DL+
+C 382 g Bep
+C 387 g Fi`
+C 392 g H]W
+C 397 g DyQ
+C 402 g R8
+C 407 g F)H
+C 412 g F{G
+C 417 g Gk#
+C 422 g [2
+C 427 g aS
+C 432 g CTm
+C 437 g D~7
+C 442 g Bo}
+C 447 g DIc

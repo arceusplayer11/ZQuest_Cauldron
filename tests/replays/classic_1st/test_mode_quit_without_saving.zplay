@@ -1,3 +1,414 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4e8f31867cd7df49b9efb00037e467f545b6de1870af50b36548e402af31549d
-size 5673
+M author Connor
+M debug true
+M frames 575
+M length 396
+M qst classic_1st.qst
+M qst_hash 5833FF169985B186D58058417E918408
+M qst_title Original NES 1st Quest
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 119
+M sync_rng true
+M test_mode true
+M time_created Mon May  5 13:21:34 2025
+M time_updated Mon May  5 13:24:28 2025
+M uuid a4427423-3fec-462b-bdfa-6c0ee92d3d9f
+M version 40
+M zc_version_created 3.0.0-prerelease.101+2025-04-20.local
+M zc_version_updated 3.0.0-prerelease.101+2025-04-20.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1746476494
+R 0 2 257 2045004647
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=119
+C 0 h 40 20
+C 0 g BJ:
+C 5 g Cv1
+C 10 g HCh
+C 15 g E8?
+C 20 g E]8
+C 25 g Bot
+C 30 g Hl9
+C 35 g ETZ
+C 40 g Cv~
+C 45 g B~F
+C 50 g FAq
+C 55 g C20
+C 60 g E~J
+C 65 g CZ#
+C 70 g H;]
+C 75 g F1l
+C 80 g C7R
+X 102 MaxBombs 8
+X 102 Bombs 8
+C 102 getitem Bomb (Normal)
+C 102 getitem Bomb (Super)
+C 102 g DIc
+C 120 h 40 21
+C 120 g G^*
+D 120 Down
+C 121 h 40 22
+C 121 g dN
+C 122 h 40 24
+C 122 g CE#
+C 123 h 40 25
+C 123 g GX>
+C 124 h 40 27
+C 124 g Fd%
+C 125 h 40 28
+C 125 g D1T
+C 126 h 40 29
+C 126 g DX1
+C 127 h 40 2a
+C 127 g CQe
+C 128 h 40 2c
+C 128 g C:h
+C 129 h 40 2d
+C 129 g Di
+C 130 h 40 2f
+C 130 g F,Q
+C 131 h 40 30
+C 131 g G3H
+C 132 h 40 31
+C 132 g EjJ
+C 133 h 40 32
+C 133 g G$(
+C 134 h 40 34
+C 134 g DxM
+C 135 h 40 35
+C 135 g C^/
+C 136 h 40 37
+C 136 g E6s
+C 137 h 40 38
+C 137 g 3O
+C 138 h 40 39
+C 138 g EN_
+D 138 Left
+C 139 h 40 3a
+C 139 g Ds?
+C 140 h 40 3c
+C 140 g HZ%
+C 141 h 40 3d
+C 141 g B&/
+U 141 Down
+C 142 h 40 3f
+C 142 g F>F
+C 143 h 40 40
+C 143 g HS"
+C 144 h 3f 40
+C 144 g ;c
+C 145 h 3e 40
+C 145 g Gao
+C 146 h 3d 40
+C 146 g GAt
+C 147 h 3b 40
+C 147 g BvH
+C 148 h 3a 40
+C 148 g E:U
+C 149 h 38 40
+C 149 g B=]
+C 150 h 37 40
+C 150 g HKu
+C 151 h 36 40
+C 151 g G"[
+C 152 h 35 40
+C 152 g B_@
+C 153 h 33 40
+C 153 g GRw
+D 153 Down
+C 154 h 32 40
+C 154 g D@+
+C 155 h 30 40
+C 155 g GHn
+C 156 h 30 41
+C 156 g Fd;
+C 157 h 30 42
+C 157 g DD{
+C 158 h 30 44
+C 158 g &(
+U 158 Left
+C 159 h 30 45
+C 159 g G39
+C 160 h 30 47
+C 160 g D1T
+C 161 h 30 48
+C 161 g FrI
+C 162 h 30 49
+C 162 g Ha0
+C 163 h 30 4a
+C 163 g H2G
+C 164 h 30 4c
+C 164 g Crk
+C 165 h 30 4d
+C 165 g G~A
+C 166 h 30 4f
+C 166 g BK?
+C 167 h 30 50
+C 167 g Em~
+C 168 h 30 51
+C 168 g F_B
+C 169 h 30 52
+C 169 g Bd~
+U 170 Down
+Q 177 1
+C 177 g Fm
+C 204 sfx Shield is hit
+C 204 g F63
+D 204 Down
+U 205 Down
+C 213 sfx Shield is hit
+C 213 g Eeu
+D 213 Down
+U 216 Down
+D 238 Start
+C 241 g F:y
+U 241 Start
+C 245 g Eeu
+C 249 g F:y
+C 253 g Eeu
+C 257 g F:y
+C 261 g Eeu
+C 265 g F:y
+C 269 g Eeu
+C 273 g F:y
+C 277 g Eeu
+C 281 g F:y
+C 285 g Eeu
+C 289 g F:y
+C 293 g Eeu
+C 297 g F:y
+C 301 g Eeu
+C 303 game_over selection made
+C 303 g DHz
+C 304 game_over
+C 305 init_game
+R 305 0 1 1746476515
+R 305 2 257 -1135124855
+C 305 getitem Shield 1 (Small)
+C 305 dmap=0
+C 305 scr=119
+C 305 h 40 20
+C 305 g BJ:
+C 310 g Cv1
+C 315 g HCh
+C 320 g E8?
+C 325 g E]8
+C 330 g Bot
+C 335 g Hl9
+C 340 g ETZ
+C 345 g Cv~
+C 350 g B~F
+C 355 g FAq
+C 360 g C20
+C 365 g E~J
+C 370 g CZ#
+C 375 g H;]
+C 380 g F1l
+C 385 h 40 21
+C 385 g HHy
+D 385 Down
+C 386 h 40 22
+C 386 g E*j
+C 387 h 40 24
+C 387 g GTz
+C 388 h 40 25
+C 388 g Cl,
+C 389 h 40 27
+C 389 g BM5
+C 390 h 40 28
+C 390 g B^p
+C 391 h 40 29
+C 391 g Bt<
+C 392 h 40 2a
+C 392 g Hl4
+C 393 h 40 2c
+C 393 g Co}
+C 394 h 40 2d
+C 394 g Eh7
+C 395 h 40 2f
+C 395 g H]_
+C 396 h 40 30
+C 396 g Dw?
+C 397 h 40 31
+C 397 g E,;
+C 398 h 40 32
+C 398 g BQH
+C 399 h 40 34
+C 399 g E?#
+C 400 h 40 35
+C 400 g Va
+C 401 h 40 37
+C 401 g C+=
+C 402 h 40 38
+C 402 g Dwo
+C 403 h 40 39
+C 403 g G,S
+C 404 h 40 3a
+C 404 g LT
+C 405 h 40 3c
+C 405 g Bo9
+C 406 h 40 3d
+C 406 g G(<
+C 407 h 40 3f
+C 407 g D`^
+U 408 Down
+C 415 h 40 40
+C 415 g GN2
+D 415 Left
+C 416 h 3f 40
+C 416 g KG
+C 417 h 3e 40
+C 417 g xM
+C 418 h 3d 40
+C 418 g H)D
+C 419 h 3b 40
+C 419 g F2C
+C 420 h 3a 40
+C 420 g H5u
+C 421 h 38 40
+C 421 g dH
+C 422 h 37 40
+C 422 g G^`
+C 423 h 36 40
+C 423 g C_s
+C 424 h 35 40
+C 424 g F~w
+C 425 h 33 40
+C 425 g HO,
+C 426 h 32 40
+C 426 g D0)
+C 427 h 30 40
+C 427 g F^f
+C 428 h 2f 40
+C 428 g DBP
+C 429 h 2e 40
+C 429 g Fk1
+C 430 h 2d 40
+C 430 g 2z
+C 431 h 2b 40
+C 431 g GG;
+C 432 h 2a 40
+C 432 g DqR
+C 433 h 28 40
+C 433 g DOu
+C 434 h 27 40
+C 434 g Gk4
+C 435 h 26 40
+C 435 g F!C
+C 436 h 25 40
+C 436 g F9W
+C 437 h 23 40
+C 437 g H#8
+C 438 h 22 40
+C 438 g C|?
+C 439 h 20 40
+C 439 g F_!
+C 440 h 1f 40
+C 440 g ?d
+C 441 h 1e 40
+C 441 g GR*
+C 442 h 1d 40
+C 442 g &Q
+D 442 Up
+C 443 h 1b 40
+C 443 g En7
+C 444 h 1a 40
+C 444 g CM<
+U 444 Left
+C 445 h 18 40
+C 445 g BQC
+C 446 g Eew
+D 451 Left
+C 452 g FSt
+U 452 Up
+C 458 g BQC
+C 464 g FSt
+C 470 g BQC
+U 472 Left
+C 500 h 19 40
+C 500 g Dfc
+D 500 Right
+C 501 h 1a 40
+C 501 g EHG
+C 502 h 1c 40
+C 502 g HaP
+C 503 h 1d 40
+C 503 g C)5
+C 504 h 1f 40
+C 504 g HIE
+C 505 h 20 40
+C 505 g GNn
+C 506 h 21 40
+C 506 g DM4
+C 507 h 22 40
+C 507 g C9:
+C 508 h 24 40
+C 508 g HUT
+C 509 h 25 40
+C 509 g Ch,
+C 510 h 27 40
+C 510 g *_
+C 511 h 28 40
+C 511 g C}%
+C 512 h 29 40
+C 512 g HQR
+C 513 h 2a 40
+C 513 g C;:
+C 514 h 2c 40
+C 514 g C@0
+C 515 h 2d 40
+C 515 g E/m
+C 516 h 2f 40
+C 516 g uH
+C 517 h 30 40
+C 517 g CnI
+C 518 h 31 40
+C 518 g Bos
+C 519 h 32 40
+C 519 g nu
+C 520 h 34 40
+C 520 g C9C
+C 521 h 35 40
+C 521 g HVx
+C 522 h 37 40
+C 522 g 6k
+C 523 h 38 40
+C 523 g D5(
+C 524 h 39 40
+C 524 g GOr
+C 525 h 3a 40
+C 525 g FKY
+C 526 h 3c 40
+C 526 g H&_
+C 527 h 3d 40
+C 527 g GIz
+C 528 h 3f 40
+C 528 g Egg
+C 529 h 40 40
+C 529 g G]%
+C 530 h 41 40
+C 530 g CEa
+C 531 h 42 40
+C 531 g FKL
+C 532 h 44 40
+C 532 g G)S
+C 533 h 45 40
+C 533 g E5!
+C 534 h 47 40
+C 534 g F5?
+C 535 h 48 40
+C 535 g GZp
+C 536 h 49 40
+C 536 g F~
+C 537 h 4a 40
+C 537 g D*2
+C 538 h 4c 40
+C 538 g CC#
+C 539 h 4d 40
+C 539 g Td
+C 540 h 4f 40
+C 540 g DU.
+U 541 Right
+Q 575 3

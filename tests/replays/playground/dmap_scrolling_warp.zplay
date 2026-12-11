@@ -1,3 +1,60 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:80007ddf6a6fb82e2882593a5fc44b1467c4ac58e61d7dc43aea3977dcb89112
-size 1399
+M author Connor
+M frames 572
+M length 42
+M qst playground.qst
+M qst_hash B7F1978181A3262EFE44D731972305AB
+M qst_modified true
+M script_trace true
+M starting_dmap 2
+M starting_retsqr 0
+M starting_scr 4
+M sync_rng true
+M test_mode true
+M time_created Fri Dec 22 14:26:58 2023
+M time_updated Sun Feb 15 17:44:20 2026
+M uuid f64db3d2-72f1-49eb-bf5a-8845e5b70f4e
+M version latest
+M zc_version_created 3.0.0-prerelease.17+2023-12-21.local
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1703283904
+R 0 2 257 2001812057
+C 0 getitem Shield 1 (Small)
+C 0 dmap=2 TraceDmap1
+C 0 scr=4
+C 66 Trace: 999.0000
+C 66   at tests/scripts/playground/dmap_trace.zs:5
+D 66 Right
+C 153 dmap=3 TraceDmap2
+C 153 scr=5
+R 153 0 257 1703283907
+U 220 Right
+D 229 Right
+U 238 Right
+D 251 Left
+C 262 dmap=2 TraceDmap1
+C 262 scr=4
+R 262 0 257 1703283909
+C 262 Trace: 999.0000
+C 262   at tests/scripts/playground/dmap_trace.zs:5
+C 329 Trace: 999.0000
+C 329   at tests/scripts/playground/dmap_trace.zs:5
+U 329 Left
+D 331 Left
+U 344 Left
+D 358 Right
+C 373 dmap=3 TraceDmap2
+C 373 scr=5
+R 373 0 257 1703283911
+U 449 Right
+D 471 Left
+C 482 dmap=2 TraceDmap1
+C 482 scr=4
+R 482 0 257 1703283913
+C 482 Trace: 999.0000
+C 482   at tests/scripts/playground/dmap_trace.zs:5
+C 549 Trace: 999.0000
+C 549   at tests/scripts/playground/dmap_trace.zs:5
+U 549 Left
+Q 572 3

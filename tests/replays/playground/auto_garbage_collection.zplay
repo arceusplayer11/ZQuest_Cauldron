@@ -1,3 +1,184 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2c39b49ab2a5e954475b9604087121890d5f0be63220d33ddb9e8d4ac5a1d677
-size 8988
+M frames 98
+M length 166
+M name garbage_collection
+M qst playground.qst
+M qst_hash 8A42F0ED2807B6D3F0E45CF5D6ED63B9
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 15
+M sync_rng true
+M test_mode true
+M time_created Mon Oct 14 17:38:40 2024
+M time_updated Sat Mar 21 18:13:36 2026
+M uuid f9e1a29c-d4fa-46fe-9df2-3dca29380a49
+M version latest
+M zc_version_created 3.0.0-prerelease.74+2024-10-13.local
+M zc_version_updated 3.0.0-prerelease.166+2026-03-19.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1728952720
+R 0 2 257 2027480872
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=15
+C 66 Trace: [Test] Running garbage_collection
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/garbage_collection.zs:117
+C 66 Trace: === Test 1 ===
+C 66   at tests/scripts/playground/auto/garbage_collection.zs:126
+C 67 Trace: === Test 2 ===
+C 67   at tests/scripts/playground/auto/garbage_collection.zs:152
+C 68 Trace: === Test 3 ===
+C 68   at tests/scripts/playground/auto/garbage_collection.zs:161
+C 68 Trace: === Test 4 ===
+C 68   at tests/scripts/playground/auto/garbage_collection.zs:171
+C 69 Trace: === Test 5 - custom object functions ===
+C 69   at tests/scripts/playground/auto/garbage_collection.zs:181
+C 69 Trace: === Test 6 - custom object functions, called on loose object ===
+C 69   at tests/scripts/playground/auto/garbage_collection.zs:194
+C 70 Trace: === Test 7 - randgen ===
+C 70   at tests/scripts/playground/auto/garbage_collection.zs:206
+C 71 Trace: === Test 8 - int does not retain randgen ===
+C 71   at tests/scripts/playground/auto/garbage_collection.zs:214
+C 71 Trace: === Test 9 - int does not retain const randgen ===
+C 71   at tests/scripts/playground/auto/garbage_collection.zs:228
+C 71 Trace: === Test 10 - GC keeps objects in autorelease pool ===
+C 71   at tests/scripts/playground/auto/garbage_collection.zs:241
+C 72 Trace: === Test 11 ===
+C 72   at tests/scripts/playground/auto/garbage_collection.zs:250
+C 73 Trace: === Test 12 ===
+C 73   at tests/scripts/playground/auto/garbage_collection.zs:258
+C 73 Trace: === Test 13 ===
+C 73   at tests/scripts/playground/auto/garbage_collection.zs:264
+C 74 Trace: === Test 14 ===
+C 74   at tests/scripts/playground/auto/garbage_collection.zs:272
+C 75 Trace: === Test 15 ===
+C 75   at tests/scripts/playground/auto/garbage_collection.zs:282
+C 75 Trace: === Test 16 ===
+C 75   at tests/scripts/playground/auto/garbage_collection.zs:293
+C 75 Trace: === Test 17 - pass free object as parameter ===
+C 75   at tests/scripts/playground/auto/garbage_collection.zs:302
+C 75 Trace: === Test 18 - functions add returned objects to autorelease pool ===
+C 75   at tests/scripts/playground/auto/garbage_collection.zs:308
+C 76 Trace: === Test 19 - simple block ===
+C 76   at tests/scripts/playground/auto/garbage_collection.zs:318
+C 76 Trace: === Test 20 - if ===
+C 76   at tests/scripts/playground/auto/garbage_collection.zs:329
+C 76 Trace: === Test 21 - if w/ declaration ===
+C 76   at tests/scripts/playground/auto/garbage_collection.zs:341
+C 76 Trace: === Test 22 - while ===
+C 76   at tests/scripts/playground/auto/garbage_collection.zs:350
+C 76 Trace: === Test 23 - if w/ declaration inside while ===
+C 76   at tests/scripts/playground/auto/garbage_collection.zs:401
+C 76 Trace: === Test 24 - usePerson5 ===
+C 76   at tests/scripts/playground/auto/garbage_collection.zs:426
+C 78 Trace: === Test 25 - usePerson5 ===
+C 78   at tests/scripts/playground/auto/garbage_collection.zs:435
+C 80 Trace: === Test 26 - createPerson1 ===
+C 80   at tests/scripts/playground/auto/garbage_collection.zs:444
+C 80 Trace: === Test 27 - createPerson2 ===
+C 80   at tests/scripts/playground/auto/garbage_collection.zs:452
+C 80 Trace: === Test 28 - createPerson2 ===
+C 80   at tests/scripts/playground/auto/garbage_collection.zs:460
+C 82 Trace: === Test 29 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:469
+C 82 Trace: === Test 30 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:477
+C 82 Trace: === Test 31 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:489
+C 82 Trace: === Test 32 - arrays 1 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:505
+C 82 Trace: (a)
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:515
+C 82 Trace: (b)
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:518
+C 82 Trace: === Test 33 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:521
+C 82 Trace: === Test 34 - arrays 2 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:532
+C 82 Trace: === Test 35 - arrays 3 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:545
+C 82 Trace: === Test 36 - arrays 4 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:558
+C 82 Trace: === Test 37 - arrays 5 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:566
+C 82 Trace: === Test 38 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:574
+C 82 Trace: === Test 39 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:587
+C 82 Trace: === Test 40 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:598
+C 82 Trace: === Test 41 ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:615
+C 82 Trace: === Test 42 - untyped ===
+C 82   at tests/scripts/playground/auto/garbage_collection.zs:628
+C 83 Trace: === Test 43 ===
+C 83   at tests/scripts/playground/auto/garbage_collection.zs:637
+C 84 Trace: === Test 44 ===
+C 84   at tests/scripts/playground/auto/garbage_collection.zs:647
+C 84 Trace: === Test 45 - untyped arrays ===
+C 84   at tests/scripts/playground/auto/garbage_collection.zs:659
+C 84 Trace: === Test 46 ===
+C 84   at tests/scripts/playground/auto/garbage_collection.zs:672
+C 84 Trace: === Test 47 ===
+C 84   at tests/scripts/playground/auto/garbage_collection.zs:685
+C 94 Trace: === Test 48 - randgen (many) ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:702
+C 94 Trace: === Test 49 - Arrays and array literals ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:723
+C 94 Trace: === Test 50 ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:737
+C 94 Trace: === Test 51 - bitmaps ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:749
+C 94 Trace: === Test 52 - class member arrays ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:764
+C 94 Trace: === Test 53 - return local string ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:783
+C 94 Trace: === Test 54 - return local array ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:790
+C 94 Trace: === Test 55 - string literal ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:797
+C 94 Trace: hi there
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:801
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:801
+C 94 Trace: === Test 56 - array literal ===
+C 94   at tests/scripts/playground/auto/garbage_collection.zs:806
+C 95 Trace: === Test 57 - array of strings ===
+C 95   at tests/scripts/playground/auto/garbage_collection.zs:822
+C 95 Trace: === Test 58 - 2d array of strings ===
+C 95   at tests/scripts/playground/auto/garbage_collection.zs:835
+C 95 Trace: === Test 59 ===
+C 95   at tests/scripts/playground/auto/garbage_collection.zs:845
+C 95 Trace: === Test 60 - untyped internal arrays ===
+C 95   at tests/scripts/playground/auto/garbage_collection.zs:856
+C 95 Trace: === Test 61 - The 'Innocent Bystander' (Mark-and-Sweep Leak) ===
+C 95   at tests/scripts/playground/auto/garbage_collection.zs:877
+C 95 Trace: === Test 62 - varargs ===
+C 95   at tests/scripts/playground/auto/garbage_collection.zs:912
+C 95 Trace: === Test 63 - recursePrint ===
+C 95   at tests/scripts/playground/auto/garbage_collection.zs:918
+C 95 Trace: === Test 64 - assignToUntypedArr ===
+C 95   at tests/scripts/playground/auto/garbage_collection.zs:923
+C 97 Trace: === Test 65 - continue statement does not bypass cleanup ===
+C 97   at tests/scripts/playground/auto/garbage_collection.zs:938
+C 97 Trace: === Test 66 - if-else with condition declaration ===
+C 97   at tests/scripts/playground/auto/garbage_collection.zs:952
+C 97 Trace: === Test 67 - for-loop setup declaration ===
+C 97   at tests/scripts/playground/auto/garbage_collection.zs:966
+C 97 Trace: === Test 68 - for-each loop declaration ===
+C 97   at tests/scripts/playground/auto/garbage_collection.zs:984
+C 97 Trace: === Test 69 - GlobalObject ===
+C 97   at tests/scripts/playground/auto/garbage_collection.zs:1009
+C 97 Trace: [Test] done
+C 97   at tests/scripts/playground/auto/test_runner.zs:17
+C 97   at tests/scripts/playground/auto/garbage_collection.zs:1017
+C 98 init_game
+R 98 0 1 1768861053
+R 98 2 257 905398028
+C 98 getitem Shield 1 (Small)
+C 98 dmap=5 TestRunnerDmap
+C 98 scr=15

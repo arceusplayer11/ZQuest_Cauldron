@@ -1,3 +1,48 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a797b7e94ff7854e401ca0855dc16dfdfcacab771863952135751b970f982638
-size 1662
+M frames 67
+M length 30
+M name classes
+M qst playground.qst
+M qst_hash 4AAE21C007CBFECDAF179A6D13839542
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 15
+M sync_rng true
+M test_mode true
+M time_created Thu Oct 10 22:24:20 2024
+M time_updated Sun Feb 15 17:44:30 2026
+M uuid 02a2b397-6708-4edc-9fe2-52fac8622651
+M version latest
+M zc_version_created 3.0.0-prerelease.72+2024-09-28.local
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1728624260
+R 0 2 257 2027152412
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=15
+C 66 Trace: [Test] Running classes
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/classes.zs:29
+C 66 Trace: 100.0000
+C 66   at tests/scripts/playground/auto/classes.zs:10
+C 66   at tests/scripts/playground/auto/classes.zs:31
+C 67 Trace: 2000.0000
+C 67   at tests/scripts/playground/auto/classes.zs:16
+C 67   at tests/scripts/playground/auto/classes.zs:38
+C 67 Trace: 5000.0000
+C 67   at tests/scripts/playground/auto/classes.zs:16
+C 67   at tests/scripts/playground/auto/classes.zs:39
+C 67 Trace: -100.0000
+C 67   at tests/scripts/playground/auto/classes.zs:21
+C 67 Trace: -2000.0000
+C 67   at tests/scripts/playground/auto/classes.zs:21
+C 67 Trace: -5000.0000
+C 67   at tests/scripts/playground/auto/classes.zs:21
+C 67 Trace: [Test] done
+C 67   at tests/scripts/playground/auto/test_runner.zs:17
+C 67   at tests/scripts/playground/auto/test_runner.zs:107

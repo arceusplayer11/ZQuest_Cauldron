@@ -1,3 +1,96 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a349decacf067454da62497205e68b53f669cb8214c13281f79d015b86f40559
-size 1532
+M debug true
+M frames 80
+M length 78
+M qst playground.qst
+M qst_hash D54FAAA151B3E992E57289BB621ACFA4
+M qst_modified true
+M script_trace true
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 6
+M sync_rng true
+M test_mode true
+M time_created Sat Jan 21 08:37:54 2023
+M time_updated Sun Feb 15 17:44:26 2026
+M uuid d13ed7f3-c2d6-46b7-8598-b3ba85acbeb5
+M version latest
+M zc_version_created 2.55.0 Nightly (Alpha 111/112)
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1674319074
+R 0 2 257 1972847226
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=6
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g F2j
+C 3 g F.Q
+C 4 g Fx!
+C 5 g F^,
+C 6 g DRU
+C 7 g G^m
+C 8 g B!6
+C 9 g Fm4
+C 10 g s@
+C 11 g DDG
+C 12 g GT`
+C 13 g Cf.
+C 14 g HT9
+C 15 g C&R
+C 16 g +|
+C 17 g Fbq
+C 18 g Caf
+C 19 g G?`
+C 20 g B.C
+C 21 g H;1
+C 22 g Gyc
+C 23 g DoF
+C 24 g Cga
+C 25 g G0a
+C 26 g GAM
+C 27 g C)j
+C 28 g FSY
+C 29 g E9|
+C 30 g CNb
+C 31 g G<J
+C 32 g Ds,
+C 33 g F@]
+C 34 g BtQ
+C 35 g _!
+C 36 g 0@
+C 37 g DS/
+C 38 g d9
+C 39 g ^J
+C 40 g F~6
+C 41 g FB#
+C 42 g D)(
+C 43 g E?s
+C 44 g B{)
+C 45 g Gi)
+C 46 g Hlx
+C 47 g Fs:
+C 48 g y&
+C 49 g BWP
+C 50 g Ht*
+C 51 g E{f
+C 52 g DdQ
+C 53 g H)X
+C 54 g Dd"
+C 55 g Df1
+C 56 g BC@
+C 57 g Giv
+C 58 g B;g
+C 59 g !L
+C 60 g FA:
+C 61 g HIY
+C 62 g DeA
+C 66 Trace: id: 0
+C 66   at tests/scripts/playground/playground.zs:21
+C 66 Trace: id: 1
+C 66   at tests/scripts/playground/playground.zs:21
+C 66 Trace: x: 1
+C 66   at tests/scripts/playground/playground.zs:25
+Q 80 3

@@ -1,3 +1,708 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4ba41e3e90ae3b9578091926ecce9420fa413fce8022c444e32f7f16324bbe33
-size 29631
+M debug true
+M frames 67
+M length 689
+M name stack_limit
+M qst playground.qst
+M qst_hash 4BF0453872BDE36C0CBD11C299494F3B
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Tue Jul 29 19:07:06 2025
+M time_updated Sun Feb 15 17:44:28 2026
+M uuid 30146735-26dd-44bd-8701-5d9da1453c7a
+M version latest
+M zc_version_created 3.0.0-prerelease.105+2025-05-19
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1753841226
+R 0 2 257 2052369378
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=0
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g GE3
+C 3 g B1X
+C 4 g B3"
+C 5 g HpO
+C 6 g FL^
+C 7 g HIP
+C 8 g Sg
+C 9 g Cax
+C 10 g C92
+C 11 g 0y
+C 12 g DHI
+C 13 g CC8
+C 14 g B0{
+C 15 g By`
+C 16 g CWs
+C 17 g Gs%
+C 18 g B`"
+C 19 g EJD
+C 20 g B]a
+C 21 g I6
+C 22 g E7&
+C 23 g 66
+C 24 g EWR
+C 25 g o7
+C 26 g C+;
+C 27 g Ga_
+C 28 g Gm.
+C 29 g G24
+C 30 g GQ,
+C 31 g C(Z
+C 32 g Fni
+C 33 g ELT
+C 34 g ESq
+C 35 g C2#
+C 36 g DxJ
+C 37 g GRJ
+C 38 g F%j
+C 39 g FiD
+C 40 g EUU
+C 41 g FTQ
+C 42 g D8(
+C 43 g UL
+C 44 g Cp4
+C 45 g Bn=
+C 46 g FNh
+C 47 g CU=
+C 48 g Fok
+C 49 g GUV
+C 50 g Ghe
+C 51 g E2@
+C 52 g B_u
+C 53 g D"u
+C 54 g G#p
+C 55 g Hmy
+C 56 g D+H
+C 57 g FzV
+C 58 g C0d
+C 59 g Ea%
+C 60 g FUH
+C 61 g E;j
+C 62 g G0B
+C 66 Trace: [Test] Running stack_limit
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/stack_limit.zs:23
+C 67 Trace: call_recursive: 100
+C 67   at tests/scripts/playground/auto/stack_limit.zs:28
+C 67 Trace: 0.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x98)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 1.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x97)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 2.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x96)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 3.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x95)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 4.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x94)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 5.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x93)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 6.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x92)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 7.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x91)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 8.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x90)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 9.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x89)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 10.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x88)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 11.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x87)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 12.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x86)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 13.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x85)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 14.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x84)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 15.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x83)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 16.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x82)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 17.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x81)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 18.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x80)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 19.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x79)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 20.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x78)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 21.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x77)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 22.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x76)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 23.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x75)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 24.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x74)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 25.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x73)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 26.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x72)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 27.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x71)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 28.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x70)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 29.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x69)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 30.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x68)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 31.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x67)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 32.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x66)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 33.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x65)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 34.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x64)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 35.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x63)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 36.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x62)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 37.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x61)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 38.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x60)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 39.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x59)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 40.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x58)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 41.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x57)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 42.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x56)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 43.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x55)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 44.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x54)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 45.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x53)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 46.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x52)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 47.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x51)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 48.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x50)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 49.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x49)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 50.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x48)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 51.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x47)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 52.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x46)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 53.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x45)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 54.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x44)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 55.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x43)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 56.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x42)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 57.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x41)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 58.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x40)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 59.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x39)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 60.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x38)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 61.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x37)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 62.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x36)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 63.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x35)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 64.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x34)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 65.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x33)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 66.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x32)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 67.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x31)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 68.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x30)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 69.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x29)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 70.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x28)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 71.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x27)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 72.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x26)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 73.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x25)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 74.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x24)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 75.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x23)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 76.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x22)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 77.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x21)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 78.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x20)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 79.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x19)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 80.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x18)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 81.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x17)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 82.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x16)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 83.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x15)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 84.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x14)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 85.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x13)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 86.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x12)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 87.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x11)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 88.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x10)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 89.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x9)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 90.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x8)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 91.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x7)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 92.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x6)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 93.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x5)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 94.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x4)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 95.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x3)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 96.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x2)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 97.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x1)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 98.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 99.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: 100.0000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:16
+C 67   at tests/scripts/playground/auto/stack_limit.zs:29
+C 67 Trace: call_recursive: 10000
+C 67   at tests/scripts/playground/auto/stack_limit.zs:32
+C 67 Error: Stack overflow!
+C 67   at tests/scripts/playground/auto/stack_limit.zs:3
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at tests/scripts/playground/auto/stack_limit.zs:13
+C 67   at   ... (x729)
+C 67   at tests/scripts/playground/auto/stack_limit.zs:33
+C 67 Trace: [Test] done
+C 67   at tests/scripts/playground/auto/test_runner.zs:17
+C 67   at tests/scripts/playground/auto/test_runner.zs:107

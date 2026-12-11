@@ -1,3 +1,406 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:52d63b377db86980e26e87234526b2b598731e58c73292fdb834f3a31284541a
-size 5533
+M author Connor
+M debug true
+M frames 625
+M length 388
+M qst quests/the_deep.qst
+M qst_hash F703C2C657CCB2ED85F4ED0336399C92
+M qst_title The Deep
+M starting_dmap 1
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Wed Nov 26 20:19:46 2025
+M time_updated Wed Nov 26 20:20:10 2025
+M uuid aa5f2c4c-91e6-4589-bd71-1e4c488863b1
+M version 47
+M zc_version_created 3.0.0-prerelease.144+2025-11-25.local
+M zc_version_updated 3.0.0-prerelease.144+2025-11-25.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1764217186
+R 0 2 257 2062745338
+C 0 getitem Bow 1 (Short)
+C 0 getitem Wallet 2 (999)
+C 0 getitem Quiver 1 (Small)
+C 0 getitem Magic Ring 2
+C 0 getitem Lift L1
+C 0 getitem Lift L2
+C 0 getitem 172 Sapphire Check
+C 0 getitem 173 Amethyst Check
+C 0 getitem 174 Diamond Check
+C 0 getitem 175 Peridot Check
+C 0 getitem 176 Garnet Check
+C 0 getitem 177 Aquamarine Check
+C 0 dmap=1 Hollow Hole
+C 0 scr=0
+C 0 h 80 50
+C 0 g DHz
+C 4 g H(n
+C 6 g D&,
+C 8 g Eht
+C 10 g Vp
+C 12 g C|r
+C 14 g Ck{
+C 16 g HKX
+C 18 g C*p
+C 20 g HRv
+C 24 g G:?
+C 26 g Gs+
+C 28 g F+j
+C 30 g Eh;
+C 32 g C}:
+C 34 g HpH
+C 35 g BE2
+C 37 g G6h
+C 39 g Dvh
+C 41 g D(O
+C 43 g ChY
+C 45 g F6W
+C 47 g W7
+C 49 g B6i
+C 51 g k$
+C 53 g DdV
+C 55 g C"L
+C 57 g F(+
+C 59 g B%4
+C 61 g Hhh
+X 91 PlayerData VERSION=2 items[21]=224 items[22]=67
+C 91 getitem Travel Stone
+D 130 Start
+C 131 g GEq
+C 132 g E>C
+C 133 g Cso
+U 133 Start
+C 134 g FY$
+C 135 g Cbb
+C 136 g H$A
+C 137 g Bn}
+C 138 g B`|
+C 139 g BCV
+C 140 g o!
+C 141 g Gd(
+C 142 g l3
+C 143 g G:_
+C 144 g Hdf
+C 145 g Cey
+C 146 g FD0
+C 147 g D[Y
+C 148 g H7S
+C 149 g EL,
+C 150 g CXm
+C 151 g B+/
+C 152 g Fn/
+C 153 g He"
+C 154 g HN[
+C 155 g bM
+C 156 g Hc[
+C 157 g FT6
+C 158 g CLp
+C 159 g F{+
+C 160 g D2X
+C 161 g Cy1
+C 162 g G4|
+C 163 g H>,
+C 164 g Chb
+C 165 g CXm
+C 166 g B+/
+C 167 g D1G
+C 168 g He"
+C 169 g HN[
+C 170 g bM
+C 171 g Hc[
+C 172 g FT6
+C 173 sfx ZSS_Text_Next
+C 173 g F>a
+D 173 Right
+C 174 g H2R
+C 175 g E4X
+C 176 g BrY
+C 177 g Ekg
+U 177 Right
+C 178 sfx ZSS_Text_Next
+C 178 g H2{
+D 178 Down
+C 179 g Ch%
+C 180 g B^k
+C 181 g Cl$
+C 182 g E[o
+C 183 g FFp
+U 183 Down
+C 184 g Ur
+C 185 g D&j
+C 186 g =*
+C 187 sfx ZSS_Text_Next
+C 187 g G=7
+D 187 Right
+C 188 g G!!
+C 189 g E>D
+C 190 g D=2
+C 191 g GHg
+C 192 g GwK
+U 192 Right
+C 193 g G2v
+C 194 g B>M
+C 195 g F^~
+C 196 g Hw/
+C 197 g FB=
+C 198 sfx ZSS_Text_Next
+C 198 g Bs*
+D 198 Right
+C 199 g Dbd
+C 200 g E(+
+C 201 g vc
+C 202 g E4>
+C 203 g FeV
+C 204 g FcT
+U 204 Right
+C 205 g Br
+C 206 sfx ZSS_MainMenu_Select
+C 206 g _4
+D 206 A
+C 207 g B/x
+C 208 g G4[
+C 209 g B[W
+C 210 g D5p
+C 211 g B{W
+C 212 g C.=
+C 213 g EC~
+U 213 A
+C 214 g CSJ
+C 215 g E!S
+C 216 g E(2
+C 217 g D$G
+C 218 g Dxv
+C 219 g G+V
+C 220 g H$j
+C 221 g _4
+C 222 g B/x
+C 223 g C`x
+C 224 g B[W
+C 225 g D5p
+C 226 g B{W
+C 227 g C.=
+C 228 g EC~
+C 229 g CSJ
+C 230 g E!S
+C 231 g Emz
+C 232 g D$G
+D 232 Start
+C 233 g BJ%
+C 234 g H$k
+C 235 g DHw
+U 235 Start
+C 236 g CqT
+C 237 g CZJ
+C 238 g D^U
+C 239 g GD
+C 240 g G0
+C 241 g FC!
+C 242 g 8a
+C 243 g Dhl
+C 244 g H:8
+C 245 g F>+
+C 246 g %=
+C 247 g CK{
+C 248 g Fyx
+C 249 g D^p
+C 250 g H#J
+C 251 g Fck
+C 252 g <+
+C 278 sfx ZSS_GoddessTear2
+D 278 A
+C 279 g G~=
+C 280 g F@:
+C 281 g HCx
+C 282 g HL!
+U 282 A
+C 284 g C#T
+C 296 g G1q
+C 302 g H<_
+C 314 g BoG
+C 320 g FoS
+D 322 A
+C 323 g Fu|
+C 325 g CZj
+C 326 g F(x
+C 327 g 4;
+C 328 g Bra
+C 330 g hs
+C 331 g BrT
+C 333 g b0
+C 334 g Ty
+C 335 g L(
+U 359 A
+D 366 A
+U 372 A
+C 385 g B9,
+D 395 A
+C 396 g DC:
+C 397 g Gzx
+U 400 A
+C 432 sfx BSZ_Text1
+C 432 sfx BSZ_Text1
+D 432 A
+C 433 sfx LTTP_Warp
+C 433 g EW;
+C 434 g Bs+
+C 435 g <>
+C 436 g G!g
+C 437 g H3g
+C 438 g E%g
+C 439 g F3a
+C 440 g D"$
+C 441 g Eho
+C 442 g G^G
+C 443 g Ekn
+C 444 g C:n
+C 445 g G;{
+C 446 g FaT
+C 447 g Hj*
+C 448 g E@5
+C 449 g ESO
+C 450 g uc
+C 451 g Bv{
+C 452 g EO<
+C 453 g Hf/
+C 454 g C$#
+C 455 g EdO
+C 456 g H/;
+C 457 g BMb
+C 458 g FV6
+C 459 g DO^
+C 460 g |y
+C 461 g EO#
+C 462 g G;^
+C 463 g CXN
+C 464 g F$+
+C 465 g B|s
+C 477 dmap=2 Coral Cave
+C 477 scr=72
+R 477 0 257 1764217206
+C 477 h e0 28
+C 490 g BHe
+C 491 g F5c
+C 492 g B$c
+C 493 g EZn
+C 494 g H>8
+C 495 g N7
+C 496 g GC{
+C 497 g C5A
+C 498 g E>J
+C 499 g Ed%
+C 500 g C)y
+C 501 g H20
+C 502 g D(7
+C 503 g DD*
+C 504 g Csn
+C 505 g B$~
+C 506 g G4^
+C 507 g C!d
+C 508 g CE1
+C 509 g H78
+C 510 g C4c
+C 511 g C#u
+C 512 g CA`
+C 513 g D^8
+C 514 g Ki
+C 515 g H<h
+C 516 g D(9
+C 517 g GI+
+C 518 g D_0
+C 519 g GX{
+C 520 g DC&
+C 521 sfx BSZ_Text1
+C 521 g Bg{
+U 521 A
+C 522 g FP.
+C 524 g F8*
+C 526 g 8m
+C 535 g G5b
+C 544 g F/(
+C 547 g Bq@
+C 549 g HH&
+C 553 g FP.
+C 562 h e0 2a
+C 562 g EnD
+D 562 Down
+C 563 h e0 2b
+C 563 g D[y
+C 564 h e0 2d
+C 564 g BO%
+C 565 h e0 2e
+C 565 g H,2
+C 566 h e0 30
+C 566 g FB*
+C 567 h e0 31
+C 567 g GXa
+C 568 h e0 33
+C 568 g D8u
+C 569 h e0 34
+C 569 g H1Z
+C 570 h e0 36
+C 570 g FKj
+C 571 h e0 37
+C 571 g BAp
+C 572 h e0 39
+C 572 g F/)
+C 573 h e0 3a
+C 573 g CM|
+C 574 h e0 3c
+C 574 g m$
+C 575 h e0 3d
+C 575 g Flm
+C 576 h e0 3f
+C 576 g GM|
+C 577 h e0 40
+C 577 g G+w
+C 578 h e0 42
+C 578 g B;l
+C 579 h e0 43
+C 579 g DNP
+C 580 h e0 45
+C 580 g DUW
+C 581 h e0 46
+C 581 g D|A
+C 582 h e0 48
+C 582 g E?Y
+C 583 h e0 49
+C 583 g E9F
+C 584 h e0 4b
+C 584 g FeB
+C 585 h e0 4c
+C 585 g CW)
+C 586 h e0 4e
+C 586 g EBJ
+C 587 h e0 4f
+C 587 g D{I
+C 588 h e0 51
+C 588 g FW9
+C 589 h e0 52
+C 589 g FZI
+C 590 h e0 54
+C 590 g DtD
+U 591 Down
+C 592 h df 54
+C 592 g EER
+D 592 Left
+C 593 h dd 54
+C 593 g FU(
+C 594 h dc 54
+C 594 g G&|
+C 595 h da 54
+C 595 g H;{
+C 596 h d9 54
+C 596 g C|6
+C 597 h d7 54
+C 597 g F6(
+C 598 h d6 54
+C 598 g Hh8
+C 599 g M`
+U 599 Left
+C 607 g ET,
+C 610 g DHX
+C 616 g Gg.
+C 624 g C!m
+Q 625 3

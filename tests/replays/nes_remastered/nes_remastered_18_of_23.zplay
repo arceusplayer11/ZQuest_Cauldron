@@ -1,3 +1,1412 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:518fa3022324b6fd2f4be0b6d64eb0e84121ee9078e4760073018db72c56ade3
-size 20106
+M author NightmareJames
+M debug true
+M frames 813
+M length 1396
+M next nes_remastered_19_of_23.zplay
+M parent_replay_frame_offset 579282
+M qst nes_remastered.qst
+M qst_hash E1A09F6235F5AEEFAAD254E74E88E875
+M qst_title 5th Quest - Nightmare
+M sav nes_remastered_18_of_23.sav
+M sync_rng true
+M time_created Sun Oct 30 01:40:44 2022
+M time_updated Wed Jul 17 23:41:02 2024
+M uuid e67f8b48-3611-4342-a0a9-a4d34fb9ae7f
+M version 2
+M zc_version_updated 3.0.0-prerelease.58+2024-07-07.local
+C 0 init_game
+R 0 0 1 1667237559
+R 0 2 257 1849759965
+C 0 dmap=0 Overworld Normal
+C 0 scr=119
+C 0 h 78 50
+C 0 g Hx=
+D 0 Right
+C 1 h 79 50
+C 1 g Dn<
+C 2 sfx Message
+C 2 h 7a 50
+C 2 g D$S
+C 3 h 7c 50
+C 3 g F6Q
+C 4 sfx Message
+C 4 h 7d 50
+C 4 g Gf!
+C 5 h 7f 50
+C 5 g GA@
+D 5 R
+C 6 sfx Message
+C 6 h 80 50
+C 6 g "u
+C 7 h 81 50
+C 7 g D"X
+C 8 sfx Message
+C 8 h 82 50
+C 8 g E0&
+C 9 h 84 50
+C 9 g H)S
+C 10 sfx Message
+C 10 h 85 50
+C 10 g HI3
+C 11 h 87 50
+C 11 g Goz
+C 12 sfx Message
+C 12 h 88 50
+C 12 g Ci}
+U 12 R
+C 13 h 89 50
+C 13 g Far
+C 14 sfx Message
+C 14 h 8a 50
+C 14 g Hx~
+C 15 h 8c 50
+C 15 g G2T
+C 16 sfx Message
+C 16 h 8d 50
+C 16 g F2=
+C 17 h 8f 50
+C 17 g z}
+C 18 sfx Message
+C 18 h 90 50
+C 18 g Ete
+D 18 R
+C 19 h 91 50
+C 19 g Pm
+C 20 sfx Message
+C 20 h 92 50
+C 20 g Bar
+C 21 h 94 50
+C 21 g D$#
+C 22 sfx Message
+C 22 h 95 50
+C 22 g BKC
+C 23 h 97 50
+C 23 g EPf
+C 24 sfx Message
+C 24 h 98 50
+C 24 g HRx
+C 25 h 99 50
+C 25 g G}l
+U 25 R
+C 26 sfx Message
+C 26 h 9a 50
+C 26 g EK5
+C 27 h 9c 50
+C 27 g HnC
+C 28 sfx Message
+C 28 h 9d 50
+C 28 g F#o
+C 29 h 9f 50
+C 29 g C+*
+C 30 sfx Message
+C 30 h a0 50
+C 30 g BbJ
+C 31 h a1 50
+C 31 g Bca
+C 32 sfx Message
+C 32 h a2 50
+C 32 g Hlg
+C 33 h a4 50
+C 33 g $5
+C 34 sfx Message
+C 34 h a5 50
+C 34 g B3D
+C 35 h a7 50
+C 35 g CU4
+C 36 sfx Message
+C 36 h a8 50
+C 36 g DT>
+C 37 h a9 50
+C 37 g Bg{
+C 38 sfx Message
+C 38 h aa 50
+C 38 g GRR
+C 39 h ac 50
+C 39 g !}
+C 40 sfx Message
+C 40 h ad 50
+C 40 g G=~
+C 41 h af 50
+C 41 g R2
+C 42 sfx Message
+C 42 h b0 50
+C 42 g G+,
+C 43 h b1 50
+C 43 g B0:
+C 44 sfx Message
+C 44 h b2 50
+C 44 g GVK
+C 45 h b4 50
+C 45 g G%a
+C 46 sfx Message
+C 46 h b5 50
+C 46 g G`h
+C 47 h b7 50
+C 47 g Dw2
+C 48 sfx Message
+C 48 h b8 50
+C 48 g e`
+C 49 h b9 50
+C 49 g Dy2
+C 50 sfx Message
+C 50 h ba 50
+C 50 g H!C
+D 50 R
+C 51 h bc 50
+C 51 g H7{
+C 52 sfx Message
+C 52 h bd 50
+C 52 g C`D
+C 53 h bf 50
+C 53 g HzS
+C 54 sfx Message
+C 54 h c0 50
+C 54 g HFD
+C 55 h c1 50
+C 55 g C,D
+C 56 sfx Message
+C 56 h c2 50
+C 56 g E?4
+C 57 h c4 50
+C 57 g B;E
+C 58 sfx Message
+C 58 h c5 50
+C 58 g Dqx
+C 59 h c7 50
+C 59 g xc
+C 60 sfx Message
+C 60 h c8 50
+C 60 g HuZ
+C 61 h c9 50
+C 61 g D~Y
+U 61 R
+C 62 sfx Message
+C 62 h ca 50
+C 62 g Gu2
+C 63 h cc 50
+C 63 g BO$
+C 64 sfx Message
+C 64 h cd 50
+C 64 g EpQ
+C 65 h cf 50
+C 65 g Ga+
+C 66 sfx Message
+C 66 h d0 50
+C 66 g Er[
+C 67 h d1 50
+C 67 g CQu
+C 68 sfx Message
+C 68 h d2 50
+C 68 g E_Z
+C 69 h d4 50
+C 69 g EWM
+C 70 sfx Message
+C 70 h d5 50
+C 70 g G|x
+C 71 h d7 50
+C 71 g H#|
+C 72 sfx Message
+C 72 h d8 50
+C 72 g (I
+C 73 h d9 50
+C 73 g G#<
+C 74 sfx Message
+C 74 h da 50
+C 74 g Dl_
+C 75 h dc 50
+C 75 g FHt
+C 76 sfx Message
+C 76 h dd 50
+C 76 g B>g
+C 77 h df 50
+C 77 g FVi
+C 78 sfx Message
+C 78 h e0 50
+C 78 g E0=
+C 79 h e1 50
+C 79 g C(Z
+C 80 sfx Message
+C 80 h e2 50
+C 80 g Bwr
+C 81 h e4 50
+C 81 g Dri
+C 82 sfx Message
+C 82 h e5 50
+C 82 g CMX
+C 83 h e7 50
+C 83 g F4A
+C 84 sfx Message
+C 84 h e8 50
+C 84 g EYY
+C 85 h e9 50
+C 85 g D&d
+C 86 sfx Message
+C 86 h ea 50
+C 86 g Hf:
+C 87 h ec 50
+C 87 g Cz7
+C 88 sfx Message
+C 88 h ed 50
+C 88 g Ca
+C 89 h ef 50
+C 89 g Hl+
+C 90 sfx Message
+C 90 h f0 50
+C 90 g Fm$
+C 91 scr=120
+R 91 0 257 1667237563
+C 91 g F70
+C 92 g &W
+C 93 g B1*
+C 94 g D~F
+C 95 g B.F
+C 96 g Hd:
+C 97 g *`
+C 98 g Hck
+C 99 g C6@
+C 100 g F#(
+C 101 g Fdv
+C 102 g DA9
+C 103 g Fip
+C 104 g Dcf
+C 105 g d|
+C 106 g CtS
+C 107 g C`M
+C 108 g 9:
+C 109 g DEK
+C 110 g Cn(
+C 111 g C$y
+C 112 g E`c
+C 113 g D&)
+C 114 g CCY
+C 115 g Bmp
+C 116 g CP`
+C 117 g C~m
+C 118 g F|%
+C 119 g DA*
+C 120 g E,l
+C 121 g [R
+C 122 g D?p
+C 123 g Flh
+C 124 g G&w
+C 125 g Hr7
+C 126 g G6"
+C 127 g Ctj
+C 128 g FeZ
+C 129 g B*>
+C 130 g Djz
+C 131 g B"^
+C 132 g DN^
+C 133 g BKE
+C 134 g CYD
+C 135 g Etf
+C 136 g D]B
+C 137 g CjS
+C 138 g FL8
+C 139 g Eb}
+C 140 g E=4
+C 141 g BXT
+C 142 g B^e
+C 143 g o"
+C 144 g HfC
+C 145 g DSB
+C 146 g HgH
+C 147 g !L
+C 148 g H6T
+C 149 g ]p
+C 150 g }N
+C 151 g BNp
+C 152 g F]J
+C 153 g Hao
+C 154 g F:B
+C 155 g C"f
+C 156 g p/
+C 157 h 0 50
+C 158 sfx Message
+C 158 h 1 50
+C 158 g G}?
+C 159 h 2 50
+C 159 g C}(
+C 160 sfx Message
+C 160 h 4 50
+C 160 g z,
+C 161 h 5 50
+C 161 g D__
+C 162 sfx Message
+C 162 h 7 50
+C 162 g Fnm
+C 163 h 8 50
+C 163 g E(/
+C 164 sfx Message
+C 164 h 9 50
+C 164 g DUp
+C 165 h a 50
+C 165 g F9[
+C 166 sfx Message
+C 166 h c 50
+C 166 g B.z
+C 167 h d 50
+C 167 g B!%
+C 168 sfx Message
+C 168 h f 50
+C 168 g D,@
+C 169 h 10 50
+C 169 g G(z
+C 170 sfx Message
+C 170 h 11 50
+C 170 g DdT
+C 171 h 12 50
+C 171 g CKO
+C 172 sfx Message
+C 172 h 14 50
+C 172 g CJ8
+C 173 h 15 50
+C 173 g ETR
+C 174 sfx Message
+C 174 h 17 50
+C 174 g FSV
+C 175 h 18 50
+C 175 g HT0
+C 176 sfx Message
+C 176 h 19 50
+C 176 g FN?
+C 177 h 1a 50
+C 177 g Et#
+C 178 sfx Message
+C 178 h 1c 50
+C 178 g HF+
+C 179 h 1d 50
+C 179 g CBD
+C 180 sfx Message
+C 180 h 1f 50
+C 180 g H+K
+C 181 h 20 50
+C 181 g BR>
+C 182 sfx Message
+C 182 h 21 50
+C 182 g Dfu
+C 183 h 22 50
+C 183 g D+2
+C 184 sfx Message
+C 184 h 24 50
+C 184 g C%X
+C 185 h 25 50
+C 185 g FLn
+C 186 sfx Message
+C 186 h 27 50
+C 186 g Sh
+C 187 h 28 50
+C 187 g E<8
+C 188 sfx Message
+C 188 h 29 50
+C 188 g vQ
+D 188 Down
+C 189 h 2a 50
+C 189 g C@[
+C 190 sfx Message
+C 190 h 2c 50
+C 190 g EQ$
+C 191 h 2d 50
+C 191 g H+>
+U 191 Right
+C 192 sfx Message
+C 192 h 2f 50
+C 192 g D!^
+C 193 h 30 50
+C 193 g Hl^
+C 194 sfx Message
+C 194 h 30 51
+C 194 g //
+C 195 h 30 52
+C 195 g C8g
+C 196 sfx Message
+C 196 h 30 54
+C 196 g "y
+C 197 h 30 55
+C 197 g RB
+C 198 sfx Message
+C 198 h 30 57
+C 198 g CUB
+C 199 h 30 58
+C 199 g G[V
+C 200 sfx Message
+C 200 h 30 59
+C 200 g Hyf
+C 201 h 30 5a
+C 201 g HSi
+C 202 sfx Message
+C 202 h 30 5c
+C 202 g Drq
+C 203 h 30 5d
+C 203 g Egx
+C 204 sfx Message
+C 204 h 30 5f
+C 204 g CP_
+C 205 h 30 60
+C 205 g C`7
+C 206 sfx Message
+C 206 h 30 61
+C 206 g B~C
+C 207 h 30 62
+C 207 g F5?
+C 208 sfx Message
+C 208 h 30 64
+C 208 g GW^
+C 209 h 30 65
+C 209 g H3*
+C 210 sfx Message
+C 210 h 30 67
+C 210 g FG{
+C 211 h 30 68
+C 211 g Bdm
+C 212 sfx Message
+C 212 h 30 69
+C 212 g CbB
+C 213 h 30 6a
+C 213 g F>C
+C 214 sfx Message
+C 214 h 30 6c
+C 214 g EO~
+C 215 h 30 6d
+C 215 g GZ)
+C 216 sfx Message
+C 216 h 30 6f
+C 216 g B<a
+C 217 h 30 70
+C 217 g G"G
+C 218 sfx Message
+C 218 h 30 71
+C 218 g D(V
+C 219 h 30 72
+C 219 g HF1
+C 220 sfx Message
+C 220 h 30 74
+C 220 g CEY
+C 221 h 30 75
+C 221 g CN?
+C 222 sfx Message
+C 222 h 30 77
+C 222 g Gbk
+C 223 h 30 78
+C 223 g H]r
+C 224 sfx Message
+C 224 h 30 79
+C 224 g EIG
+C 225 h 30 7a
+C 225 g C3$
+D 225 Right
+C 226 sfx Message
+C 226 h 30 7c
+C 226 g Do*
+C 227 h 30 7d
+C 227 g Q.
+U 227 Down
+C 228 sfx Message
+C 228 h 30 7f
+C 228 g GR]
+C 229 h 30 80
+C 229 g HQ2
+C 230 sfx Message
+C 230 h 31 80
+C 230 g C5%
+C 231 h 32 80
+C 231 g G@
+C 232 sfx Message
+C 232 h 34 80
+C 232 g B.Y
+C 233 h 35 80
+C 233 g CF}
+C 234 sfx Message
+C 234 h 37 80
+C 234 g EF7
+C 235 h 38 80
+C 235 g BI~
+C 236 sfx Message
+C 236 h 39 80
+C 236 g ElQ
+D 236 Up
+C 237 h 3a 80
+C 237 g H]C
+C 238 sfx Message
+C 238 h 3c 80
+C 238 g ~Q
+C 239 h 3d 80
+C 239 g G#.
+U 239 Right
+C 240 sfx Message
+C 240 h 3f 80
+C 240 g Be_
+C 241 h 40 80
+C 241 g GRc
+C 242 sfx Message
+C 242 h 40 7f
+C 242 g FSN
+C 243 h 40 7e
+C 243 g ErG
+C 244 sfx Message
+C 244 h 40 7d
+C 244 g C$u
+C 245 h 40 7b
+C 245 g Hdt
+C 246 sfx Message
+C 246 h 40 7a
+C 246 g D4,
+C 247 h 40 78
+C 247 g t9
+D 247 B
+C 248 sfx Fire
+C 248 sfx Message
+C 248 g BNE
+U 248 Up
+C 249 g Ha0
+C 250 sfx Message
+C 250 g G*Q
+C 251 g E8U
+C 252 sfx Message
+C 252 g Fzr
+C 253 g BJ(
+C 254 sfx Message
+C 254 g F/p
+C 255 g D1H
+C 256 sfx Message
+C 256 g CO5
+C 257 g C5#
+C 258 sfx Message
+C 258 g CQ6
+C 259 g GA`
+C 260 sfx Message
+C 260 g Ge5
+C 261 g 5"
+C 262 sfx Message
+C 262 g C3Z
+C 263 g E24
+U 263 B
+C 264 sfx Message
+C 264 g C(t
+C 265 g Hq`
+C 266 sfx Message
+C 266 g E%S
+C 267 g GVP
+C 268 sfx Message
+C 268 g D(~
+C 269 g C<:
+C 270 sfx Message
+C 270 g G0j
+C 271 g E60
+C 272 sfx Message
+C 272 g FY/
+C 273 g D)B
+C 274 sfx Message
+C 274 g EM*
+C 275 g GI>
+C 276 sfx Message
+C 276 g nu
+C 277 g Ez1
+C 278 sfx Message
+C 278 g E&}
+C 279 g D$w
+C 280 sfx Message
+C 280 g :$
+C 281 g F#Z
+C 282 sfx Message
+C 282 g EiI
+C 283 g Ej^
+C 284 sfx Message
+C 284 g H[3
+C 285 g Bl*
+C 286 sfx Message
+C 286 g E6:
+C 287 g 1i
+C 288 sfx Message
+C 288 g H6,
+C 289 g Bel
+D 289 Up
+C 290 sfx Message
+C 290 h 40 77
+C 290 g F2l
+C 291 h 40 76
+C 291 g Dwb
+C 292 sfx Message
+C 292 h 40 75
+C 292 g F4$
+C 293 h 40 73
+C 293 g z;
+C 294 sfx Message
+C 294 h 40 72
+C 294 g DgM
+C 295 h 40 70
+C 295 g E9>
+C 296 sfx Message
+C 296 h 40 6f
+C 296 g E&!
+C 297 h 40 6e
+C 297 g Fss
+C 298 sfx Message
+C 298 h 40 6d
+C 298 g H4k
+C 299 h 40 6b
+C 299 g Ca;
+C 300 sfx Message
+C 300 h 40 6a
+C 300 g C<~
+C 301 h 40 68
+C 301 g C.C
+C 302 sfx Message
+C 302 g G<A
+C 303 g G:K
+C 304 sfx Message
+C 304 g dJ
+C 305 g FL8
+C 306 sfx Message
+C 306 g BCs
+C 307 g EX4
+C 308 sfx Message
+C 308 g Fgy
+C 309 g Gp>
+C 310 sfx Message
+C 310 g Bn"
+C 311 g C]s
+C 312 sfx Message
+C 312 g E/!
+C 313 g D<t
+C 314 sfx Message
+C 314 g CyS
+C 315 g 9b
+C 316 sfx Message
+C 316 g Dfj
+C 317 g BiZ
+C 318 sfx Message
+C 318 g E/L
+C 319 g Fsp
+C 320 sfx Message
+C 320 g CO!
+C 321 g dZ
+C 322 sfx Message
+C 322 g >R
+C 323 g ,5
+C 324 sfx Message
+C 324 g H3%
+C 325 g F3Z
+C 326 sfx Message
+C 326 g GI}
+C 327 g C#a
+C 328 sfx Message
+C 328 g H#~
+C 329 g GSu
+C 330 sfx Message
+C 330 g s.
+C 331 g h@
+C 332 sfx Message
+C 332 g D7<
+C 333 g CvY
+C 334 sfx Message
+C 334 g EFs
+C 335 g C4i
+C 336 sfx Message
+C 336 g D@+
+C 337 g }@
+C 338 sfx Message
+C 338 g H<
+C 339 g Fr%
+C 340 sfx Message
+C 340 g G&u
+C 341 g F/&
+C 342 trigger secrets scr=120
+C 342 sfx Secret chime
+C 342 map 0 scr 120 flag Secrets
+C 342 sfx Message
+C 342 g HRg
+C 343 h 40 67
+C 343 g C(}
+C 344 sfx Message
+C 344 h 40 66
+C 344 g DeL
+C 345 h 40 65
+C 345 g T0
+C 346 sfx Message
+C 346 h 40 63
+C 346 g F!y
+C 347 h 40 62
+C 347 g E70
+C 348 dmap=0 Overworld Normal
+C 348 scr=128
+R 348 0 257 1667237568
+C 348 trigger secrets scr=128
+C 348 sfx Message
+C 348 h 70 98
+C 348 g E_C
+U 348 Up
+D 348 A
+C 349 sfx Sword
+C 349 g DLa
+C 350 sfx Message
+C 350 g C<d
+C 351 g BX#
+C 352 sfx Message
+C 353 g GSV
+C 354 sfx Message
+C 354 g Cp_
+C 355 g E)9
+C 356 sfx Message
+C 356 g B?Z
+C 357 g HU
+C 358 sfx Message
+C 359 g mD
+C 360 sfx Message
+C 360 g D%B
+C 361 g Coj
+C 362 sfx Message
+C 362 g FA
+C 363 g 5b
+C 364 sfx Message
+C 365 g Co*
+C 366 sfx Message
+C 366 g ld
+C 367 g Fg=
+C 368 sfx Message
+C 368 sfx Message
+C 369 g H]W
+C 370 sfx Message
+C 371 g C4^
+C 372 sfx Message
+C 372 g Hqb
+C 373 g CQG
+C 374 sfx Message
+C 374 sfx Message
+C 375 g DI|
+C 376 sfx Message
+C 377 g J2
+C 378 sfx Message
+C 378 g Ckw
+C 379 g Bu0
+C 380 sfx Message
+C 380 sfx Message
+C 381 g E19
+C 382 sfx Message
+C 383 g "]
+C 384 sfx Message
+C 384 g Bvt
+C 385 g HbW
+C 386 sfx Message
+C 386 sfx Message
+C 387 g H@x
+C 388 sfx Message
+C 389 g EQu
+C 390 sfx Message
+C 390 g sw
+C 391 g H:f
+C 392 sfx Message
+C 392 sfx Message
+C 393 g HdD
+C 394 sfx Message
+C 395 g FI#
+C 396 sfx Message
+C 396 g FL[
+C 397 g ,q
+C 398 sfx Message
+C 398 sfx Message
+C 399 g C/H
+C 400 sfx Message
+C 401 g Gdk
+C 402 sfx Message
+C 402 g Bf*
+C 403 g G8]
+C 404 sfx Message
+C 404 sfx Message
+C 405 g Ex
+C 406 sfx Message
+C 407 g ENs
+C 408 sfx Message
+C 408 g BEA
+C 409 g C2Q
+C 410 sfx Message
+C 410 sfx Message
+C 411 g uo
+C 412 sfx Message
+C 413 g B&u
+C 414 sfx Message
+C 414 g G^R
+C 415 g F"z
+C 416 sfx Message
+C 416 sfx Message
+C 417 g E,p
+C 418 sfx Message
+C 419 g B*X
+C 420 sfx Message
+C 420 g D1g
+C 421 g HzA
+C 422 sfx Message
+C 422 sfx Message
+C 423 g B=b
+C 424 sfx Message
+C 425 g EM4
+C 426 sfx Message
+C 426 g 4S
+C 427 g #N
+C 428 sfx Message
+C 428 sfx Message
+C 429 g nb
+C 430 sfx Message
+C 431 g C%~
+C 432 sfx Message
+C 432 g $e
+C 433 g C)b
+C 434 sfx Message
+C 434 sfx Message
+C 435 g HhZ
+C 436 sfx Message
+C 437 g xQ
+C 438 sfx Message
+C 438 g ju
+C 439 g D(%
+C 440 sfx Message
+C 440 sfx Message
+C 441 g CMx
+C 442 sfx Message
+C 443 g G_w
+C 444 sfx Message
+C 444 g ESp
+C 445 g C%X
+C 446 sfx Message
+C 446 sfx Message
+C 447 g BFH
+C 448 sfx Message
+C 449 g Ez$
+C 450 sfx Message
+C 450 g 6[
+C 451 g HOJ
+C 452 sfx Message
+C 452 sfx Message
+C 453 g BNL
+C 454 sfx Message
+C 455 g CY~
+C 456 sfx Message
+C 456 g H[:
+C 457 g EQm
+C 458 sfx Message
+C 458 sfx Message
+C 459 g C+q
+C 460 sfx Message
+C 461 g E+/
+C 462 sfx Message
+C 462 g Hf4
+C 463 g Cj#
+D 463 Up
+C 464 sfx Message
+C 464 sfx Message
+C 465 g G$9
+C 466 sfx Message
+C 467 g CU#
+C 468 sfx Message
+C 468 g EC+
+C 469 g E7]
+C 470 sfx Message
+C 470 sfx Message
+C 471 g F/^
+C 472 sfx Message
+C 473 g >t
+C 474 sfx Message
+C 474 g F:4
+C 475 g EIS
+C 476 sfx Message
+C 476 sfx Message
+C 477 g Zg
+C 478 sfx Message
+C 479 g Ep%
+C 480 sfx Message
+C 480 g D<I
+C 481 g Dq|
+C 482 sfx Message
+C 482 sfx Message
+C 483 g DMP
+C 484 sfx Message
+U 484 A
+C 485 g F$<
+C 486 sfx Message
+C 486 g Hij
+C 487 g D9=
+C 488 sfx Message
+C 488 sfx Message
+C 489 g Ha9
+C 490 sfx Message
+C 491 g *x
+C 492 sfx Message
+C 492 g BUU
+C 493 g GjD
+C 494 sfx Message
+C 494 sfx Message
+C 495 g Cw<
+C 496 sfx Message
+C 497 g BY@
+C 498 sfx Message
+C 498 g ()
+C 499 g ExO
+C 500 sfx Message
+C 500 sfx Message
+C 501 g H;y
+C 502 sfx Message
+C 503 g Gf}
+C 504 sfx Message
+C 504 g D}h
+C 505 g D./
+D 505 Start
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 sfx Message
+C 506 g GVv
+U 506 Up
+U 506 Start
+C 507 g EaQ
+C 508 sfx Message
+C 508 g FZs
+C 509 g GU[
+C 510 sfx Message
+C 510 g C|>
+C 512 sfx Message
+C 512 g BNz
+D 512 Start
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 sfx Message
+C 513 g DD/
+D 513 Up
+U 513 Start
+C 514 sfx Message
+C 514 g FOP
+C 515 g Zx
+C 516 sfx Message
+C 517 g H]|
+C 518 sfx Message
+C 518 g F,+
+C 519 sfx Message
+C 519 g FnN
+C 520 sfx Message
+C 520 g GrR
+C 521 g HEl
+C 522 sfx Message
+C 523 g H9_
+C 524 sfx Message
+C 524 g HzT
+C 525 sfx Message
+C 525 g Fl0
+C 526 sfx Message
+C 526 h 70 97
+C 526 g CuM
+C 527 h 70 96
+C 527 g Be0
+C 528 sfx Message
+C 528 h 70 95
+C 528 g D*1
+C 529 h 70 93
+C 529 g H,/
+C 530 sfx Message
+C 530 h 70 92
+C 530 g ESi
+C 531 h 70 90
+C 531 g pJ
+C 532 sfx Message
+C 532 h 70 8f
+C 532 g DcP
+C 533 h 70 8e
+C 533 g oA
+C 534 sfx Message
+C 534 h 70 8d
+C 534 g Egv
+C 535 h 70 8b
+C 535 g D4h
+C 536 sfx Message
+C 536 h 70 8a
+C 536 g "}
+C 537 h 70 88
+C 537 g HqN
+C 538 sfx Message
+C 538 h 70 87
+C 538 g GWh
+C 539 h 70 86
+C 539 g FS=
+C 540 sfx Message
+C 540 h 70 85
+C 540 g B7>
+C 541 h 70 83
+C 541 g F>c
+C 542 sfx Message
+C 542 h 70 82
+C 542 g HX3
+C 543 h 70 80
+C 543 g D]~
+C 544 sfx Message
+C 544 h 70 7f
+C 544 g H!|
+C 545 h 70 7e
+C 545 g G]f
+C 546 sfx Message
+C 546 h 70 7d
+C 546 g Fvg
+C 547 h 70 7b
+C 547 g Dhu
+C 548 sfx Message
+C 548 h 70 7a
+C 548 g ByD
+C 549 h 70 78
+C 549 g Dy{
+C 550 sfx Message
+C 550 h 70 77
+C 550 g EGj
+C 551 h 70 76
+C 551 g GhI
+C 552 sfx Message
+C 552 h 70 75
+C 552 g Cup
+C 553 h 70 73
+C 553 g GQ!
+C 554 sfx Message
+C 554 h 70 72
+C 554 g Hv.
+C 555 h 70 70
+C 555 g B}o
+C 556 sfx Message
+C 556 h 70 6f
+C 556 g H=,
+C 557 h 70 6e
+C 557 g E9]
+C 558 sfx Message
+C 558 h 70 6d
+C 558 g Fh|
+C 559 h 70 6b
+C 559 g Eod
+C 560 sfx Message
+C 560 h 70 6a
+C 560 g EJ(
+C 561 h 70 68
+C 561 g HkP
+C 562 sfx Message
+C 562 h 70 67
+C 562 g E2*
+C 563 h 70 66
+C 563 g E9|
+C 564 sfx Message
+C 564 h 70 65
+C 564 g Jn
+C 565 h 70 63
+C 565 g Bf_
+C 566 sfx Message
+C 566 h 70 62
+C 566 g BZ2
+C 567 h 70 60
+C 567 g B)I
+C 568 sfx Message
+C 568 h 70 5f
+C 568 g F8m
+D 568 Left
+C 569 h 70 5e
+C 569 g Da6
+U 569 Up
+C 570 sfx Message
+C 570 h 70 5d
+C 570 g H@M
+C 571 h 70 5b
+C 571 g BRx
+C 572 sfx Message
+C 572 h 70 5a
+C 572 g D*@
+C 573 h 70 58
+C 573 g DlM
+C 574 sfx Message
+C 574 h 6f 58
+C 574 g H)U
+C 575 h 6e 58
+C 575 g HzX
+C 576 sfx Message
+C 576 h 6d 58
+C 576 g Eb2
+C 577 h 6b 58
+C 577 g Be?
+C 578 sfx Message
+C 578 h 6a 58
+C 578 g D$(
+C 579 h 68 58
+C 579 g E{s
+C 580 sfx Message
+C 580 h 67 58
+C 580 g E{z
+C 581 h 66 58
+C 581 g B=d
+C 582 sfx Message
+C 582 h 65 58
+C 582 g DE*
+C 583 h 63 58
+C 583 g C0!
+C 584 sfx Message
+C 584 h 62 58
+C 584 g CY]
+C 585 h 60 58
+C 585 g H2%
+C 586 sfx Message
+C 586 h 5f 58
+C 586 g D?D
+C 587 h 5e 58
+C 587 g H!o
+C 588 sfx Message
+C 588 h 5d 58
+C 588 g Fyh
+C 589 h 5b 58
+C 589 g B[g
+C 590 sfx Message
+C 590 h 5a 58
+C 590 g GlA
+C 591 getitem Potion 2 (Red)
+C 591 sfx Item pickup 2
+C 591 sfx Item fanfare
+C 591 h 58 58
+C 591 g C~e
+C 592 sfx Message
+C 592 g FPB
+C 593 g G,|
+C 594 sfx Message
+C 594 g Kl
+C 595 g BlK
+C 596 sfx Message
+C 596 g G{Q
+C 597 g Fet
+C 598 sfx Message
+C 598 g Hw1
+C 599 g DNC
+C 600 sfx Message
+C 600 g GdE
+C 601 g GlY
+C 602 sfx Message
+C 602 g Cny
+C 603 g Bs"
+C 604 sfx Message
+C 604 g Ix
+C 605 g Cld
+C 606 sfx Message
+C 606 g GFT
+U 606 Left
+C 607 g B#2
+C 608 sfx Message
+C 608 g GYm
+C 609 g F($
+C 610 sfx Message
+C 610 g GVD
+C 611 g G8
+C 612 sfx Message
+C 612 g Bg4
+C 613 g HKH
+C 614 sfx Message
+C 614 g E+]
+C 615 g ,c
+C 616 sfx Message
+C 616 g D^I
+C 617 g G00
+C 618 sfx Message
+C 618 g Ca=
+C 619 g dy
+C 620 sfx Message
+C 620 g B]Q
+C 621 g ETv
+C 622 sfx Message
+C 622 g HBA
+C 623 g H/U
+C 624 sfx Message
+C 624 g Gcz
+C 625 g F@K
+C 626 sfx Message
+C 626 g C6,
+C 627 g BZF
+C 628 sfx Message
+C 628 g GUx
+C 629 g FT,
+C 630 sfx Message
+C 630 g Gj~
+C 631 g Bkr
+C 632 sfx Message
+C 632 g D#a
+C 633 g Gfc
+C 634 sfx Message
+C 634 g Ew:
+C 635 g DN,
+C 636 sfx Message
+C 636 g E3]
+C 637 g C4$
+C 638 sfx Message
+C 638 g Cw=
+C 639 g CNl
+C 640 sfx Message
+C 640 g E#m
+C 641 g Cyg
+C 642 sfx Message
+C 642 g H]a
+C 643 g 7f
+C 644 sfx Message
+C 644 g F$K
+C 645 g ::
+C 646 sfx Message
+C 646 g C_l
+C 647 g E|B
+C 648 sfx Message
+C 648 g G[x
+C 649 g GXw
+C 650 sfx Message
+C 650 g BI^
+C 651 g F;y
+C 652 sfx Message
+C 652 g D<+
+C 653 g H<k
+C 654 sfx Message
+C 654 g DtX
+C 655 g D<{
+C 656 sfx Message
+C 656 g F[j
+C 657 enemy died Ama
+C 657 g Gdi
+C 658 sfx Message
+C 659 g C.}
+C 660 sfx Message
+C 661 g F<Q
+C 662 sfx Message
+C 662 g DSr
+D 662 Start
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 sfx Message
+C 663 g DKQ
+U 663 Start
+C 664 sfx Message
+C 664 g H^B
+C 666 sfx Message
+C 666 g G;u
+C 667 g <N
+C 668 sfx Message
+C 668 g Ez>
+C 670 sfx Message
+C 670 g BNW
+C 672 sfx Message
+C 672 g [D
+C 674 sfx Message
+C 674 g zf
+C 675 g Bml
+C 676 sfx Message
+C 676 g FO.
+C 678 sfx Message
+C 678 g H:q
+C 680 sfx Message
+C 680 g Bl*
+C 682 sfx Message
+C 682 g E)]
+C 683 g Qf
+C 684 sfx Message
+C 684 g y6
+C 686 sfx Message
+C 686 g B$N
+C 688 sfx Message
+C 688 g E`T
+D 689 Start
+C 690 sfx Message
+Q 690 1
+C 690 g H4~
+C 693 g Fx>
+U 697 Start
+D 713 Down
+C 714 sfx Shield is hit
+C 714 g FP"
+U 720 Down
+D 748 Start
+C 752 g F%R
+U 755 Start
+C 756 g FP"
+C 760 g F%R
+C 764 g FP"
+C 768 g F%R
+C 772 g FP"
+C 776 g F%R
+C 780 g FP"
+C 784 g F%R
+C 788 g FP"
+C 792 g F%R
+C 796 g FP"
+C 800 g F%R
+C 804 g FP"
+C 808 g F%R
+C 812 g FP"
+C 813 game_over selection made
+C 813 game_over
+C 813 save game

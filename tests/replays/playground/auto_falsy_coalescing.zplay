@@ -1,3 +1,98 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f56099a14036d93cd4cc683499d998ab5385c6e4d2f7205186b3620fbfefb502
-size 1775
+M debug true
+M frames 67
+M length 79
+M name falsy_coalescing
+M qst playground.qst
+M qst_hash 1927C077BCD9A039C23E8657BBD16B97
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Fri Mar 13 19:43:26 2026
+M time_updated Fri Mar 13 19:53:26 2026
+M uuid bec94250-2180-4334-9759-0bff4a9d0d78
+M version latest
+M zc_version_created 3.0.0-prerelease.165+2026-03-13.local
+M zc_version_updated 3.0.0-prerelease.165+2026-03-13.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1773456206
+R 0 2 257 2071984358
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=0
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g GE3
+C 3 g B1X
+C 4 g B3"
+C 5 g HpO
+C 6 g FL^
+C 7 g HIP
+C 8 g Sg
+C 9 g Cax
+C 10 g C92
+C 11 g 0y
+C 12 g DHI
+C 13 g CC8
+C 14 g B0{
+C 15 g By`
+C 16 g CWs
+C 17 g Gs%
+C 18 g B`"
+C 19 g EJD
+C 20 g B]a
+C 21 g I6
+C 22 g E7&
+C 23 g 66
+C 24 g EWR
+C 25 g o7
+C 26 g C+;
+C 27 g Ga_
+C 28 g Gm.
+C 29 g G24
+C 30 g GQ,
+C 31 g C(Z
+C 32 g Fni
+C 33 g ELT
+C 34 g ESq
+C 35 g C2#
+C 36 g DxJ
+C 37 g GRJ
+C 38 g F%j
+C 39 g FiD
+C 40 g EUU
+C 41 g FTQ
+C 42 g D8(
+C 43 g UL
+C 44 g Cp4
+C 45 g Bn=
+C 46 g FNh
+C 47 g CU=
+C 48 g Fok
+C 49 g GUV
+C 50 g Ghe
+C 51 g E2@
+C 52 g B_u
+C 53 g D"u
+C 54 g G#p
+C 55 g Hmy
+C 56 g D+H
+C 57 g FzV
+C 58 g C0d
+C 59 g Ea%
+C 60 g FUH
+C 61 g E;j
+C 62 g G0B
+C 66 Trace: [Test] Running falsy_coalescing
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/falsy_coalescing.zs:15
+C 67 Trace: [Test] done
+C 67   at tests/scripts/playground/auto/test_runner.zs:17
+C 67   at tests/scripts/playground/auto/falsy_coalescing.zs:76

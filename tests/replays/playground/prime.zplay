@@ -1,3 +1,108 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2a5c19a0a54d2d4f9ea393310f15d124dc1b1607dbcc094b8ab88ef14c5603d1
-size 1926
+M debug true
+M frames 69
+M length 90
+M qst playground.qst
+M qst_hash D54FAAA151B3E992E57289BB621ACFA4
+M qst_modified true
+M script_trace true
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 2
+M sync_rng true
+M test_mode true
+M time_created Mon Jan  9 22:00:06 2023
+M time_updated Sun Feb 15 17:44:28 2026
+M uuid 5e35c3ee-f1d5-4283-9fc5-107a9813601a
+M version latest
+M zc_version_created 2.55.0 Nightly (Alpha 111/112)
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1673330406
+R 0 2 257 1971858558
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=2
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g GE3
+C 3 g B1X
+C 4 g B3"
+C 5 g HpO
+C 6 g FL^
+C 7 g HIP
+C 8 g Sg
+C 9 g BMv
+C 10 g C,A
+C 11 g GLm
+C 12 g B4$
+C 13 g D=V
+C 14 g ^i
+C 15 g Gz$
+C 16 g CWv
+C 17 g G=1
+C 18 g F,(
+C 19 g 7P
+C 20 g CH?
+C 21 g BYe
+C 22 g G_3
+C 23 g B8r
+C 24 g EHV
+C 25 g C{d
+C 26 g B#]
+C 27 g EhM
+C 28 g DUU
+C 29 g Emq
+C 30 g HR;
+C 31 g Drh
+C 32 g H5Y
+C 33 g Bf
+C 34 g Fci
+C 35 g Hy6
+C 36 g F;m
+C 37 g Fdy
+C 38 g F5&
+C 39 g B<0
+C 40 g De_
+C 41 g C|Q
+C 42 g CvB
+C 43 g CxY
+C 44 g G0J
+C 45 g G;`
+C 46 g H?.
+C 47 g H*}
+C 48 g Dt9
+C 49 g 1%
+C 50 g BU3
+C 51 g F8n
+C 52 g Gtg
+C 53 g EZ(
+C 54 g BJp
+C 55 g Hs^
+C 56 g D6}
+C 57 g EH{
+C 58 g F;O
+C 59 g F~&
+C 60 g BY`
+C 61 g FD1
+C 62 g H3~
+C 66 Trace: 2.0000
+C 66   at tests/scripts/playground/prime.zs:13
+C 66 Trace: 3.0000
+C 66   at tests/scripts/playground/prime.zs:13
+C 66 Trace: 643.0000
+C 66   at tests/scripts/playground/prime.zs:13
+C 67 Trace: 2.0000
+C 67   at tests/scripts/playground/prime.zs:13
+C 67 Trace: 3.0000
+C 67   at tests/scripts/playground/prime.zs:13
+C 67 Trace: 643.0000
+C 67   at tests/scripts/playground/prime.zs:13
+C 68 Trace: 2.0000
+C 68   at tests/scripts/playground/prime.zs:13
+C 68 Trace: 3.0000
+C 68   at tests/scripts/playground/prime.zs:13
+C 68 Trace: 643.0000
+C 68   at tests/scripts/playground/prime.zs:13
+Q 69 3

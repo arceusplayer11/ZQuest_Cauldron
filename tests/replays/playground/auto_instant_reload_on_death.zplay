@@ -1,3 +1,255 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fd7f398d629c909e52f902b1312042d20c1bfb1a753181a3585fcb14d460a4fc
-size 3943
+M debug true
+M frames 389
+M length 236
+M name instant_reload_on_death
+M qst playground.qst
+M qst_hash 5C351DCFF0E86D218E221AE5FEFBA146
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Sun Apr 13 15:35:05 2025
+M time_updated Sun Feb 15 17:44:24 2026
+M uuid ba1f189d-a091-4e56-b09c-80729bdb9098
+M version latest
+M zc_version_created 3.0.0-prerelease.98+2025-04-08.local
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1744583705
+R 0 2 257 2043111858
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=0
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g GE3
+C 3 g B1X
+C 4 g B3"
+C 5 g HpO
+C 6 g FL^
+C 7 g HIP
+C 8 g Sg
+C 9 g Cax
+C 10 g C92
+C 11 g 0y
+C 12 g DHI
+C 13 g CC8
+C 14 g B0{
+C 15 g By`
+C 16 g CWs
+C 17 g Gs%
+C 18 g B`"
+C 19 g EJD
+C 20 g B]a
+C 21 g I6
+C 22 g E7&
+C 23 g 66
+C 24 g EWR
+C 25 g o7
+C 26 g C+;
+C 27 g Ga_
+C 28 g Gm.
+C 29 g G24
+C 30 g GQ,
+C 31 g C(Z
+C 32 g Fni
+C 33 g ELT
+C 34 g ESq
+C 35 g C2#
+C 36 g DxJ
+C 37 g GRJ
+C 38 g F%j
+C 39 g FiD
+C 40 g EUU
+C 41 g FTQ
+C 42 g D8(
+C 43 g UL
+C 44 g Cp4
+C 45 g Bn=
+C 46 g FNh
+C 47 g CU=
+C 48 g Fok
+C 49 g GUV
+C 50 g Ghe
+C 51 g E2@
+C 52 g B_u
+C 53 g D"u
+C 54 g G#p
+C 55 g Hmy
+C 56 g D+H
+C 57 g FzV
+C 58 g C0d
+C 59 g Ea%
+C 60 g FUH
+C 61 g E;j
+C 62 g G0B
+C 66 Trace: [Test] Running instant_reload_on_death
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/instant_reload_on_death.zs:7
+C 66 g DsG
+C 67 sfx Link is hit
+C 67 g D"/
+C 68 g wH
+C 70 g FtF
+C 72 g H]f
+C 74 g D"/
+C 76 g wH
+C 78 g FtF
+C 80 g H]f
+C 82 g D"/
+C 84 g wH
+C 86 g FtF
+C 88 g H]f
+C 90 g D"/
+C 92 g wH
+C 94 g FtF
+C 96 g H]f
+C 98 g D"/
+C 127 sfx Link dies
+C 127 g G=U
+C 129 g Ff,
+C 134 g DA}
+C 135 g Btd
+C 139 g Fav
+C 142 g B_9
+C 144 g G=U
+C 149 g C{E
+C 154 g Btd
+C 156 g DA}
+C 159 g B_9
+C 163 g Fav
+C 164 g F?/
+C 169 g C{E
+C 170 g Ff,
+C 174 g DA}
+C 177 g Btd
+C 179 g Fav
+C 184 g G=U
+C 189 g Ff,
+C 191 g C{E
+C 194 g Btd
+C 198 g DA}
+C 199 g B_9
+C 204 g G=U
+C 206 g Dj7
+C 207 g DCu
+C 208 g Ez4
+C 209 g CJI
+C 210 g D,4
+C 211 g G@h
+C 212 g F6o
+C 213 g CYy
+C 214 g Fu1
+C 215 g FY6
+C 216 g DS.
+C 217 g CEz
+C 218 g BR=
+C 219 g H<
+C 220 g Fpm
+C 221 g CuU
+C 222 g DwX
+C 223 g B3:
+C 224 g Hhb
+C 225 g C~0
+C 226 g Ggj
+C 227 g BlE
+C 228 g F0>
+C 229 g CRQ
+C 230 g Cd/
+C 231 g CZb
+C 232 g Hx:
+C 233 g tJ
+C 234 g BY_
+C 235 g Da!
+C 236 g B>K
+C 237 g ,i
+C 261 g F1s
+C 265 g FJ:
+C 269 g CG?
+C 273 g B;@
+C 276 g FJE
+C 322 init_game
+R 322 0 1 1744583711
+R 322 2 257 121389848
+C 322 getitem Shield 1 (Small)
+C 322 dmap=5 TestRunnerDmap
+C 322 scr=0
+C 322 g EvA
+C 323 g GHd
+C 324 g GE3
+C 325 g B1X
+C 326 g B3"
+C 327 g HpO
+C 328 g FL^
+C 329 g HIP
+C 330 g Sg
+C 331 g Cax
+C 332 g C92
+C 333 g 0y
+C 334 g DHI
+C 335 g CC8
+C 336 g B0{
+C 337 g By`
+C 338 g CWs
+C 339 g Gs%
+C 340 g B`"
+C 341 g EJD
+C 342 g B]a
+C 343 g I6
+C 344 g E7&
+C 345 g 66
+C 346 g EWR
+C 347 g o7
+C 348 g C+;
+C 349 g Ga_
+C 350 g Gm.
+C 351 g G24
+C 352 g GQ,
+C 353 g C(Z
+C 354 g Fni
+C 355 g ELT
+C 356 g ESq
+C 357 g C2#
+C 358 g DxJ
+C 359 g GRJ
+C 360 g F%j
+C 361 g FiD
+C 362 g EUU
+C 363 g FTQ
+C 364 g D8(
+C 365 g UL
+C 366 g Cp4
+C 367 g Bn=
+C 368 g FNh
+C 369 g CU=
+C 370 g Fok
+C 371 g GUV
+C 372 g Ghe
+C 373 g E2@
+C 374 g B_u
+C 375 g D"u
+C 376 g G#p
+C 377 g Hmy
+C 378 g D+H
+C 379 g FzV
+C 380 g C0d
+C 381 g Ea%
+C 382 g FUH
+C 383 g E;j
+C 384 g G0B
+C 388 Trace: [Test] Running instant_reload_on_death
+C 388   at tests/scripts/playground/auto/test_runner.zs:91
+C 388 Trace: [Test] started: dmap 5 screen 0
+C 388   at tests/scripts/playground/auto/test_runner.zs:7
+C 388   at tests/scripts/playground/auto/instant_reload_on_death.zs:7
+D 388 A
+C 389 Trace: [Test] done
+C 389   at tests/scripts/playground/auto/test_runner.zs:17
+C 389   at tests/scripts/playground/auto/test_runner.zs:107

@@ -1,3 +1,183 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:3feae7d08aad8abfb2bfe17bd60d18f709368d5e5541e9ff739b8d0c5c932d86
-size 5306
+M debug true
+M frames 69
+M length 164
+M name scopes
+M qst playground.qst
+M qst_hash 8F002FCFFBDE3DA08F104144552E5AF7
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Mon Jan  5 13:42:37 2026
+M time_updated Sat Mar 21 18:15:06 2026
+M uuid fc3dfaea-f51f-4a70-adac-8bb282175a36
+M version latest
+M zc_version_created 3.0.0-prerelease.155+2025-12-29.local
+M zc_version_updated 3.0.0-prerelease.166+2026-03-19.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1767649357
+R 0 2 257 2066177509
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=0
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g GE3
+C 3 g B1X
+C 4 g B3"
+C 5 g HpO
+C 6 g FL^
+C 7 g HIP
+C 8 g Sg
+C 9 g Cax
+C 10 g C92
+C 11 g 0y
+C 12 g DHI
+C 13 g CC8
+C 14 g B0{
+C 15 g By`
+C 16 g CWs
+C 17 g Gs%
+C 18 g B`"
+C 19 g EJD
+C 20 g B]a
+C 21 g I6
+C 22 g E7&
+C 23 g 66
+C 24 g EWR
+C 25 g o7
+C 26 g C+;
+C 27 g Ga_
+C 28 g Gm.
+C 29 g G24
+C 30 g GQ,
+C 31 g C(Z
+C 32 g Fni
+C 33 g ELT
+C 34 g ESq
+C 35 g C2#
+C 36 g DxJ
+C 37 g GRJ
+C 38 g F%j
+C 39 g FiD
+C 40 g EUU
+C 41 g FTQ
+C 42 g D8(
+C 43 g UL
+C 44 g Cp4
+C 45 g Bn=
+C 46 g FNh
+C 47 g CU=
+C 48 g Fok
+C 49 g GUV
+C 50 g Ghe
+C 51 g E2@
+C 52 g B_u
+C 53 g D"u
+C 54 g G#p
+C 55 g Hmy
+C 56 g D+H
+C 57 g FzV
+C 58 g C0d
+C 59 g Ea%
+C 60 g FUH
+C 61 g E;j
+C 62 g G0B
+C 66 Trace: [Test] Running scopes
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/scopes.zs:360
+C 66 Trace: 1337.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:151
+C 66   at tests/scripts/playground/auto/scopes.zs:368
+C 66 Trace: 1337.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:152
+C 66   at tests/scripts/playground/auto/scopes.zs:368
+C 66 Trace: 6.0031
+C 66   at tests/scripts/playground/auto/scopes.zs:154
+C 66   at tests/scripts/playground/auto/scopes.zs:368
+C 66 Trace: hello
+C 66   at tests/scripts/playground/auto/scopes.zs:151
+C 66   at tests/scripts/playground/auto/scopes.zs:369
+C 66 Trace: 1337.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:152
+C 66   at tests/scripts/playground/auto/scopes.zs:369
+C 66 Trace: 6.0033
+C 66   at tests/scripts/playground/auto/scopes.zs:154
+C 66   at tests/scripts/playground/auto/scopes.zs:369
+C 66 Trace: 1.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:146
+C 66   at tests/scripts/playground/auto/scopes.zs:372
+C 66 Trace: 1.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:159
+C 66   at tests/scripts/playground/auto/scopes.zs:373
+C 66 Trace: 6.0031
+C 66   at tests/scripts/playground/auto/scopes.zs:160
+C 66   at tests/scripts/playground/auto/scopes.zs:373
+C 66 Trace: 1.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:159
+C 66   at tests/scripts/playground/auto/scopes.zs:374
+C 66 Trace: 6.0031
+C 66   at tests/scripts/playground/auto/scopes.zs:160
+C 66   at tests/scripts/playground/auto/scopes.zs:374
+C 66 Trace: 6.0031
+C 66   at tests/scripts/playground/auto/scopes.zs:165
+C 66   at tests/scripts/playground/auto/scopes.zs:375
+C 66 Trace: 1
+C 66   at tests/scripts/playground/auto/scopes.zs:170
+C 66   at tests/scripts/playground/auto/scopes.zs:376
+C 66 Trace: 1.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:175
+C 66   at tests/scripts/playground/auto/scopes.zs:377
+C 66 Trace: 10000
+C 66   at tests/scripts/playground/auto/scopes.zs:180
+C 66   at tests/scripts/playground/auto/scopes.zs:378
+C 66 Trace: 0.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:196
+C 66   at tests/scripts/playground/auto/scopes.zs:380
+C 66 Trace: 1.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:196
+C 66   at tests/scripts/playground/auto/scopes.zs:380
+C 66 Trace: 1.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:199
+C 66   at tests/scripts/playground/auto/scopes.zs:380
+C 66 Trace: 2.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:225
+C 66   at tests/scripts/playground/auto/scopes.zs:382
+C 66 Trace: 3.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:225
+C 66   at tests/scripts/playground/auto/scopes.zs:382
+C 66 Trace: 0.0000
+C 66   at tests/scripts/playground/auto/scopes.zs:258
+C 66   at tests/scripts/playground/auto/scopes.zs:391
+C 66 Trace: 6.0033
+C 66   at tests/scripts/playground/auto/scopes.zs:271
+C 66   at tests/scripts/playground/auto/scopes.zs:392
+C 66 Trace: 6.0034
+C 66   at tests/scripts/playground/auto/scopes.zs:272
+C 66   at tests/scripts/playground/auto/scopes.zs:392
+C 66 Trace: 6.0035
+C 66   at tests/scripts/playground/auto/scopes.zs:273
+C 66   at tests/scripts/playground/auto/scopes.zs:392
+C 66 Trace: 6.0035
+C 66   at tests/scripts/playground/auto/scopes.zs:274
+C 66   at tests/scripts/playground/auto/scopes.zs:392
+C 66 Trace: 6.0036
+C 66   at tests/scripts/playground/auto/scopes.zs:275
+C 66   at tests/scripts/playground/auto/scopes.zs:392
+C 66 Trace: 6.0039
+C 66   at tests/scripts/playground/auto/scopes.zs:276
+C 66   at tests/scripts/playground/auto/scopes.zs:392
+C 66 Trace: 6.0045
+C 66   at tests/scripts/playground/auto/scopes.zs:277
+C 66   at tests/scripts/playground/auto/scopes.zs:392
+C 66 g YQ
+C 69 Trace: [Test] done
+C 69   at tests/scripts/playground/auto/test_runner.zs:17
+C 69   at tests/scripts/playground/auto/scopes.zs:408

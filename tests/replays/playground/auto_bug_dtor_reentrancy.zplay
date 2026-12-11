@@ -1,3 +1,33 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f05ec5f0b74dca904190677a8b0d19d0bfa6699dbacab1ed57dd9fe40ff0bc47
-size 1085
+M frames 66
+M length 15
+M name bug_dtor_reentrancy
+M qst playground.qst
+M qst_hash EB8D2A17CE9D5F249D1B7DF1E9431FA7
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Sun Apr 19 12:43:16 2026
+M time_updated Sun Apr 19 13:36:15 2026
+M uuid f3702ba8-f099-4d64-87e3-9c76641fef07
+M version latest
+M zc_version_created 3.0.0-prerelease.172+2026-04-14.local
+M zc_version_updated 3.0.0-prerelease.172+2026-04-14.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1776627796
+R 0 2 257 2075155949
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=0
+C 66 Trace: [Test] Running bug_dtor_reentrancy
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/bug_dtor_reentrancy.zs:39
+C 66 Trace: [Test] done
+C 66   at tests/scripts/playground/auto/test_runner.zs:17
+C 66   at tests/scripts/playground/auto/bug_dtor_reentrancy.zs:45

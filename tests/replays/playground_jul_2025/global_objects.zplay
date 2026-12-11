@@ -1,3 +1,303 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4bca32ab6d5c2428d6c38a291a691f3750d975560e98e54c6d8dc1f2628efa8f
-size 4257
+M debug true
+M frames 264
+M length 284
+M name global_objects
+M qst playground_jul_2025.qst
+M qst_hash 8C9DE9E2679D8EFDE06444622CB70224
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Wed May 28 19:22:28 2025
+M time_updated Thu Feb 12 18:21:49 2026
+M uuid fc7be194-08d8-4a1c-9fbf-7d5646e6831a
+M version latest
+M zc_version_created 3.0.0-prerelease.105+2025-05-19
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1748485348
+R 0 2 257 2047013500
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=0
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g GE3
+C 3 g B1X
+C 4 g B3"
+C 5 g HpO
+C 6 g FL^
+C 7 g HIP
+C 8 g Sg
+C 9 g Cax
+C 10 g C92
+C 11 g 0y
+C 12 g DHI
+C 13 g CC8
+C 14 g B0{
+C 15 g By`
+C 16 g CWs
+C 17 g Gs%
+C 18 g B`"
+C 19 g EJD
+C 20 g B]a
+C 21 g I6
+C 22 g E7&
+C 23 g 66
+C 24 g EWR
+C 25 g o7
+C 26 g C+;
+C 27 g Ga_
+C 28 g Gm.
+C 29 g G24
+C 30 g GQ,
+C 31 g C(Z
+C 32 g Fni
+C 33 g ELT
+C 34 g ESq
+C 35 g C2#
+C 36 g DxJ
+C 37 g GRJ
+C 38 g F%j
+C 39 g FiD
+C 40 g EUU
+C 41 g FTQ
+C 42 g D8(
+C 43 g UL
+C 44 g Cp4
+C 45 g Bn=
+C 46 g FNh
+C 47 g CU=
+C 48 g Fok
+C 49 g GUV
+C 50 g Ghe
+C 51 g E2@
+C 52 g B_u
+C 53 g D"u
+C 54 g G#p
+C 55 g Hmy
+C 56 g D+H
+C 57 g FzV
+C 58 g C0d
+C 59 g Ea%
+C 60 g FUH
+C 61 g E;j
+C 62 g G0B
+C 66 Trace: [Test] Running global_objects
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66 init_game
+R 66 0 1 1748485349
+R 66 2 257 1056942981
+C 66 dmap=5 TestRunnerDmap
+C 66 scr=0
+C 66 g EvA
+C 67 g GHd
+C 68 g GE3
+C 69 g B1X
+C 70 g B3"
+C 71 g HpO
+C 72 g FL^
+C 73 g HIP
+C 74 g Sg
+C 75 g Cax
+C 76 g C92
+C 77 g 0y
+C 78 g DHI
+C 79 g CC8
+C 80 g B0{
+C 81 g By`
+C 82 g CWs
+C 83 g Gs%
+C 84 g B`"
+C 85 g EJD
+C 86 g B]a
+C 87 g I6
+C 88 g E7&
+C 89 g 66
+C 90 g EWR
+C 91 g o7
+C 92 g C+;
+C 93 g Ga_
+C 94 g Gm.
+C 95 g G24
+C 96 g GQ,
+C 97 g C(Z
+C 98 g Fni
+C 99 g ELT
+C 100 g ESq
+C 101 g C2#
+C 102 g DxJ
+C 103 g GRJ
+C 104 g F%j
+C 105 g FiD
+C 106 g EUU
+C 107 g FTQ
+C 108 g D8(
+C 109 g UL
+C 110 g Cp4
+C 111 g Bn=
+C 112 g FNh
+C 113 g CU=
+C 114 g Fok
+C 115 g GUV
+C 116 g Ghe
+C 117 g E2@
+C 118 g B_u
+C 119 g D"u
+C 120 g G#p
+C 121 g Hmy
+C 122 g D+H
+C 123 g FzV
+C 124 g C0d
+C 125 g Ea%
+C 126 g FUH
+C 127 g E;j
+C 128 g G0B
+C 132 Trace: [Test] Running global_objects
+C 132 Error: Invalid object using UID = 60012
+C 132 init_game
+R 132 0 1 1748485350
+R 132 2 257 1271436229
+C 132 dmap=5 TestRunnerDmap
+C 132 scr=0
+C 132 g EvA
+C 133 g GHd
+C 134 g GE3
+C 135 g B1X
+C 136 g B3"
+C 137 g HpO
+C 138 g FL^
+C 139 g HIP
+C 140 g Sg
+C 141 g Cax
+C 142 g C92
+C 143 g 0y
+C 144 g DHI
+C 145 g CC8
+C 146 g B0{
+C 147 g By`
+C 148 g CWs
+C 149 g Gs%
+C 150 g B`"
+C 151 g EJD
+C 152 g B]a
+C 153 g I6
+C 154 g E7&
+C 155 g 66
+C 156 g EWR
+C 157 g o7
+C 158 g C+;
+C 159 g Ga_
+C 160 g Gm.
+C 161 g G24
+C 162 g GQ,
+C 163 g C(Z
+C 164 g Fni
+C 165 g ELT
+C 166 g ESq
+C 167 g C2#
+C 168 g DxJ
+C 169 g GRJ
+C 170 g F%j
+C 171 g FiD
+C 172 g EUU
+C 173 g FTQ
+C 174 g D8(
+C 175 g UL
+C 176 g Cp4
+C 177 g Bn=
+C 178 g FNh
+C 179 g CU=
+C 180 g Fok
+C 181 g GUV
+C 182 g Ghe
+C 183 g E2@
+C 184 g B_u
+C 185 g D"u
+C 186 g G#p
+C 187 g Hmy
+C 188 g D+H
+C 189 g FzV
+C 190 g C0d
+C 191 g Ea%
+C 192 g FUH
+C 193 g E;j
+C 194 g G0B
+C 198 Trace: [Test] Running global_objects
+C 198 Error: Invalid object using UID = 60012
+C 198 init_game
+R 198 0 1 1748485351
+R 198 2 257 -1759383357
+C 198 dmap=5 TestRunnerDmap
+C 198 scr=0
+C 198 g EvA
+C 199 g GHd
+C 200 g GE3
+C 201 g B1X
+C 202 g B3"
+C 203 g HpO
+C 204 g FL^
+C 205 g HIP
+C 206 g Sg
+C 207 g Cax
+C 208 g C92
+C 209 g 0y
+C 210 g DHI
+C 211 g CC8
+C 212 g B0{
+C 213 g By`
+C 214 g CWs
+C 215 g Gs%
+C 216 g B`"
+C 217 g EJD
+C 218 g B]a
+C 219 g I6
+C 220 g E7&
+C 221 g 66
+C 222 g EWR
+C 223 g o7
+C 224 g C+;
+C 225 g Ga_
+C 226 g Gm.
+C 227 g G24
+C 228 g GQ,
+C 229 g C(Z
+C 230 g Fni
+C 231 g ELT
+C 232 g ESq
+C 233 g C2#
+C 234 g DxJ
+C 235 g GRJ
+C 236 g F%j
+C 237 g FiD
+C 238 g EUU
+C 239 g FTQ
+C 240 g D8(
+C 241 g UL
+C 242 g Cp4
+C 243 g Bn=
+C 244 g FNh
+C 245 g CU=
+C 246 g Fok
+C 247 g GUV
+C 248 g Ghe
+C 249 g E2@
+C 250 g B_u
+C 251 g D"u
+C 252 g G#p
+C 253 g Hmy
+C 254 g D+H
+C 255 g FzV
+C 256 g C0d
+C 257 g Ea%
+C 258 g FUH
+C 259 g E;j
+C 260 g G0B
+C 264 Trace: [Test] Running global_objects
+C 264 Error: Invalid object using UID = 60012
+C 264 Trace: [Test] done

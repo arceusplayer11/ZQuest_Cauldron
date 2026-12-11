@@ -1,3 +1,518 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a518879c8783e67f73cf25862fe8a3e768bd6243976cc8513c83ad76fd349384
-size 7015
+M debug true
+M frames 643
+M length 499
+M name viewport
+M qst playground.qst
+M qst_hash 6C14AA626B68B15204E04F17FC5AD535
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 15
+M sync_rng true
+M test_mode true
+M time_created Tue Dec 10 20:23:54 2024
+M time_updated Sun Feb 15 17:44:21 2026
+M uuid 0d4c746b-f590-4fe0-b6f7-9f72dbf95515
+M version latest
+M zc_version_created 3.0.0-prerelease.78+2024-11-07.local
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1733891034
+R 0 2 257 2032419186
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=15
+C 0 h 80 50
+C 0 g EvA
+C 1 g GHd
+C 2 g CA#
+C 3 g E"[
+C 4 g {4
+C 30 g x2
+C 31 g F15
+C 32 g C%d
+C 33 g D2G
+C 34 g H/K
+C 35 g BdM
+C 36 g DPj
+C 37 g Hu1
+C 38 g GmI
+C 39 g CoU
+C 40 g BI8
+C 41 g H2j
+C 42 g G)<
+C 43 g H%}
+C 44 g Bl7
+C 45 g B~
+C 46 g B<c
+C 47 g $:
+C 48 g B$w
+C 49 g Blf
+C 50 g Fc@
+C 51 g NO
+C 52 g D^9
+C 53 g Gvb
+C 54 g g]
+C 55 g DB*
+C 56 g D:E
+C 57 g fG
+C 58 g E6%
+C 59 g EH7
+C 60 g EoZ
+C 61 g Fm7
+C 62 g F,m
+C 66 Trace: [Test] Running viewport
+C 66   at tests/scripts/playground/auto/test_runner.zs:91
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66   at tests/scripts/playground/auto/test_runner.zs:7
+C 66   at tests/scripts/playground/auto/viewport.zs:109
+C 66 dmap=5 TestRunnerDmap
+C 66 scr=0
+R 66 0 257 1733891035
+C 66 h 0 0
+C 66 g EfX
+C 67 dmap=5 TestRunnerDmap
+C 67 scr=18
+R 67 0 257 1742158146
+C 67 h 200 b0
+C 67 g HJ)
+C 68 g CgQ
+C 69 g (3
+C 70 g F_<
+C 71 g GT?
+C 72 g 72
+C 73 g DlV
+C 74 g C]6
+C 75 g CpM
+C 76 g FbG
+C 77 g CI@
+C 78 g Ha*
+C 79 g H>Q
+C 80 g aT
+C 81 g DJD
+C 82 g E$w
+C 83 g FYz
+C 84 g DYe
+C 85 g C<S
+C 86 g EZq
+C 87 g HmC
+C 88 g B0E
+C 89 g Dk~
+C 90 g DqG
+C 91 g D6A
+C 92 g B=4
+C 93 g Ff@
+C 94 g L@
+C 95 g Ff7
+C 96 g 3g
+C 97 g Fqu
+C 98 g H8o
+C 99 g G(+
+C 100 g E`H
+C 101 g Ho,
+C 102 g Hrn
+C 103 g Gva
+C 104 g F|O
+C 105 g DLH
+C 106 g ZG
+C 107 g |n
+C 108 g Yl
+C 109 g B;;
+C 110 g E6G
+C 111 g Gif
+C 112 g HQz
+C 113 g (3
+C 114 g Bq!
+C 115 g E=1
+C 116 g Gr[
+C 117 g E(S
+C 118 g Cqh
+C 119 g HAl
+C 120 g Fw}
+C 121 g C=f
+C 122 g DqO
+C 123 g T;
+C 124 g /u
+C 125 g B:=
+C 126 g Enq
+C 127 g Gv4
+C 128 g D?/
+C 129 g F{+
+C 130 g B5K
+C 131 g EU}
+C 132 g Ga.
+C 133 g G~/
+C 134 g Do^
+C 135 g Ha$
+C 136 g GRA
+C 137 g G]5
+C 138 g HuI
+C 139 g DF
+C 140 g CgQ
+C 141 g (3
+C 142 g F_<
+C 143 g GT?
+C 144 g 72
+C 145 g DlV
+C 146 g C]6
+C 147 g CpM
+C 148 g FbG
+C 149 g CI@
+C 150 g Ha*
+C 151 g H>Q
+C 152 g aT
+C 153 g DJD
+C 154 g E$w
+C 155 g FYz
+C 156 g DYe
+C 157 g C<S
+C 158 g EZq
+C 159 g HmC
+C 160 g B0E
+C 161 g Dk~
+C 162 g DqG
+C 163 g D6A
+C 164 g B=4
+C 165 g Ff@
+C 166 g L@
+C 167 g Ff7
+C 168 g 3g
+C 169 g Fqu
+C 170 g H8o
+C 171 g G(+
+C 172 g E`H
+C 173 g Ho,
+C 174 g Hrn
+C 175 g Gva
+C 176 g F|O
+C 177 g DLH
+C 178 g ZG
+C 179 g |n
+C 180 g Yl
+C 181 g B;;
+C 182 g E6G
+C 183 g Gif
+C 184 g HQz
+C 185 g (3
+C 186 g Bq!
+C 187 g E=1
+C 188 g Gr[
+C 189 g E(S
+C 190 g Cqh
+C 191 g HAl
+C 192 g Fw}
+C 193 g C=f
+C 194 g DqO
+C 195 g T;
+C 196 g /u
+C 197 g B:=
+C 198 g Enq
+C 199 g Gv4
+C 200 g D?/
+C 201 g F{+
+C 202 g B5K
+C 203 g EU}
+C 204 g Ga.
+C 205 g G~/
+C 206 g Do^
+C 207 g Ha$
+C 208 g GRA
+C 209 g G]5
+C 210 g HuI
+C 211 g DF
+C 212 g CgQ
+C 213 g (3
+C 214 g F_<
+C 215 g GT?
+C 216 g 72
+C 217 g DlV
+C 218 g C]6
+C 219 g CpM
+C 220 g FbG
+C 221 g CI@
+C 222 g Ha*
+C 223 g H>Q
+C 224 g aT
+C 225 g DJD
+C 226 g E$w
+C 227 g FYz
+C 228 g DYe
+C 229 g C<S
+C 230 g EZq
+C 231 g HmC
+C 232 g B0E
+C 233 g Dk~
+C 234 g DqG
+C 235 g D6A
+C 236 g B=4
+C 237 g Ff@
+C 238 g L@
+C 239 g Ff7
+C 240 g 3g
+C 241 g Fqu
+C 242 g H8o
+C 243 g G(+
+C 244 g E`H
+C 245 g Ho,
+C 246 g Hrn
+C 247 g Gva
+C 248 g EfN
+C 278 sfx Arrow
+C 278 sfx Whistle whirlwind
+C 278 g "s
+C 279 g Go2
+C 280 g B[i
+C 281 g F].
+C 282 g Hb2
+C 283 g BMJ
+C 284 g Hr(
+C 285 g j%
+C 286 g E}{
+C 287 g Hm(
+C 288 g HZw
+C 289 g HS4
+C 290 g FnV
+C 291 g Dr,
+C 292 g B}f
+C 293 g H;b
+C 294 g E*h
+C 295 g Mw
+C 296 g Hv%
+C 297 g COM
+C 298 g E0Z
+C 299 g Des
+C 300 g T+
+C 301 g D?v
+C 302 g B"v
+C 303 g D?Q
+C 304 g GV(
+C 305 g Bl4
+C 306 g E?l
+C 307 g CGx
+C 308 sfx Whistle whirlwind
+C 308 sfx Bomb blast
+C 308 sfx Bomb blast
+C 308 g HvM
+C 309 g F;>
+C 310 g HvM
+C 311 g F;>
+C 312 g HvM
+C 313 g F;>
+C 314 g HvM
+C 315 g F;>
+C 316 g HvM
+C 317 g F;>
+C 318 g HvM
+C 319 g F;>
+C 320 g HvM
+C 321 g F;>
+C 322 g HvM
+C 323 g F;>
+C 324 g HvM
+C 325 g F;>
+C 326 g HvM
+C 327 g F;>
+C 328 g HvM
+C 329 g F;>
+C 330 g HvM
+C 331 g Hrf
+C 332 g E~/
+C 333 g Hrf
+C 334 g E~/
+C 335 g Hrf
+C 336 g E~/
+C 337 g Hrf
+C 338 g xi
+C 339 g EmA
+C 340 g iM
+C 341 g EmA
+C 342 g iM
+C 343 g G[&
+C 368 g C&9
+C 398 sfx Arrow
+C 398 sfx Whistle whirlwind
+C 398 g E<i
+C 399 g Ei3
+C 400 g L!
+C 401 g GOb
+C 402 g EIY
+C 403 g H/f
+C 404 g GR!
+C 405 g C80
+C 406 g od
+C 407 g CcX
+C 408 g D2P
+C 409 g GMj
+C 410 g H#P
+C 411 g F8V
+C 412 g B=U
+C 413 g G6}
+C 414 g Bb~
+C 415 g Bxu
+C 416 g <^
+C 417 g C/k
+C 418 g bd
+C 419 g BLw
+C 420 g D;C
+C 421 g Go:
+C 422 g Dnl
+C 423 g EUZ
+C 424 g rN
+C 425 g Edv
+C 426 g FTr
+C 427 g Bt1
+C 428 sfx Whistle whirlwind
+C 428 g F]y
+C 429 g FG}
+C 430 g ERe
+C 431 g E=Q
+C 432 g EG:
+C 433 g *7
+C 434 g EXC
+C 435 g GZ<
+C 436 g E&)
+C 437 g Bm)
+C 438 g Gm&
+C 439 g G(0
+C 440 g H#^
+C 441 g DXR
+C 442 g Go|
+C 443 g Dqe
+C 444 g ET`
+C 445 g D"/
+C 446 g Fni
+C 447 g FT7
+C 448 g FxL
+C 449 g EL;
+C 450 g Biq
+C 451 g BTi
+C 452 g C.(
+C 453 g H&g
+C 454 g Dai
+C 455 g C?d
+C 456 g BT:
+C 457 g o(
+C 458 sfx Whistle whirlwind
+C 458 sfx Bomb blast
+C 458 sfx Bomb blast
+C 458 g Er<
+C 459 g H>*
+C 460 g Er<
+C 461 g H>*
+C 462 g Er<
+C 463 g H>*
+C 464 g Er<
+C 465 g H>*
+C 466 g Er<
+C 467 g H>*
+C 468 g Er<
+C 469 g H>*
+C 470 g Er<
+C 471 g H>*
+C 472 g Er<
+C 473 g H>*
+C 474 g Er<
+C 475 g H>*
+C 476 g Er<
+C 477 g H>*
+C 478 g Er<
+C 479 g H>*
+C 480 g Er<
+C 481 g B/R
+C 482 g CEh
+C 483 g B/R
+C 484 g CEh
+C 485 g B/R
+C 486 g CEh
+C 487 g B/R
+C 488 g {u
+C 489 g Ju
+C 518 g ErN
+C 548 sfx Arrow
+C 548 sfx Whistle whirlwind
+C 548 g HxG
+C 549 g Ct9
+C 550 g D5?
+C 551 g Fl9
+C 552 g BeQ
+C 553 g BKc
+C 554 g CG2
+C 555 g BxF
+C 556 g EoR
+C 557 g Eo|
+C 558 g E<x
+C 559 g F_q
+C 560 g D=Z
+C 561 g EG)
+C 562 g D&8
+C 563 g G.:
+C 564 g C{b
+C 565 g G&$
+C 566 g cp
+C 567 g C{r
+C 568 g 6{
+C 569 g DvG
+C 570 g FKN
+C 571 g HbG
+C 572 g EWJ
+C 573 g BAT
+C 574 g D9S
+C 575 g D#2
+C 576 g Brh
+C 577 g C">
+C 578 sfx Whistle whirlwind
+C 578 sfx Bomb blast
+C 578 sfx Bomb blast
+C 578 g GKY
+C 579 g O^
+C 580 g GKY
+C 581 g O^
+C 582 g GKY
+C 583 g O^
+C 584 g GKY
+C 585 g O^
+C 586 g GKY
+C 587 g O^
+C 588 g GKY
+C 589 g O^
+C 590 g GKY
+C 591 g O^
+C 592 g GKY
+C 593 g O^
+C 594 g GKY
+C 595 g O^
+C 596 g GKY
+C 597 g O^
+C 598 g GKY
+C 599 g O^
+C 600 g GKY
+C 601 g DFU
+C 602 g FB3
+C 603 g DFU
+C 604 g FB3
+C 605 g DFU
+C 606 g FB3
+C 607 g DFU
+C 608 g G0{
+C 609 g E@.
+C 610 g "I
+C 611 g E@.
+C 612 g "I
+C 613 g E}D
+C 638 Trace: [Test] done
+C 638   at tests/scripts/playground/auto/test_runner.zs:17
+C 638   at tests/scripts/playground/auto/viewport.zs:171
+C 639 init_game
+R 639 0 1 1742158276
+R 639 2 257 1186667716
+C 639 getitem Shield 1 (Small)
+C 639 dmap=5 TestRunnerDmap
+C 639 scr=15
+C 639 h 80 50
+C 639 g EvA
+C 640 g GHd
+C 641 g CA#
+C 642 g E"[
+C 643 g {4

@@ -1,3 +1,414 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7b63d6409757fbe88c9f902cb67fc597b42ee8abf4b3259fcecc3317e35c22be
-size 5956
+M author Connor
+M comment Made by ChefBear, small but neat SCC demo
+M debug true
+M frames 948
+M length 396
+M qst pkmn.qst
+M qst_hash 977507E3E6DED40372F97BC59662B794
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Wed Apr 23 19:54:39 2025
+M time_updated Sat Nov  1 20:06:25 2025
+M uuid e606a18a-927d-4b24-a320-49b6581cec0e
+M version latest
+M zc_version_created 2.55.1
+M zc_version_updated 3.0.0-prerelease.139+2025-10-24.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1745463279
+R 0 2 257 2043991432
+C 0 getitem Shield 1
+C 0 getitem Condom
+C 0 dmap=0 Overworld
+C 0 scr=0
+C 0 h 80 50
+C 0 g DX?
+C 1 g B}:
+C 2 g DUO
+C 3 g F@*
+C 4 g CGk
+C 5 g F;r
+C 6 g HrH
+C 7 g D`t
+C 8 g BV&
+C 9 g Gw~
+C 10 g DPC
+C 11 g I6
+C 12 g B(2
+C 13 g Ca/
+C 14 g D4Y
+C 15 g E7.
+C 16 g t`
+C 17 g B24
+C 18 g G5[
+C 19 g ES@
+C 20 g Gpw
+C 21 g GMp
+C 22 g FI~
+C 23 g D$b
+C 24 g F?a
+C 25 g Fie
+C 26 g C^q
+C 27 g O.
+C 28 g F([
+C 29 g CaO
+C 30 g D<7
+C 31 g BX}
+C 32 g HO*
+C 33 g DE0
+C 34 g Fk|
+C 35 g Fvs
+C 36 g FMY
+C 37 g F"W
+C 38 g Bu!
+C 39 g B~i
+C 40 g Bdu
+C 41 g GZC
+C 42 g DW7
+C 43 g Bir
+C 44 g BzN
+C 45 g F<9
+C 46 g H%+
+C 47 g Br8
+C 48 g FMp
+C 49 g E}G
+C 50 g G:b
+C 51 g HGS
+C 52 g B#D
+C 53 g Eq|
+C 54 g Bm9
+C 67 sfx Message
+C 68 g CjM
+C 69 sfx Message
+C 70 sfx Message
+C 70 g Bj4
+D 70 A
+C 71 sfx Message
+C 71 g E4o
+C 72 sfx Message
+C 72 g G@c
+C 73 sfx Message
+C 74 sfx Message
+C 74 g F#E
+C 75 sfx Message
+C 75 g HhJ
+C 76 sfx Message
+C 76 g HRq
+C 77 sfx Message
+C 77 g D/O
+C 78 sfx Message
+C 78 g D.
+C 79 sfx Message
+C 79 g B8n
+C 80 sfx Message
+C 80 g G3x
+C 81 sfx Message
+C 82 sfx Message
+C 82 g Uy
+C 83 sfx Message
+C 83 g Bor
+C 84 sfx Message
+C 84 g E0k
+C 85 sfx Message
+C 85 g H/^
+C 86 sfx Message
+C 86 g CY?
+C 87 sfx Message
+C 87 g 4*
+C 88 sfx Message
+C 88 g Hm{
+C 89 sfx Message
+C 89 g C|1
+C 90 g =M
+C 99 g DW#
+C 116 g =M
+C 133 g DW#
+D 138 Right
+C 140 getitem Move Menu
+C 140 sfx Message
+C 140 g D3<
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 sfx Message
+C 141 g B0K
+D 141 Left
+C 142 g DWr
+U 144 Right
+U 147 Left
+C 149 sfx Message
+D 149 Right
+C 150 g FB3
+C 156 sfx Message
+D 156 Left
+C 157 g G+Y
+U 159 Right
+U 161 Left
+C 167 g DWr
+C 184 g G+Y
+U 195 A
+C 201 g DWr
+C 205 sfx Message
+D 205 Left
+C 206 g HGu
+U 210 Left
+C 218 g FB3
+C 232 sfx Message
+D 232 Right
+C 233 g G+Y
+C 235 g DWr
+C 238 sfx Message
+D 238 Left
+C 239 g HGu
+U 239 Right
+U 243 Left
+C 252 g FB3
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+C 261 sfx Message
+D 261 A
+C 262 g DpZ
+C 269 g EyP
+C 285 sfx Message
+D 285 Right
+C 286 g G*S
+C 290 sfx Message
+D 290 Left
+C 291 g DpZ
+U 291 Right
+U 295 Left
+C 296 sfx Message
+D 296 Right
+C 297 g G*S
+C 300 sfx Message
+D 300 Left
+C 301 g DpZ
+U 301 Right
+C 303 g EyP
+U 303 Left
+C 304 sfx Message
+D 304 Right
+C 305 g D,U
+C 309 sfx Message
+D 309 Left
+C 310 g EyP
+U 311 Right
+U 312 Left
+C 313 sfx Message
+D 313 Right
+C 314 g D,U
+U 316 Right
+C 320 g G*S
+C 331 sfx Message
+D 331 Right
+C 332 g DpZ
+C 337 g EyP
+U 339 Right
+C 354 g DpZ
+C 371 g EyP
+C 388 g DpZ
+C 396 sfx Message
+D 396 Up
+C 397 g 7m
+C 405 sfx Message
+C 405 g CYP
+C 406 g EyP
+U 406 Up
+C 409 sfx Message
+D 409 Up
+D 409 Down
+C 410 g CYP
+C 417 sfx Message
+D 417 Left
+C 418 g BA*
+U 418 Up
+U 418 Down
+C 422 g CKY
+U 425 Left
+C 439 g BA*
+C 445 sfx Message
+D 445 Left
+C 446 sfx Message
+C 446 g CYP
+D 446 Up
+C 447 g EyP
+U 447 Left
+U 452 Up
+C 456 g DpZ
+C 473 g EyP
+C 490 g DpZ
+U 496 A
+C 507 g EyP
+C 513 sfx Message
+D 513 A
+C 514 sfx Message
+C 514 g BHa
+C 515 sfx Message
+C 515 sfx Message
+C 515 sfx Message
+C 515 sfx Message
+C 515 sfx Message
+C 515 g Bm9
+C 516 sfx Message
+C 516 g BHa
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 sfx Message
+C 517 g HzS
+C 518 g G!{
+U 518 A
+C 524 g H7V
+C 541 g G!{
+C 558 g H7V
+C 575 g G!{
+C 581 sfx Message
+D 581 Right
+C 582 g ;8
+U 589 Right
+C 592 g C1Q
+C 602 sfx Message
+D 602 Right
+C 603 g H7V
+U 607 Right
+C 609 g G!{
+C 613 sfx Message
+D 613 Right
+C 614 g ;8
+U 616 Right
+C 620 sfx Message
+D 620 Right
+C 621 g G!{
+C 626 g H7V
+U 626 Right
+C 643 g G!{
+C 660 g H7V
+C 677 g G!{
+C 686 getitem Condom
+C 686 sfx Message
+C 686 sfx Message
+D 686 A
+C 687 sfx Message
+C 687 g CEr
+C 688 sfx Message
+C 688 g C}w
+C 689 sfx Message
+C 689 g F:"
+C 690 g D(M
+U 690 A
+C 691 sfx Message
+C 692 g D5W
+C 693 sfx Message
+C 694 g BM@
+C 695 sfx Message
+C 697 sfx Message
+C 698 g Eyb
+C 699 sfx Message
+C 700 g F92
+C 701 sfx Message
+C 702 g B4a
+C 703 sfx Message
+C 704 g D9[
+C 705 sfx Message
+C 707 sfx Message
+C 708 g iR
+C 709 sfx Message
+C 710 g H%g
+C 711 sfx Message
+C 711 g E}E
+C 712 g FmL
+C 713 sfx Message
+C 714 g BAA
+C 715 sfx Message
+C 716 g DHq
+C 717 sfx Message
+C 718 g CCQ
+C 719 sfx Message
+C 728 g FS1
+C 745 g CCQ
+C 746 sfx Message
+C 747 g D+B
+C 748 sfx Message
+C 749 g BSI
+C 750 sfx Message
+C 751 g F1p
+C 752 sfx Message
+C 753 g wT
+C 754 sfx Message
+C 755 g B00
+C 756 sfx Message
+C 757 g E,*
+C 758 sfx Message
+C 759 g C]e
+C 760 sfx Message
+C 761 g E"b
+C 762 sfx Message
+C 762 g H0
+C 764 sfx Message
+C 765 g CBa
+C 766 sfx Message
+C 767 g H]b
+C 768 sfx Message
+C 769 g CA[
+C 770 sfx Message
+C 771 g Hpw
+C 772 sfx Message
+C 773 g BT{
+C 774 sfx Message
+C 775 g E>~
+C 776 sfx Shield is hit
+C 779 g F;B
+D 780 A
+C 796 g E>~
+C 813 g F;B
+C 827 sfx Message
+C 827 g Eji
+C 828 g Egd
+C 830 g F$2
+C 847 g Egd
+C 864 g F$2
+C 881 g Egd
+C 898 g F$2
+U 905 A
+C 915 g Egd
+C 932 g F$2
+Q 948 3

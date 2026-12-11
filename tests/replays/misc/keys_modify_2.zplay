@@ -1,3 +1,468 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4945bdbca1fa183a5625167569a4ec5c0cd9711ad413bc042037ea3db96b840b
-size 5995
+M author Connor
+M debug true
+M frames 323
+M length 451
+M qst keys.qst
+M qst_hash C55010BB910DBF4BE392F06002E947FB
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 1
+M sync_rng true
+M test_mode true
+M time_created Sun Jun 11 22:22:23 2023
+M time_updated Wed Jul 17 23:41:02 2024
+M uuid 6582be5e-138a-4e63-bb55-9fbf3801d4d9
+M version 16
+M zc_version_created 2.55.0 Nightly (Alpha 114/115)
+M zc_version_updated 3.0.0-prerelease.58+2024-07-07.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1686547343
+R 0 2 257 1985075495
+C 0 getitem Shield 1 (Small)
+C 0 getitem Lift Glove 1
+C 0 getitem Lift Glove 2
+C 0 dmap=0
+C 0 scr=1
+C 0 h 88 60
+C 0 g FQ!
+C 1 g DgR
+C 2 g EI
+C 3 g Cb%
+C 4 g Ge/
+C 5 g DDt
+C 6 g HsJ
+C 7 g IJ
+C 8 g HY`
+C 9 g Hz7
+C 10 g [t
+C 11 g H2x
+C 12 g _2
+C 13 g C0L
+C 14 g EXc
+C 15 g Cji
+C 16 g Ba+
+C 17 g Ep2
+C 18 g BTv
+C 19 g BCi
+C 20 g H8_
+C 21 g CWD
+C 22 g GjG
+C 23 g D(j
+C 24 g Ez!
+C 25 g 4{
+C 26 g BC8
+C 27 g E!E
+C 28 g D7w
+C 29 g HNm
+C 30 g H0O
+C 31 g B3v
+C 32 g CG>
+C 33 g D(P
+C 34 g HXp
+C 35 g HLq
+C 36 g H@Z
+C 37 g ;=
+C 38 g E$U
+C 39 g EzE
+C 40 g HC,
+C 41 g EjU
+C 42 g Etl
+C 43 g Hv$
+C 44 g r
+C 45 g C|
+C 46 g G|4
+C 47 g E[U
+C 48 g Bt"
+C 49 g DC
+C 50 g C+>
+C 51 g HAJ
+C 52 g Fel
+C 53 g HR&
+C 54 g EXN
+C 55 g D,9
+C 56 g EC<
+C 57 g DI%
+C 58 g BO7
+C 59 g DyF
+C 60 g B2#
+C 61 g Vm
+C 62 g FU0
+C 66 g Bpd
+C 76 h 88 5f
+C 76 g HUT
+D 76 Up
+C 77 h 87 5d
+C 77 g B5J
+D 77 Left
+C 78 h 86 5c
+C 78 g EEI
+C 79 h 85 5b
+C 79 g Hfq
+C 80 h 84 5a
+C 80 g E]W
+C 81 h 84 59
+C 81 g BJ}
+U 81 Left
+C 82 h 84 57
+C 82 g CA2
+C 83 h 84 56
+C 83 g CLM
+C 84 h 84 54
+C 84 g Ds:
+C 85 h 84 53
+C 85 g F(L
+C 86 h 84 51
+C 86 g GCJ
+C 87 h 84 50
+C 87 g DC!
+C 88 h 84 4e
+C 88 g D;f
+C 89 h 84 4d
+C 89 g #p
+C 90 h 84 4b
+C 90 g c&
+C 91 h 84 4a
+C 91 g BIO
+C 92 h 84 48
+C 92 g CT6
+C 93 map 0 scr 1 flag Item
+C 93 getitem Sword 1 (Wooden)
+C 93 sfx Item pickup 2
+C 93 h 84 47
+C 93 g F<2
+C 94 h 84 45
+C 94 g Ck/
+C 95 h 84 44
+C 95 g CXd
+C 96 h 84 42
+C 96 g E}r
+U 97 Up
+C 114 h 85 42
+C 114 g C1G
+D 114 Right
+D 114 A
+C 115 sfx Sword
+C 115 g ~~
+C 116 g G6!
+C 121 g m(
+U 121 A
+C 125 g lu
+C 127 sfx Sword beam
+C 127 g DK+
+C 128 g F%+
+C 129 h 87 42
+C 129 g C:c
+C 130 h 88 42
+C 130 g FbK
+C 131 h 8a 42
+C 131 g C.M
+C 132 h 8b 42
+C 132 g B;H
+C 133 h 8d 42
+C 133 g E/@
+C 134 h 8e 42
+C 134 g C~4
+C 135 h 90 42
+C 135 g C`^
+C 136 h 91 42
+C 136 g BMC
+C 137 h 93 42
+C 137 g HcA
+C 138 h 94 42
+C 138 g C~4
+C 139 h 96 42
+C 139 g D//
+C 140 h 97 42
+C 140 g B{K
+C 141 h 99 42
+C 141 g B<+
+C 142 h 9a 42
+C 142 g GC
+D 142 A
+C 143 sfx Sword
+C 143 g FbO
+C 144 g Egz
+C 145 g Eh^
+C 146 g C)m
+C 147 g FJ[
+C 148 g BcO
+C 149 g H5l
+U 149 A
+C 150 g FL!
+C 151 g R7
+C 152 g Fh6
+C 153 g Ey`
+D 153 Down
+C 154 g Fiu
+U 154 Right
+C 155 g FYA
+C 156 g BMR
+C 157 h 9a 44
+C 157 g FJU
+C 158 h 9a 45
+C 158 g HC"
+C 159 h 9a 47
+C 159 g Ca?
+C 160 h 9a 48
+C 160 g D.3
+C 161 h 9a 4a
+C 161 g E]&
+C 162 h 9a 4b
+C 162 g ERB
+C 163 h 9a 4d
+C 163 g HZd
+C 164 h 9a 4e
+C 164 g F^I
+C 165 h 9a 50
+C 165 g B)n
+D 165 A
+C 166 sfx Sword
+C 166 g lx
+C 167 g Hyl
+C 168 g GKa
+C 169 g G_=
+U 169 A
+C 170 g FVf
+C 171 g D^0
+C 172 g EnR
+C 173 g H)Z
+C 174 g GS=
+C 175 g Hp4
+D 175 A
+C 176 g C$M
+C 177 g F24
+C 178 g G[g
+C 179 g Gaa
+C 180 h 9a 51
+C 180 g Dr_
+U 180 A
+C 181 h 9a 53
+C 181 g EsT
+C 182 h 9a 54
+C 182 g BVX
+C 183 h 9a 56
+C 183 g Fw|
+C 184 h 99 57
+C 184 g B6h
+D 184 Left
+C 185 h 98 58
+C 185 g DR<
+C 186 h 97 59
+C 186 g DgG
+C 187 h 96 59
+C 187 g MF
+U 187 Down
+C 188 h 94 59
+C 188 g BBJ
+C 189 h 93 59
+C 189 g C%)
+C 190 h 91 59
+C 190 g BOO
+C 191 h 90 59
+C 191 g EP9
+C 192 h 8e 59
+C 192 g C>]
+C 193 h 8d 59
+C 193 g Gq^
+C 194 h 8b 59
+C 194 g B(V
+C 195 h 8a 59
+C 195 g H+t
+D 195 A
+C 196 sfx Sword
+C 196 g CSn
+C 197 g Fvr
+D 197 Up
+U 200 A
+C 202 g HI5
+C 206 g E#l
+C 208 sfx Sword beam
+C 208 g E..
+C 209 g Hn{
+D 209 A
+C 210 h 89 58
+C 210 g H#W
+C 211 h 87 57
+C 211 g C/g
+C 212 h 86 56
+C 212 g G35
+C 213 h 85 55
+C 213 g C|w
+C 214 h 84 54
+C 214 g E}2
+U 214 A
+C 215 h 83 53
+C 215 g "V
+C 216 h 82 52
+C 216 g B>w
+C 217 h 81 50
+C 217 g B]u
+C 218 h 80 4f
+C 218 g DVw
+D 218 A
+C 219 sfx Sword
+C 219 g FYX
+C 220 g ~.
+C 221 g Fw%
+C 222 g F/L
+C 223 g ee
+C 224 g HGj
+C 225 g FSU
+C 226 g C?;
+U 226 A
+C 227 g DZ%
+C 228 g H8f
+D 228 B
+C 229 g FUB
+C 230 g HrA
+U 230 Up
+C 231 g E{"
+C 232 g DV*
+C 233 h 7f 4f
+C 233 g Dr
+C 234 h 7d 4f
+C 234 g HTk
+C 235 h 7c 4f
+C 235 g F3]
+C 236 h 7a 4f
+C 236 g GeY
+C 237 h 79 4f
+C 237 g GdZ
+C 238 h 77 4f
+C 238 g GNd
+C 239 h 76 4f
+C 239 g G]j
+C 240 h 74 4f
+C 240 g DGa
+C 241 h 73 4f
+C 241 g +6
+C 242 h 71 4f
+C 242 g F[6
+C 243 h 70 4f
+C 243 g DL)
+U 243 B
+C 244 h 6e 4f
+C 244 g Eg)
+C 245 h 6d 4f
+C 245 g D@j
+C 246 h 6b 4f
+C 246 g BJ$
+C 247 h 6a 4f
+C 247 g FND
+C 248 h 68 4f
+C 248 g Uu
+D 248 B
+C 249 h 67 4f
+C 249 g BBV
+C 250 h 65 4f
+C 250 g Eo>
+C 251 h 64 4f
+C 251 g EV0
+C 252 h 62 4f
+C 252 g ;*
+C 253 h 61 4f
+C 253 g 2l
+C 254 h 5f 4f
+C 254 g F7e
+C 255 h 5e 4f
+C 255 g E:M
+U 255 B
+C 256 h 5c 4f
+C 256 g Ba$
+C 257 h 5b 4f
+C 257 g F7S
+D 257 A
+C 258 sfx Sword
+C 258 g D;.
+C 259 g Deb
+C 260 g HHc
+C 261 g Ik
+U 261 Left
+C 262 g GWe
+C 263 g ESC
+D 263 Right
+C 264 g G;|
+C 265 g HF"
+C 266 g B3_
+C 267 g C?2
+U 267 A
+C 268 g E#c
+C 269 g qY
+C 271 g EzU
+D 271 Up
+C 272 h 5c 4e
+C 272 g Fi^
+C 273 h 5d 4d
+C 273 g B7O
+C 274 h 5e 4c
+C 274 g Dj3
+C 275 h 5f 4b
+C 275 g E}e
+C 276 h 60 4a
+C 276 g R*
+C 277 h 61 49
+C 277 g Gqb
+C 278 h 62 48
+C 278 g BNM
+C 279 h 63 47
+C 279 g Gy}
+C 280 h 64 46
+C 280 g Ff}
+D 280 A
+C 281 sfx Sword
+C 281 g Hm5
+C 282 g E;J
+U 285 A
+C 287 g HR!
+U 287 Up
+D 287 A
+C 288 g FD*
+D 289 Up
+C 291 g Get
+C 293 sfx Sword beam
+C 293 g DB6
+U 293 Up
+C 294 g GTC
+C 295 h 66 46
+C 295 g BuT
+U 295 A
+C 296 h 67 46
+C 296 g dC
+C 297 h 69 46
+C 297 g DiF
+C 298 h 6a 46
+C 298 g CzJ
+C 299 h 6c 46
+C 299 g B4,
+C 300 h 6d 46
+C 300 g H.H
+C 301 h 6f 46
+C 301 g D]b
+C 302 h 70 46
+C 302 g C&a
+C 303 h 72 46
+C 303 g GMb
+C 304 h 73 46
+C 304 g FEL
+C 305 h 75 46
+C 305 g DW+
+C 306 g B8c
+U 306 Right
+C 307 g B|>
+C 308 g D?{
+C 309 g DIM
+C 310 g G2j
+C 311 g F#o
+C 312 g IN
+C 313 g 6`
+C 314 g B!r
+C 315 g B5G
+C 316 g FgI
+C 317 g C"*
+C 318 g H*K
+C 319 g Ckp
+C 320 g E:^
+C 321 g D@r
+C 322 g CX(
+Q 323 3

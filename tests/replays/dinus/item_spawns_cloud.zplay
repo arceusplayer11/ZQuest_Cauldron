@@ -1,3 +1,162 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:58a4f0095be0a8d661cb1242eac795e35e94fe9f613aa08a38cd5f17f0890a60
-size 2347
+M author Connor
+M debug true
+M frames 184
+M length 144
+M qst dinus.qst
+M qst_hash 9B4E8E912BB65DE58827CDB6AE2FCC1A
+M qst_title Another Adventure: Labyrinth of Dinus
+M starting_dmap 11
+M starting_retsqr 0
+M starting_scr 70
+M sync_rng true
+M test_mode true
+M time_created Sun Apr 28 14:53:37 2024
+M time_updated Wed Jul 17 23:41:04 2024
+M uuid 296489be-1f9f-40d6-b434-3ba990f61f5c
+M version 32
+M zc_version_created 3.0.0-prerelease.52+2024-04-22.local
+M zc_version_updated 3.0.0-prerelease.58+2024-07-07.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1714341217
+R 0 2 257 2012869369
+C 0 getitem Sword 1 (Wooden)
+C 0 getitem Arrow 1 (Wooden)
+C 0 getitem Boomerang 1 (Wooden)
+C 0 getitem Shield 1 (Small)
+C 0 dmap=11 Level 3
+C 0 scr=70
+C 0 h 80 50
+C 0 g DvU
+C 1 g TS
+C 2 g B>l
+C 3 g GWZ
+C 4 g C=p
+C 5 g k&
+C 6 g GNs
+C 7 g FqM
+C 8 g uX
+C 9 g H1A
+C 10 g F?Y
+C 11 g GKP
+C 12 g E!!
+C 13 g H(z
+C 14 g HZ}
+C 15 g pI
+C 16 g E}&
+C 17 g F{F
+C 18 g E7^
+C 19 g E5u
+C 20 g B=b
+C 21 g G$a
+C 22 g E,M
+C 23 g D;e
+C 24 g HG`
+C 25 g Cr=
+C 26 g 5f
+C 27 g H%&
+C 28 g D]O
+C 29 g GF[
+C 30 g H=:
+C 31 g EG#
+C 32 g Flp
+C 33 g C{t
+C 34 g CK2
+C 35 g D`l
+C 36 g DU4
+C 37 g Cr"
+C 38 g EMz
+C 39 g `3
+C 40 g DL>
+C 41 g DZ%
+C 42 g H%e
+C 43 g D3Q
+C 44 g HMn
+C 45 g BY+
+C 46 g DY6
+C 47 g D.Q
+C 48 g !T
+C 49 g B?u
+C 50 g CH/
+C 51 g o`
+C 52 g G~^
+C 53 g Db.
+C 54 g FB;
+C 55 g D2t
+C 56 g G2V
+C 57 g Hn^
+C 58 g H1I
+C 59 g GA
+C 60 g FdZ
+C 61 g B*,
+C 62 g DH[
+C 66 h 80 51
+C 66 g =p
+C 67 h 80 52
+C 67 g Gj*
+C 68 h 80 54
+C 68 g Bhi
+C 69 h 80 55
+C 69 g QV
+C 70 h 80 57
+C 70 g CpJ
+C 71 h 80 58
+C 71 g B,Q
+C 72 h 80 59
+C 72 g De+
+C 73 h 80 5a
+C 73 g GBP
+C 74 h 80 5c
+C 74 g Ca^
+C 75 h 80 5d
+C 75 g C:[
+C 76 h 80 5f
+C 76 g GUr
+C 77 h 80 60
+C 77 g B]Z
+C 80 g Fe)
+C 82 g ta
+C 84 sfx Message
+C 85 g Co9
+C 86 g O=
+C 90 sfx Message
+C 90 g F;7
+C 91 g F6Y
+C 92 map 3 scr 70 flag Item
+C 92 getitem Rupee (1)
+C 92 sfx Subscreen cursor
+C 92 g GGk
+C 93 sfx Message
+C 94 g Fwj
+C 96 sfx Message
+C 97 g CvZ
+C 98 g C*"
+C 102 sfx Message
+C 102 g Emx
+C 106 g GF)
+C 108 sfx Message
+C 109 g G2v
+C 110 g C?y
+C 114 sfx Message
+C 114 g D$e
+C 115 g Eta
+C 118 g >(
+C 120 sfx Message
+C 121 g B[$
+C 122 g B%
+C 126 g Cqb
+C 130 g F/}
+C 134 g Dn+
+C 138 g G3&
+C 142 g EM$
+C 146 g Ggs
+C 150 g Ha5
+C 154 g Efq
+C 158 g EPO
+C 162 g Eh.
+C 166 g GRN
+C 170 g C}c
+C 174 g D_%
+C 178 g CaY
+C 182 g ED&
+Q 184 3

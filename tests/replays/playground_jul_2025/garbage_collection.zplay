@@ -1,3 +1,77 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:eae4312e795b31cb43baa54fad0ddae58286ffabef23fcbf5a1de1ba1666de1d
-size 2502
+M frames 166
+M length 59
+M name garbage_collection
+M qst playground_jul_2025.qst
+M qst_hash 8A42F0ED2807B6D3F0E45CF5D6ED63B9
+M qst_modified true
+M script_trace true
+M starting_dmap 5
+M starting_retsqr 0
+M starting_scr 15
+M sync_rng true
+M test_mode true
+M time_created Mon Oct 14 17:38:40 2024
+M time_updated Thu Feb 12 18:21:48 2026
+M uuid f9e1a29c-d4fa-46fe-9df2-3dca29380a49
+M version latest
+M zc_version_created 3.0.0-prerelease.74+2024-10-13.local
+M zc_version_updated 3.0.0-prerelease.160+2026-02-08.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1728952720
+R 0 2 257 2027480872
+C 0 getitem Shield 1 (Small)
+C 0 dmap=5 TestRunnerDmap
+C 0 scr=15
+C 66 Trace: [Test] Running garbage_collection
+C 66 Trace: [Test] started: dmap 5 screen 0
+C 66 Trace: === Test 1 ===
+C 67 Trace: === Test 2 ===
+C 68 Trace: === Test 3 ===
+C 68 Trace: === Test 4 ===
+C 69 Trace: === Test 5 - custom object functions ===
+C 69 Trace: === Test 6 ===
+C 70 Trace: === Test 7 ===
+C 70 Trace: === Test 8 ===
+C 70 Trace: === Test 9 - GC keeps objects in autorelease pool ===
+C 70 Trace: === Test 10 ===
+C 71 Trace: === Test 11 ===
+C 71 Trace: === Test 12 ===
+C 72 Trace: === Test 13 ===
+C 73 Trace: === Test 14 ===
+C 73 Trace: === Test 15 ===
+C 73 Trace: === Test 16 - pass free object as parameter ===
+C 73 Trace: === Test 17 - functions add returned objects to autorelease pool ===
+C 74 Trace: === Test 18 - simple block ===
+C 74 Trace: === Test 19 - if ===
+C 74 Trace: === Test 20 - if w/ declaration ===
+C 74 Trace: === Test 21 - while ===
+C 74 Trace: === Test 22 - if w/ declaration inside while ===
+C 74 Trace: === Test 23 - usePerson5 ===
+C 76 Trace: === Test 24 - usePerson5 ===
+C 78 Trace: === Test 25 - createPerson1 ===
+C 78 Trace: === Test 26 - createPerson2 ===
+C 78 Trace: === Test 27 - createPerson2 ===
+C 80 Trace: === Test 28 ===
+C 80 Trace: === Test 29 ===
+C 80 Trace: === Test 30 ===
+C 80 Trace: === Test 31 ===
+C 80 Trace: === Test 32 ===
+C 80 Trace: === Test 33 ===
+C 80 Trace: === Test 34 ===
+C 81 Trace: === Test 35 ===
+C 82 Trace: === Test 36 ===
+C 83 Trace: === Test 37 ===
+C 83 Trace: === Test 38 ===
+C 83 Trace: === Test 39 ===
+C 83 Trace: === Test 40 ===
+C 83 Trace: === Test 41 - untyped ===
+C 84 Trace: === Test 42 ===
+C 85 Trace: === Test 43 ===
+C 85 Trace: === Test 44 ===
+C 85 Trace: === Test 45 ===
+C 86 Trace: === Test 46 ===
+C 96 Trace: === Test 47 ===
+C 96 Trace: === Test 48 - internal bitmaps ===
+C 96 Trace: === Test 49 - GlobalObject ===
+C 166 Trace: [Test] done

@@ -1,3 +1,159 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:eef89633a9f5c351a815d8e1c7bd6e5aa156195e836141b8b4dad1bb15c47aa2
-size 2288
+M author Connor
+M debug true
+M frames 453
+M length 142
+M qst classic_1st.qst
+M qst_hash 5833FF169985B186D58058417E918408
+M qst_title Original NES 1st Quest
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 119
+M sync_rng true
+M test_mode true
+M time_created Sun Mar  2 11:43:39 2025
+M time_updated Sun Mar  2 11:44:08 2025
+M uuid 55aa989b-00da-4f2d-b3fe-2111dd6f07b2
+M version 39
+M zc_version_created 3.0.0-prerelease.91+2025-02-21.local
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1740944619
+Y 0 482 0
+R 0 2 257 2039472771
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=119
+C 0 h 40 20
+C 0 g BJ:
+C 5 g Cv1
+C 10 g HCh
+C 15 g E8?
+C 20 g E]8
+Y 22 482 1
+C 25 g BXJ
+C 30 g GFr
+C 35 g BC7
+C 40 g G~f
+Y 41 482 0
+C 41 g Cv~
+C 45 g B~F
+C 50 g FAq
+C 55 g C20
+C 60 g E~J
+Y 65 482 0
+C 65 g CZ#
+C 70 g H;]
+C 75 g F1l
+C 80 g C7R
+C 228 h 40 1f
+C 228 g BSt
+D 228 Up
+C 229 h 40 1e
+C 229 g C3^
+C 230 h 40 1d
+C 230 g CZ5
+C 231 h 40 1b
+C 231 g G_s
+C 232 h 40 1a
+C 232 g C[4
+C 233 h 40 18
+C 233 g (&
+C 234 h 40 17
+C 234 g Br}
+U 235 Up
+C 287 h 40 16
+C 287 g EDq
+D 287 Up
+C 288 h 40 15
+C 288 g CXG
+C 289 h 40 13
+C 289 g *F
+C 290 h 40 12
+C 290 g B;B
+C 291 h 40 10
+C 291 g FU
+C 292 sfx Stairs
+C 295 h 40 11
+C 295 g EY&
+C 297 g F:x
+C 299 h 40 12
+C 299 g Gq&
+C 303 h 40 13
+C 303 g Hb&
+C 307 h 40 14
+C 307 g H:|
+C 309 g FQF
+C 311 h 40 15
+C 311 g HD6
+C 315 h 40 16
+C 315 g E?k
+C 319 h 40 17
+C 319 g Fu4
+C 321 g Fh|
+C 323 h 40 18
+C 323 g En`
+Y 325 482 1
+C 327 h 40 19
+C 327 g E>^
+C 331 h 40 1a
+C 331 g FJa
+C 335 h 40 1b
+C 335 g C53
+C 339 h 40 1c
+C 339 g DQ"
+C 343 h 40 1d
+C 343 g FX=
+C 347 h 40 1e
+C 347 g D?i
+C 351 h 40 1f
+C 351 g 7o
+C 355 h 40 20
+C 355 g B}!
+C 356 g yR
+C 386 dmap=9
+C 386 scr=128
+R 386 0 257 1740944645
+C 386 h 70 9f
+C 386 g HOh
+C 387 h 70 9e
+C 387 g FQ|
+C 388 h 70 9d
+C 388 g Dz:
+C 389 h 70 9b
+C 389 g EW9
+C 390 h 70 9a
+C 390 g H7l
+C 391 h 70 98
+C 391 g EJZ
+C 394 g CW1
+U 394 Up
+C 397 g Ga=
+C 399 g Fmt
+C 400 g FfG
+C 403 g y!
+C 405 g _?
+C 406 g qm
+C 409 g B^~
+C 410 g [S
+C 411 g D4)
+C 412 g Djl
+C 415 sfx Message
+C 416 g Hb(
+C 421 sfx Message
+C 422 g E^$
+C 423 g GD}
+C 424 g CfG
+C 427 sfx Message
+C 428 g D>N
+C 433 sfx Message
+C 434 g BZB
+C 435 g F1s
+C 436 g GqO
+C 439 sfx Message
+C 445 sfx Message
+C 446 g C4_
+C 447 g C@#
+C 448 g Hjm
+C 451 sfx Message
+C 452 g ly
+Q 453 3

@@ -1,3 +1,8 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f399d2a9ac80ed1876eaa264522955fab89e60a241ebfba5eb6e8cf7ec27b8aa
-size 466
+found first bad script failure:
+
+C 66 pc: 17670 COMPAREV        LINKACTION       150000  | D:	60011 0 0 0 5116 0 0 0  stack:	5120 5119 0 0
+C 66 pc: 17672 SETV            D2               0       | D:	60011 0 0 0 5116 0 0 0  stack:	5120 5119 0 0
+shoulda been:
+	C 66 pc: 17673 GOTO            17675            | D:	60011 0 0 0 5116 0 0 0  stack:	5120 5119 0 0
+but was:
+	C 66 pc: 17673 GOTO            17675            | D:	60011 0 1 0 5116 0 0 0  stack:	5120 5119 0 0
