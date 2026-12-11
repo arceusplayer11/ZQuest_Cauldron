@@ -1,3 +1,5778 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1ef28aa655a92ea70412b30881e82221400581da7b97777b8561f486cc5dceee
-size 123747
+M author Connor
+M debug true
+M frames 1095
+M length 5759
+M qst playground.qst
+M qst_hash 9506D7C373EFDB4887E76825AAB77E35
+M qst_modified true
+M script_trace true
+M starting_dmap 1
+M starting_retsqr 0
+M starting_scr 17
+M sync_rng true
+M test_mode true
+M time_created Fri Jun 30 19:54:55 2023
+M time_updated Wed Mar 12 17:19:41 2025
+M uuid d1b8b06f-7476-419e-8027-c1e35bd71780
+M version latest
+M zc_version_created 2.55.0 Nightly (Alpha 114/115)
+M zc_version_updated 2.55.8
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1688180095
+R 0 2 257 1986708247
+C 0 getitem Shield 1 (Small)
+C 0 dmap=1 Scrolling Debug
+C 0 scr=17
+C 0 h 80 50
+C 0 g Dv?
+C 1 g B5R
+C 2 g B~9
+C 3 g Dp/
+C 4 g iM
+C 5 g Hdh
+C 6 g DTW
+C 7 g GRU
+C 8 g HJv
+C 9 g ,2
+C 10 g G%E
+C 11 g n#
+C 12 g D@:
+C 13 g Cd.
+C 14 g HWG
+C 15 g G`F
+C 16 g Blc
+C 17 g Bke
+C 18 g Fu:
+C 19 g Uw
+C 20 g G&9
+C 21 g HP]
+C 22 g DRO
+C 23 g kr
+C 24 g Cx!
+C 25 g FID
+C 26 g G4R
+C 27 g F[n
+C 28 g [s
+C 29 g Fv!
+C 30 g BMX
+C 31 g 5a
+C 32 g CMh
+C 33 g Dli
+C 34 g BDa
+C 35 g DO`
+C 36 g FM{
+C 37 g GbM
+C 38 g CGp
+C 39 g B7/
+C 40 g BX*
+C 41 g Bun
+C 42 g HZ:
+C 43 g DM3
+C 44 g DV_
+C 45 g B$,
+C 46 g C!_
+C 47 g EJm
+C 48 g C!C
+C 49 g Gx}
+C 50 g HY*
+C 51 g HUc
+C 52 g CH`
+C 53 g HxQ
+C 54 g zz
+C 55 g H<(
+C 56 g CIB
+C 57 g :V
+C 58 g B4V
+C 59 g BhC
+C 60 g BjG
+C 61 g ECy
+C 62 g E:4
+C 63 g Ch}
+C 64 g G{f
+C 65 g D5Y
+C 66 trace: OX/OY 0 0
+C 66 trace: NX/NY 0 0
+C 66 trace: ORX/ORY 0 0
+C 66 trace: NRX/NRY 0 0
+C 66 g GX~
+C 67 trace: OX/OY 0 0
+C 67 trace: NX/NY 0 0
+C 67 trace: ORX/ORY 0 0
+C 67 trace: NRX/NRY 0 0
+C 67 g DT]
+C 68 trace: OX/OY 0 0
+C 68 trace: NX/NY 0 0
+C 68 trace: ORX/ORY 0 0
+C 68 trace: NRX/NRY 0 0
+C 68 g GX~
+C 69 trace: OX/OY 0 0
+C 69 trace: NX/NY 0 0
+C 69 trace: ORX/ORY 0 0
+C 69 trace: NRX/NRY 0 0
+C 69 g DT]
+C 70 trace: OX/OY 0 0
+C 70 trace: NX/NY 0 0
+C 70 trace: ORX/ORY 0 0
+C 70 trace: NRX/NRY 0 0
+C 70 g GX~
+C 71 trace: OX/OY 0 0
+C 71 trace: NX/NY 0 0
+C 71 trace: ORX/ORY 0 0
+C 71 trace: NRX/NRY 0 0
+C 71 g DT]
+C 72 trace: OX/OY 0 0
+C 72 trace: NX/NY 0 0
+C 72 trace: ORX/ORY 0 0
+C 72 trace: NRX/NRY 0 0
+C 72 g GX~
+C 73 trace: OX/OY 0 0
+C 73 trace: NX/NY 0 0
+C 73 trace: ORX/ORY 0 0
+C 73 trace: NRX/NRY 0 0
+C 73 g DT]
+C 74 trace: OX/OY 0 0
+C 74 trace: NX/NY 0 0
+C 74 trace: ORX/ORY 0 0
+C 74 trace: NRX/NRY 0 0
+C 74 h 80 4f
+C 74 g B$Z
+D 74 Up
+C 75 trace: OX/OY 0 0
+C 75 trace: NX/NY 0 0
+C 75 trace: ORX/ORY 0 0
+C 75 trace: NRX/NRY 0 0
+C 75 h 80 4d
+C 75 g HYm
+C 76 trace: OX/OY 0 0
+C 76 trace: NX/NY 0 0
+C 76 trace: ORX/ORY 0 0
+C 76 trace: NRX/NRY 0 0
+C 76 h 80 4c
+C 76 g E&U
+C 77 trace: OX/OY 0 0
+C 77 trace: NX/NY 0 0
+C 77 trace: ORX/ORY 0 0
+C 77 trace: NRX/NRY 0 0
+C 77 h 80 4a
+C 77 g I)
+C 78 trace: OX/OY 0 0
+C 78 trace: NX/NY 0 0
+C 78 trace: ORX/ORY 0 0
+C 78 trace: NRX/NRY 0 0
+C 78 h 80 49
+C 78 g D5k
+C 79 trace: OX/OY 0 0
+C 79 trace: NX/NY 0 0
+C 79 trace: ORX/ORY 0 0
+C 79 trace: NRX/NRY 0 0
+C 79 h 80 47
+C 79 g B=|
+C 80 trace: OX/OY 0 0
+C 80 trace: NX/NY 0 0
+C 80 trace: ORX/ORY 0 0
+C 80 trace: NRX/NRY 0 0
+C 80 h 80 46
+C 80 g G$q
+C 81 trace: OX/OY 0 0
+C 81 trace: NX/NY 0 0
+C 81 trace: ORX/ORY 0 0
+C 81 trace: NRX/NRY 0 0
+C 81 h 80 44
+C 81 g P*
+C 82 trace: OX/OY 0 0
+C 82 trace: NX/NY 0 0
+C 82 trace: ORX/ORY 0 0
+C 82 trace: NRX/NRY 0 0
+C 82 h 80 43
+C 82 g Bs&
+C 83 trace: OX/OY 0 0
+C 83 trace: NX/NY 0 0
+C 83 trace: ORX/ORY 0 0
+C 83 trace: NRX/NRY 0 0
+C 83 h 80 41
+C 83 g De!
+C 84 trace: OX/OY 0 0
+C 84 trace: NX/NY 0 0
+C 84 trace: ORX/ORY 0 0
+C 84 trace: NRX/NRY 0 0
+C 84 h 80 40
+C 84 g H6w
+C 85 trace: OX/OY 0 0
+C 85 trace: NX/NY 0 0
+C 85 trace: ORX/ORY 0 0
+C 85 trace: NRX/NRY 0 0
+C 85 h 80 3e
+C 85 g C@D
+C 86 trace: OX/OY 0 0
+C 86 trace: NX/NY 0 0
+C 86 trace: ORX/ORY 0 0
+C 86 trace: NRX/NRY 0 0
+C 86 h 80 3d
+C 86 g H=^
+C 87 trace: OX/OY 0 0
+C 87 trace: NX/NY 0 0
+C 87 trace: ORX/ORY 0 0
+C 87 trace: NRX/NRY 0 0
+C 87 h 80 3b
+C 87 g H06
+C 88 trace: OX/OY 0 0
+C 88 trace: NX/NY 0 0
+C 88 trace: ORX/ORY 0 0
+C 88 trace: NRX/NRY 0 0
+C 88 h 80 3a
+C 88 g Eos
+C 89 trace: OX/OY 0 0
+C 89 trace: NX/NY 0 0
+C 89 trace: ORX/ORY 0 0
+C 89 trace: NRX/NRY 0 0
+C 89 g GHC
+U 89 Up
+C 90 trace: OX/OY 0 0
+C 90 trace: NX/NY 0 0
+C 90 trace: ORX/ORY 0 0
+C 90 trace: NRX/NRY 0 0
+C 90 g Eos
+C 91 trace: OX/OY 0 0
+C 91 trace: NX/NY 0 0
+C 91 trace: ORX/ORY 0 0
+C 91 trace: NRX/NRY 0 0
+C 91 g GHC
+C 92 trace: OX/OY 0 0
+C 92 trace: NX/NY 0 0
+C 92 trace: ORX/ORY 0 0
+C 92 trace: NRX/NRY 0 0
+C 92 g Eos
+C 93 trace: OX/OY 0 0
+C 93 trace: NX/NY 0 0
+C 93 trace: ORX/ORY 0 0
+C 93 trace: NRX/NRY 0 0
+C 93 g GHC
+C 94 trace: OX/OY 0 0
+C 94 trace: NX/NY 0 0
+C 94 trace: ORX/ORY 0 0
+C 94 trace: NRX/NRY 0 0
+C 94 g Eos
+C 95 trace: OX/OY 0 0
+C 95 trace: NX/NY 0 0
+C 95 trace: ORX/ORY 0 0
+C 95 trace: NRX/NRY 0 0
+C 95 g GHC
+C 96 trace: OX/OY 0 0
+C 96 trace: NX/NY 0 0
+C 96 trace: ORX/ORY 0 0
+C 96 trace: NRX/NRY 0 0
+C 96 g Eos
+C 97 trace: OX/OY 0 0
+C 97 trace: NX/NY 0 0
+C 97 trace: ORX/ORY 0 0
+C 97 trace: NRX/NRY 0 0
+C 97 h 7f 3a
+C 97 g EfA
+D 97 Left
+C 98 trace: OX/OY 0 0
+C 98 trace: NX/NY 0 0
+C 98 trace: ORX/ORY 0 0
+C 98 trace: NRX/NRY 0 0
+C 98 h 7d 3a
+C 98 g H5%
+C 99 trace: OX/OY 0 0
+C 99 trace: NX/NY 0 0
+C 99 trace: ORX/ORY 0 0
+C 99 trace: NRX/NRY 0 0
+C 99 h 7c 3a
+C 99 g B6_
+C 100 trace: OX/OY 0 0
+C 100 trace: NX/NY 0 0
+C 100 trace: ORX/ORY 0 0
+C 100 trace: NRX/NRY 0 0
+C 100 h 7a 3a
+C 100 g DPd
+C 101 trace: OX/OY 0 0
+C 101 trace: NX/NY 0 0
+C 101 trace: ORX/ORY 0 0
+C 101 trace: NRX/NRY 0 0
+C 101 h 79 3a
+C 101 g Hrr
+C 102 trace: OX/OY 0 0
+C 102 trace: NX/NY 0 0
+C 102 trace: ORX/ORY 0 0
+C 102 trace: NRX/NRY 0 0
+C 102 h 77 3a
+C 102 g BEs
+C 103 trace: OX/OY 0 0
+C 103 trace: NX/NY 0 0
+C 103 trace: ORX/ORY 0 0
+C 103 trace: NRX/NRY 0 0
+C 103 h 76 3a
+C 103 g B8x
+C 104 trace: OX/OY 0 0
+C 104 trace: NX/NY 0 0
+C 104 trace: ORX/ORY 0 0
+C 104 trace: NRX/NRY 0 0
+C 104 h 74 3a
+C 104 g G~A
+C 105 trace: OX/OY 0 0
+C 105 trace: NX/NY 0 0
+C 105 trace: ORX/ORY 0 0
+C 105 trace: NRX/NRY 0 0
+C 105 h 73 3a
+C 105 g Gz>
+C 106 trace: OX/OY 0 0
+C 106 trace: NX/NY 0 0
+C 106 trace: ORX/ORY 0 0
+C 106 trace: NRX/NRY 0 0
+C 106 h 71 3a
+C 106 g D2P
+C 107 trace: OX/OY 0 0
+C 107 trace: NX/NY 0 0
+C 107 trace: ORX/ORY 0 0
+C 107 trace: NRX/NRY 0 0
+C 107 h 70 3a
+C 107 g BK
+C 108 trace: OX/OY 0 0
+C 108 trace: NX/NY 0 0
+C 108 trace: ORX/ORY 0 0
+C 108 trace: NRX/NRY 0 0
+C 108 h 6e 3a
+C 108 g Ew]
+C 109 trace: OX/OY 0 0
+C 109 trace: NX/NY 0 0
+C 109 trace: ORX/ORY 0 0
+C 109 trace: NRX/NRY 0 0
+C 109 h 6d 3a
+C 109 g BQ@
+C 110 trace: OX/OY 0 0
+C 110 trace: NX/NY 0 0
+C 110 trace: ORX/ORY 0 0
+C 110 trace: NRX/NRY 0 0
+C 110 h 6b 3a
+C 110 g DOl
+C 111 trace: OX/OY 0 0
+C 111 trace: NX/NY 0 0
+C 111 trace: ORX/ORY 0 0
+C 111 trace: NRX/NRY 0 0
+C 111 h 6a 3a
+C 111 g FT`
+C 112 trace: OX/OY 0 0
+C 112 trace: NX/NY 0 0
+C 112 trace: ORX/ORY 0 0
+C 112 trace: NRX/NRY 0 0
+C 112 h 68 3b
+C 112 g Vm
+D 112 Down
+C 113 trace: OX/OY 0 0
+C 113 trace: NX/NY 0 0
+C 113 trace: ORX/ORY 0 0
+C 113 trace: NRX/NRY 0 0
+C 113 h 67 3c
+C 113 g Dav
+C 114 trace: OX/OY 0 0
+C 114 trace: NX/NY 0 0
+C 114 trace: ORX/ORY 0 0
+C 114 trace: NRX/NRY 0 0
+C 114 h 66 3d
+C 114 g EUa
+C 115 trace: OX/OY 0 0
+C 115 trace: NX/NY 0 0
+C 115 trace: ORX/ORY 0 0
+C 115 trace: NRX/NRY 0 0
+C 115 h 65 3e
+C 115 g G$_
+C 116 trace: OX/OY 0 0
+C 116 trace: NX/NY 0 0
+C 116 trace: ORX/ORY 0 0
+C 116 trace: NRX/NRY 0 0
+C 116 h 64 3f
+C 116 g GvV
+C 117 trace: OX/OY 0 0
+C 117 trace: NX/NY 0 0
+C 117 trace: ORX/ORY 0 0
+C 117 trace: NRX/NRY 0 0
+C 117 h 63 40
+C 117 g F8F
+C 118 trace: OX/OY 0 0
+C 118 trace: NX/NY 0 0
+C 118 trace: ORX/ORY 0 0
+C 118 trace: NRX/NRY 0 0
+C 118 h 62 41
+C 118 g Hb4
+C 119 trace: OX/OY 0 0
+C 119 trace: NX/NY 0 0
+C 119 trace: ORX/ORY 0 0
+C 119 trace: NRX/NRY 0 0
+C 119 h 61 42
+C 119 g G_Q
+C 120 trace: OX/OY 0 0
+C 120 trace: NX/NY 0 0
+C 120 trace: ORX/ORY 0 0
+C 120 trace: NRX/NRY 0 0
+C 120 h 60 43
+C 120 g vW
+C 121 trace: OX/OY 0 0
+C 121 trace: NX/NY 0 0
+C 121 trace: ORX/ORY 0 0
+C 121 trace: NRX/NRY 0 0
+C 121 h 5f 44
+C 121 g G0V
+C 122 trace: OX/OY 0 0
+C 122 trace: NX/NY 0 0
+C 122 trace: ORX/ORY 0 0
+C 122 trace: NRX/NRY 0 0
+C 122 h 5e 45
+C 122 g DfV
+C 123 trace: OX/OY 0 0
+C 123 trace: NX/NY 0 0
+C 123 trace: ORX/ORY 0 0
+C 123 trace: NRX/NRY 0 0
+C 123 h 5d 46
+C 123 g CJ{
+C 124 trace: OX/OY 0 0
+C 124 trace: NX/NY 0 0
+C 124 trace: ORX/ORY 0 0
+C 124 trace: NRX/NRY 0 0
+C 124 h 5c 47
+C 124 g GcM
+C 125 trace: OX/OY 0 0
+C 125 trace: NX/NY 0 0
+C 125 trace: ORX/ORY 0 0
+C 125 trace: NRX/NRY 0 0
+C 125 h 5b 48
+C 125 g ,_
+C 126 trace: OX/OY 0 0
+C 126 trace: NX/NY 0 0
+C 126 trace: ORX/ORY 0 0
+C 126 trace: NRX/NRY 0 0
+C 126 h 5a 49
+C 126 g C$Y
+C 127 trace: OX/OY 0 0
+C 127 trace: NX/NY 0 0
+C 127 trace: ORX/ORY 0 0
+C 127 trace: NRX/NRY 0 0
+C 127 h 59 4a
+C 127 g HKl
+C 128 trace: OX/OY 0 0
+C 128 trace: NX/NY 0 0
+C 128 trace: ORX/ORY 0 0
+C 128 trace: NRX/NRY 0 0
+C 128 h 57 4c
+C 128 g DH/
+C 129 trace: OX/OY 0 0
+C 129 trace: NX/NY 0 0
+C 129 trace: ORX/ORY 0 0
+C 129 trace: NRX/NRY 0 0
+C 129 h 56 4d
+C 129 g H[2
+C 130 trace: OX/OY 0 0
+C 130 trace: NX/NY 0 0
+C 130 trace: ORX/ORY 0 0
+C 130 trace: NRX/NRY 0 0
+C 130 h 55 4e
+C 130 g HwQ
+C 131 trace: OX/OY 0 0
+C 131 trace: NX/NY 0 0
+C 131 trace: ORX/ORY 0 0
+C 131 trace: NRX/NRY 0 0
+C 131 h 54 4f
+C 131 g Hcu
+C 132 trace: OX/OY 0 0
+C 132 trace: NX/NY 0 0
+C 132 trace: ORX/ORY 0 0
+C 132 trace: NRX/NRY 0 0
+C 132 h 53 50
+C 132 g DuM
+C 133 trace: OX/OY 0 0
+C 133 trace: NX/NY 0 0
+C 133 trace: ORX/ORY 0 0
+C 133 trace: NRX/NRY 0 0
+C 133 h 52 51
+C 133 g BYG
+C 134 trace: OX/OY 0 0
+C 134 trace: NX/NY 0 0
+C 134 trace: ORX/ORY 0 0
+C 134 trace: NRX/NRY 0 0
+C 134 h 51 52
+C 134 g Dut
+C 135 trace: OX/OY 0 0
+C 135 trace: NX/NY 0 0
+C 135 trace: ORX/ORY 0 0
+C 135 trace: NRX/NRY 0 0
+C 135 h 50 52
+C 135 g E8X
+U 135 Down
+C 136 trace: OX/OY 0 0
+C 136 trace: NX/NY 0 0
+C 136 trace: ORX/ORY 0 0
+C 136 trace: NRX/NRY 0 0
+C 136 h 4e 52
+C 136 g H/C
+C 137 trace: OX/OY 0 0
+C 137 trace: NX/NY 0 0
+C 137 trace: ORX/ORY 0 0
+C 137 trace: NRX/NRY 0 0
+C 137 h 4d 52
+C 137 g HuT
+C 138 trace: OX/OY 0 0
+C 138 trace: NX/NY 0 0
+C 138 trace: ORX/ORY 0 0
+C 138 trace: NRX/NRY 0 0
+C 138 h 4b 52
+C 138 g EzH
+C 139 trace: OX/OY 0 0
+C 139 trace: NX/NY 0 0
+C 139 trace: ORX/ORY 0 0
+C 139 trace: NRX/NRY 0 0
+C 139 h 4a 52
+C 139 g B2o
+C 140 trace: OX/OY 0 0
+C 140 trace: NX/NY 0 0
+C 140 trace: ORX/ORY 0 0
+C 140 trace: NRX/NRY 0 0
+C 140 h 48 52
+C 140 g H%2
+C 141 trace: OX/OY 0 0
+C 141 trace: NX/NY 0 0
+C 141 trace: ORX/ORY 0 0
+C 141 trace: NRX/NRY 0 0
+C 141 h 47 52
+C 141 g Cf+
+C 142 trace: OX/OY 0 0
+C 142 trace: NX/NY 0 0
+C 142 trace: ORX/ORY 0 0
+C 142 trace: NRX/NRY 0 0
+C 142 h 45 52
+C 142 g Hir
+C 143 trace: OX/OY 0 0
+C 143 trace: NX/NY 0 0
+C 143 trace: ORX/ORY 0 0
+C 143 trace: NRX/NRY 0 0
+C 143 h 44 52
+C 143 g BfF
+C 144 trace: OX/OY 0 0
+C 144 trace: NX/NY 0 0
+C 144 trace: ORX/ORY 0 0
+C 144 trace: NRX/NRY 0 0
+C 144 h 42 52
+C 144 g F;V
+C 145 trace: OX/OY 0 0
+C 145 trace: NX/NY 0 0
+C 145 trace: ORX/ORY 0 0
+C 145 trace: NRX/NRY 0 0
+C 145 h 41 52
+C 145 g B2(
+C 146 trace: OX/OY 0 0
+C 146 trace: NX/NY 0 0
+C 146 trace: ORX/ORY 0 0
+C 146 trace: NRX/NRY 0 0
+C 146 h 3f 52
+C 146 g B&"
+C 147 trace: OX/OY 0 0
+C 147 trace: NX/NY 0 0
+C 147 trace: ORX/ORY 0 0
+C 147 trace: NRX/NRY 0 0
+C 147 h 3e 52
+C 147 g B&2
+C 148 trace: OX/OY 0 0
+C 148 trace: NX/NY 0 0
+C 148 trace: ORX/ORY 0 0
+C 148 trace: NRX/NRY 0 0
+C 148 h 3c 52
+C 148 g C?C
+C 149 trace: OX/OY 0 0
+C 149 trace: NX/NY 0 0
+C 149 trace: ORX/ORY 0 0
+C 149 trace: NRX/NRY 0 0
+C 149 h 3b 52
+C 149 g C[.
+C 150 trace: OX/OY 0 0
+C 150 trace: NX/NY 0 0
+C 150 trace: ORX/ORY 0 0
+C 150 trace: NRX/NRY 0 0
+C 150 h 39 52
+C 150 g B)[
+C 151 trace: OX/OY 0 0
+C 151 trace: NX/NY 0 0
+C 151 trace: ORX/ORY 0 0
+C 151 trace: NRX/NRY 0 0
+C 151 h 38 52
+C 151 g C!%
+C 152 trace: OX/OY 0 0
+C 152 trace: NX/NY 0 0
+C 152 trace: ORX/ORY 0 0
+C 152 trace: NRX/NRY 0 0
+C 152 h 36 52
+C 152 g G#V
+C 153 trace: OX/OY 0 0
+C 153 trace: NX/NY 0 0
+C 153 trace: ORX/ORY 0 0
+C 153 trace: NRX/NRY 0 0
+C 153 h 35 52
+C 153 g E$%
+C 154 trace: OX/OY 0 0
+C 154 trace: NX/NY 0 0
+C 154 trace: ORX/ORY 0 0
+C 154 trace: NRX/NRY 0 0
+C 154 h 33 52
+C 154 g H*m
+C 155 trace: OX/OY 0 0
+C 155 trace: NX/NY 0 0
+C 155 trace: ORX/ORY 0 0
+C 155 trace: NRX/NRY 0 0
+C 155 h 32 52
+C 155 g EA7
+C 156 trace: OX/OY 0 0
+C 156 trace: NX/NY 0 0
+C 156 trace: ORX/ORY 0 0
+C 156 trace: NRX/NRY 0 0
+C 156 h 30 52
+C 156 g DNE
+C 157 trace: OX/OY 0 0
+C 157 trace: NX/NY 0 0
+C 157 trace: ORX/ORY 0 0
+C 157 trace: NRX/NRY 0 0
+C 157 h 2f 52
+C 157 g E;u
+C 158 trace: OX/OY 0 0
+C 158 trace: NX/NY 0 0
+C 158 trace: ORX/ORY 0 0
+C 158 trace: NRX/NRY 0 0
+C 158 h 2d 52
+C 158 g F"g
+C 159 trace: OX/OY 0 0
+C 159 trace: NX/NY 0 0
+C 159 trace: ORX/ORY 0 0
+C 159 trace: NRX/NRY 0 0
+C 159 h 2c 52
+C 159 g B#~
+C 160 trace: OX/OY 0 0
+C 160 trace: NX/NY 0 0
+C 160 trace: ORX/ORY 0 0
+C 160 trace: NRX/NRY 0 0
+C 160 h 2a 52
+C 160 g G$<
+C 161 trace: OX/OY 0 0
+C 161 trace: NX/NY 0 0
+C 161 trace: ORX/ORY 0 0
+C 161 trace: NRX/NRY 0 0
+C 161 h 29 52
+C 161 g B<a
+C 162 trace: OX/OY 0 0
+C 162 trace: NX/NY 0 0
+C 162 trace: ORX/ORY 0 0
+C 162 trace: NRX/NRY 0 0
+C 162 h 27 52
+C 162 g Ft$
+C 163 trace: OX/OY 0 0
+C 163 trace: NX/NY 0 0
+C 163 trace: ORX/ORY 0 0
+C 163 trace: NRX/NRY 0 0
+C 163 h 26 52
+C 163 g EgA
+C 164 trace: OX/OY 0 0
+C 164 trace: NX/NY 0 0
+C 164 trace: ORX/ORY 0 0
+C 164 trace: NRX/NRY 0 0
+C 164 h 24 52
+C 164 g =_
+C 165 trace: OX/OY 0 0
+C 165 trace: NX/NY 0 0
+C 165 trace: ORX/ORY 0 0
+C 165 trace: NRX/NRY 0 0
+C 165 h 23 52
+C 165 g E@r
+C 166 trace: OX/OY 0 0
+C 166 trace: NX/NY 0 0
+C 166 trace: ORX/ORY 0 0
+C 166 trace: NRX/NRY 0 0
+C 166 h 21 52
+C 166 g HB#
+C 167 trace: OX/OY 0 0
+C 167 trace: NX/NY 0 0
+C 167 trace: ORX/ORY 0 0
+C 167 trace: NRX/NRY 0 0
+C 167 h 20 52
+C 167 g BP|
+C 168 trace: OX/OY 0 0
+C 168 trace: NX/NY 0 0
+C 168 trace: ORX/ORY 0 0
+C 168 trace: NRX/NRY 0 0
+C 168 h 1e 52
+C 168 g tl
+C 169 trace: OX/OY 0 0
+C 169 trace: NX/NY 0 0
+C 169 trace: ORX/ORY 0 0
+C 169 trace: NRX/NRY 0 0
+C 169 h 1d 52
+C 169 g GpI
+C 170 trace: OX/OY 0 0
+C 170 trace: NX/NY 0 0
+C 170 trace: ORX/ORY 0 0
+C 170 trace: NRX/NRY 0 0
+C 170 h 1b 52
+C 170 g e4
+C 171 trace: OX/OY 0 0
+C 171 trace: NX/NY 0 0
+C 171 trace: ORX/ORY 0 0
+C 171 trace: NRX/NRY 0 0
+C 171 h 1a 52
+C 171 g B.{
+C 172 trace: OX/OY 0 0
+C 172 trace: NX/NY 0 0
+C 172 trace: ORX/ORY 0 0
+C 172 trace: NRX/NRY 0 0
+C 172 h 18 52
+C 172 g E^l
+C 173 trace: OX/OY 0 0
+C 173 trace: NX/NY 0 0
+C 173 trace: ORX/ORY 0 0
+C 173 trace: NRX/NRY 0 0
+C 173 h 17 52
+C 173 g Et<
+C 174 trace: OX/OY 0 0
+C 174 trace: NX/NY 0 0
+C 174 trace: ORX/ORY 0 0
+C 174 trace: NRX/NRY 0 0
+C 174 h 15 52
+C 174 g G90
+C 175 trace: OX/OY 0 0
+C 175 trace: NX/NY 0 0
+C 175 trace: ORX/ORY 0 0
+C 175 trace: NRX/NRY 0 0
+C 175 h 14 52
+C 175 g H]L
+C 176 trace: OX/OY 0 0
+C 176 trace: NX/NY 0 0
+C 176 trace: ORX/ORY 0 0
+C 176 trace: NRX/NRY 0 0
+C 176 h 12 52
+C 176 g HYi
+C 177 trace: OX/OY 0 0
+C 177 trace: NX/NY 0 0
+C 177 trace: ORX/ORY 0 0
+C 177 trace: NRX/NRY 0 0
+C 177 h 11 52
+C 177 g BbL
+C 178 trace: OX/OY 0 0
+C 178 trace: NX/NY 0 0
+C 178 trace: ORX/ORY 0 0
+C 178 trace: NRX/NRY 0 0
+C 178 h f 52
+C 178 g FvL
+C 179 trace: OX/OY 0 0
+C 179 trace: NX/NY 0 0
+C 179 trace: ORX/ORY 0 0
+C 179 trace: NRX/NRY 0 0
+C 179 h e 52
+C 179 g G!V
+C 180 trace: OX/OY 0 0
+C 180 trace: NX/NY 0 0
+C 180 trace: ORX/ORY 0 0
+C 180 trace: NRX/NRY 0 0
+C 180 h c 52
+C 180 g G`D
+C 181 trace: OX/OY 0 0
+C 181 trace: NX/NY 0 0
+C 181 trace: ORX/ORY 0 0
+C 181 trace: NRX/NRY 0 0
+C 181 h b 52
+C 181 g H=b
+C 182 trace: OX/OY 0 0
+C 182 trace: NX/NY 0 0
+C 182 trace: ORX/ORY 0 0
+C 182 trace: NRX/NRY 0 0
+C 182 h 9 52
+C 182 g D01
+C 183 trace: OX/OY 0 0
+C 183 trace: NX/NY 0 0
+C 183 trace: ORX/ORY 0 0
+C 183 trace: NRX/NRY 0 0
+C 183 h 8 52
+C 183 g k=
+C 184 trace: OX/OY 0 0
+C 184 trace: NX/NY 0 0
+C 184 trace: ORX/ORY 0 0
+C 184 trace: NRX/NRY 0 0
+C 184 h 6 52
+C 184 g DV?
+C 185 trace: OX/OY 0 0
+C 185 trace: NX/NY 0 0
+C 185 trace: ORX/ORY 0 0
+C 185 trace: NRX/NRY 0 0
+C 185 h 5 52
+C 185 g Don
+C 186 trace: OX/OY 0 0
+C 186 trace: NX/NY 0 0
+C 186 trace: ORX/ORY 0 0
+C 186 trace: NRX/NRY 0 0
+C 186 h 3 52
+C 186 g Hq
+C 187 trace: OX/OY 0 0
+C 187 trace: NX/NY 0 0
+C 187 trace: ORX/ORY 0 0
+C 187 trace: NRX/NRY 0 0
+C 187 h 2 52
+C 187 g Gcs
+C 188 trace: OX/OY 0 0
+C 188 trace: NX/NY 0 0
+C 188 trace: ORX/ORY 0 0
+C 188 trace: NRX/NRY 0 0
+C 188 h 0 52
+C 188 g HQL
+C 189 trace: OX/OY 0 0
+C 189 trace: NX/NY 0 0
+C 189 trace: ORX/ORY 0 0
+C 189 trace: NRX/NRY 0 0
+C 189 g E8;
+C 190 trace: OX/OY 0 0
+C 190 trace: NX/NY -256 0
+C 190 trace: ORX/ORY 0 0
+C 190 trace: NRX/NRY -256 0
+C 190 g GEf
+C 191 scr=16
+R 191 0 257 1688180099
+C 191 trace: OX/OY 0 0
+C 191 trace: NX/NY -256 0
+C 191 trace: ORX/ORY 0 0
+C 191 trace: NRX/NRY -256 0
+C 191 g FJv
+C 192 trace: OX/OY 0 0
+C 192 trace: NX/NY -256 0
+C 192 trace: ORX/ORY 0 0
+C 192 trace: NRX/NRY -256 0
+C 192 g Em!
+C 193 trace: OX/OY 4 0
+C 193 trace: NX/NY -252 0
+C 193 trace: ORX/ORY 4 0
+C 193 trace: NRX/NRY -252 0
+C 193 g GO^
+C 194 trace: OX/OY 8 0
+C 194 trace: NX/NY -248 0
+C 194 trace: ORX/ORY 8 0
+C 194 trace: NRX/NRY -248 0
+C 194 g CtW
+C 195 trace: OX/OY 12 0
+C 195 trace: NX/NY -244 0
+C 195 trace: ORX/ORY 12 0
+C 195 trace: NRX/NRY -244 0
+C 195 g F&v
+C 196 trace: OX/OY 16 0
+C 196 trace: NX/NY -240 0
+C 196 trace: ORX/ORY 16 0
+C 196 trace: NRX/NRY -240 0
+C 196 g L8
+C 197 trace: OX/OY 20 0
+C 197 trace: NX/NY -236 0
+C 197 trace: ORX/ORY 20 0
+C 197 trace: NRX/NRY -236 0
+C 197 g FO.
+C 198 trace: OX/OY 24 0
+C 198 trace: NX/NY -232 0
+C 198 trace: ORX/ORY 24 0
+C 198 trace: NRX/NRY -232 0
+C 198 g F#n
+C 199 trace: OX/OY 28 0
+C 199 trace: NX/NY -228 0
+C 199 trace: ORX/ORY 28 0
+C 199 trace: NRX/NRY -228 0
+C 199 g D~
+C 200 trace: OX/OY 32 0
+C 200 trace: NX/NY -224 0
+C 200 trace: ORX/ORY 32 0
+C 200 trace: NRX/NRY -224 0
+C 200 g HJ1
+C 201 trace: OX/OY 36 0
+C 201 trace: NX/NY -220 0
+C 201 trace: ORX/ORY 36 0
+C 201 trace: NRX/NRY -220 0
+C 201 g Dly
+C 202 trace: OX/OY 40 0
+C 202 trace: NX/NY -216 0
+C 202 trace: ORX/ORY 40 0
+C 202 trace: NRX/NRY -216 0
+C 202 g CRI
+C 203 trace: OX/OY 44 0
+C 203 trace: NX/NY -212 0
+C 203 trace: ORX/ORY 44 0
+C 203 trace: NRX/NRY -212 0
+C 203 g H7M
+C 204 trace: OX/OY 48 0
+C 204 trace: NX/NY -208 0
+C 204 trace: ORX/ORY 48 0
+C 204 trace: NRX/NRY -208 0
+C 204 g Cz]
+C 205 trace: OX/OY 52 0
+C 205 trace: NX/NY -204 0
+C 205 trace: ORX/ORY 52 0
+C 205 trace: NRX/NRY -204 0
+C 205 g FH?
+C 206 trace: OX/OY 56 0
+C 206 trace: NX/NY -200 0
+C 206 trace: ORX/ORY 56 0
+C 206 trace: NRX/NRY -200 0
+C 206 g 1!
+C 207 trace: OX/OY 60 0
+C 207 trace: NX/NY -196 0
+C 207 trace: ORX/ORY 60 0
+C 207 trace: NRX/NRY -196 0
+C 207 g 5Y
+C 208 trace: OX/OY 64 0
+C 208 trace: NX/NY -192 0
+C 208 trace: ORX/ORY 64 0
+C 208 trace: NRX/NRY -192 0
+C 208 g :E
+C 209 trace: OX/OY 68 0
+C 209 trace: NX/NY -188 0
+C 209 trace: ORX/ORY 68 0
+C 209 trace: NRX/NRY -188 0
+C 209 g DAD
+C 210 trace: OX/OY 72 0
+C 210 trace: NX/NY -184 0
+C 210 trace: ORX/ORY 72 0
+C 210 trace: NRX/NRY -184 0
+C 210 g Dm,
+C 211 trace: OX/OY 76 0
+C 211 trace: NX/NY -180 0
+C 211 trace: ORX/ORY 76 0
+C 211 trace: NRX/NRY -180 0
+C 211 g Hxg
+C 212 trace: OX/OY 80 0
+C 212 trace: NX/NY -176 0
+C 212 trace: ORX/ORY 80 0
+C 212 trace: NRX/NRY -176 0
+C 212 g GdM
+C 213 trace: OX/OY 84 0
+C 213 trace: NX/NY -172 0
+C 213 trace: ORX/ORY 84 0
+C 213 trace: NRX/NRY -172 0
+C 213 g %#
+C 214 trace: OX/OY 88 0
+C 214 trace: NX/NY -168 0
+C 214 trace: ORX/ORY 88 0
+C 214 trace: NRX/NRY -168 0
+C 214 g *4
+C 215 trace: OX/OY 92 0
+C 215 trace: NX/NY -164 0
+C 215 trace: ORX/ORY 92 0
+C 215 trace: NRX/NRY -164 0
+C 215 g De3
+C 216 trace: OX/OY 96 0
+C 216 trace: NX/NY -160 0
+C 216 trace: ORX/ORY 96 0
+C 216 trace: NRX/NRY -160 0
+C 216 g FC"
+C 217 trace: OX/OY 100 0
+C 217 trace: NX/NY -156 0
+C 217 trace: ORX/ORY 100 0
+C 217 trace: NRX/NRY -156 0
+C 217 g FdT
+C 218 trace: OX/OY 104 0
+C 218 trace: NX/NY -152 0
+C 218 trace: ORX/ORY 104 0
+C 218 trace: NRX/NRY -152 0
+C 218 g DPv
+C 219 trace: OX/OY 108 0
+C 219 trace: NX/NY -148 0
+C 219 trace: ORX/ORY 108 0
+C 219 trace: NRX/NRY -148 0
+C 219 g D(G
+C 220 trace: OX/OY 112 0
+C 220 trace: NX/NY -144 0
+C 220 trace: ORX/ORY 112 0
+C 220 trace: NRX/NRY -144 0
+C 220 g C(2
+C 221 trace: OX/OY 116 0
+C 221 trace: NX/NY -140 0
+C 221 trace: ORX/ORY 116 0
+C 221 trace: NRX/NRY -140 0
+C 221 g F%K
+C 222 trace: OX/OY 120 0
+C 222 trace: NX/NY -136 0
+C 222 trace: ORX/ORY 120 0
+C 222 trace: NRX/NRY -136 0
+C 222 g FA{
+C 223 trace: OX/OY 124 0
+C 223 trace: NX/NY -132 0
+C 223 trace: ORX/ORY 124 0
+C 223 trace: NRX/NRY -132 0
+C 223 g COc
+C 224 trace: OX/OY 128 0
+C 224 trace: NX/NY -128 0
+C 224 trace: ORX/ORY 128 0
+C 224 trace: NRX/NRY -128 0
+C 224 g BhU
+C 225 trace: OX/OY 132 0
+C 225 trace: NX/NY -124 0
+C 225 trace: ORX/ORY 132 0
+C 225 trace: NRX/NRY -124 0
+C 225 g Gn:
+C 226 trace: OX/OY 136 0
+C 226 trace: NX/NY -120 0
+C 226 trace: ORX/ORY 136 0
+C 226 trace: NRX/NRY -120 0
+C 226 g F8e
+C 227 trace: OX/OY 140 0
+C 227 trace: NX/NY -116 0
+C 227 trace: ORX/ORY 140 0
+C 227 trace: NRX/NRY -116 0
+C 227 g Bl1
+C 228 trace: OX/OY 144 0
+C 228 trace: NX/NY -112 0
+C 228 trace: ORX/ORY 144 0
+C 228 trace: NRX/NRY -112 0
+C 228 g Gx+
+C 229 trace: OX/OY 148 0
+C 229 trace: NX/NY -108 0
+C 229 trace: ORX/ORY 148 0
+C 229 trace: NRX/NRY -108 0
+C 229 g [~
+C 230 trace: OX/OY 152 0
+C 230 trace: NX/NY -104 0
+C 230 trace: ORX/ORY 152 0
+C 230 trace: NRX/NRY -104 0
+C 230 g VB
+C 231 trace: OX/OY 156 0
+C 231 trace: NX/NY -100 0
+C 231 trace: ORX/ORY 156 0
+C 231 trace: NRX/NRY -100 0
+C 231 g Few
+C 232 trace: OX/OY 160 0
+C 232 trace: NX/NY -96 0
+C 232 trace: ORX/ORY 160 0
+C 232 trace: NRX/NRY -96 0
+C 232 g G=^
+C 233 trace: OX/OY 164 0
+C 233 trace: NX/NY -92 0
+C 233 trace: ORX/ORY 164 0
+C 233 trace: NRX/NRY -92 0
+C 233 g B[~
+C 234 trace: OX/OY 168 0
+C 234 trace: NX/NY -88 0
+C 234 trace: ORX/ORY 168 0
+C 234 trace: NRX/NRY -88 0
+C 234 g E9;
+C 235 trace: OX/OY 172 0
+C 235 trace: NX/NY -84 0
+C 235 trace: ORX/ORY 172 0
+C 235 trace: NRX/NRY -84 0
+C 235 g CS~
+C 236 trace: OX/OY 176 0
+C 236 trace: NX/NY -80 0
+C 236 trace: ORX/ORY 176 0
+C 236 trace: NRX/NRY -80 0
+C 236 g Hx"
+C 237 trace: OX/OY 180 0
+C 237 trace: NX/NY -76 0
+C 237 trace: ORX/ORY 180 0
+C 237 trace: NRX/NRY -76 0
+C 237 g Dpq
+C 238 trace: OX/OY 184 0
+C 238 trace: NX/NY -72 0
+C 238 trace: ORX/ORY 184 0
+C 238 trace: NRX/NRY -72 0
+C 238 g Dx:
+C 239 trace: OX/OY 188 0
+C 239 trace: NX/NY -68 0
+C 239 trace: ORX/ORY 188 0
+C 239 trace: NRX/NRY -68 0
+C 239 g B{U
+C 240 trace: OX/OY 192 0
+C 240 trace: NX/NY -64 0
+C 240 trace: ORX/ORY 192 0
+C 240 trace: NRX/NRY -64 0
+C 240 g B8O
+C 241 trace: OX/OY 196 0
+C 241 trace: NX/NY -60 0
+C 241 trace: ORX/ORY 196 0
+C 241 trace: NRX/NRY -60 0
+C 241 g Bh,
+C 242 trace: OX/OY 200 0
+C 242 trace: NX/NY -56 0
+C 242 trace: ORX/ORY 200 0
+C 242 trace: NRX/NRY -56 0
+C 242 g Hko
+C 243 trace: OX/OY 204 0
+C 243 trace: NX/NY -52 0
+C 243 trace: ORX/ORY 204 0
+C 243 trace: NRX/NRY -52 0
+C 243 g yf
+C 244 trace: OX/OY 208 0
+C 244 trace: NX/NY -48 0
+C 244 trace: ORX/ORY 208 0
+C 244 trace: NRX/NRY -48 0
+C 244 g E^$
+C 245 trace: OX/OY 212 0
+C 245 trace: NX/NY -44 0
+C 245 trace: ORX/ORY 212 0
+C 245 trace: NRX/NRY -44 0
+C 245 g Btd
+C 246 trace: OX/OY 216 0
+C 246 trace: NX/NY -40 0
+C 246 trace: ORX/ORY 216 0
+C 246 trace: NRX/NRY -40 0
+C 246 g F^#
+C 247 trace: OX/OY 220 0
+C 247 trace: NX/NY -36 0
+C 247 trace: ORX/ORY 220 0
+C 247 trace: NRX/NRY -36 0
+C 247 g H(@
+C 248 trace: OX/OY 224 0
+C 248 trace: NX/NY -32 0
+C 248 trace: ORX/ORY 224 0
+C 248 trace: NRX/NRY -32 0
+C 248 g H@G
+C 249 trace: OX/OY 228 0
+C 249 trace: NX/NY -28 0
+C 249 trace: ORX/ORY 228 0
+C 249 trace: NRX/NRY -28 0
+C 249 g HqT
+C 250 trace: OX/OY 232 0
+C 250 trace: NX/NY -24 0
+C 250 trace: ORX/ORY 232 0
+C 250 trace: NRX/NRY -24 0
+C 250 g B0l
+C 251 trace: OX/OY 236 0
+C 251 trace: NX/NY -20 0
+C 251 trace: ORX/ORY 236 0
+C 251 trace: NRX/NRY -20 0
+C 251 g G#y
+C 252 trace: OX/OY 240 0
+C 252 trace: NX/NY -16 0
+C 252 trace: ORX/ORY 240 0
+C 252 trace: NRX/NRY -16 0
+C 252 g B1K
+C 253 trace: OX/OY 244 0
+C 253 trace: NX/NY -12 0
+C 253 trace: ORX/ORY 244 0
+C 253 trace: NRX/NRY -12 0
+C 253 g o?
+C 254 trace: OX/OY 248 0
+C 254 trace: NX/NY -8 0
+C 254 trace: ORX/ORY 248 0
+C 254 trace: NRX/NRY -8 0
+C 254 g Et;
+C 255 trace: OX/OY 252 0
+C 255 trace: NX/NY -4 0
+C 255 trace: ORX/ORY 252 0
+C 255 trace: NRX/NRY -4 0
+C 255 g Gzf
+C 256 trace: OX/OY 256 0
+C 256 trace: NX/NY 0 0
+C 256 trace: ORX/ORY 256 0
+C 256 trace: NRX/NRY 0 0
+C 256 g Cah
+C 257 trace: OX/OY 0 0
+C 257 trace: NX/NY 0 0
+C 257 trace: ORX/ORY 0 0
+C 257 trace: NRX/NRY 0 0
+C 257 h f0 52
+C 257 g HA9
+C 258 trace: OX/OY 0 0
+C 258 trace: NX/NY 0 0
+C 258 trace: ORX/ORY 0 0
+C 258 trace: NRX/NRY 0 0
+C 258 g EfC
+U 258 Left
+C 259 trace: OX/OY 0 0
+C 259 trace: NX/NY 0 0
+C 259 trace: ORX/ORY 0 0
+C 259 trace: NRX/NRY 0 0
+C 259 g HA9
+C 260 trace: OX/OY 0 0
+C 260 trace: NX/NY 0 0
+C 260 trace: ORX/ORY 0 0
+C 260 trace: NRX/NRY 0 0
+C 260 g EfC
+C 261 trace: OX/OY 0 0
+C 261 trace: NX/NY 0 0
+C 261 trace: ORX/ORY 0 0
+C 261 trace: NRX/NRY 0 0
+C 261 g HA9
+C 262 trace: OX/OY 0 0
+C 262 trace: NX/NY 0 0
+C 262 trace: ORX/ORY 0 0
+C 262 trace: NRX/NRY 0 0
+C 262 g EfC
+C 263 trace: OX/OY 0 0
+C 263 trace: NX/NY 0 0
+C 263 trace: ORX/ORY 0 0
+C 263 trace: NRX/NRY 0 0
+C 263 g HA9
+C 264 trace: OX/OY 0 0
+C 264 trace: NX/NY 0 0
+C 264 trace: ORX/ORY 0 0
+C 264 trace: NRX/NRY 0 0
+C 264 g EfC
+C 265 trace: OX/OY 0 0
+C 265 trace: NX/NY 0 0
+C 265 trace: ORX/ORY 0 0
+C 265 trace: NRX/NRY 0 0
+C 265 g HA9
+C 266 trace: OX/OY 0 0
+C 266 trace: NX/NY 0 0
+C 266 trace: ORX/ORY 0 0
+C 266 trace: NRX/NRY 0 0
+C 266 g EfC
+C 267 trace: OX/OY 0 0
+C 267 trace: NX/NY 0 0
+C 267 trace: ORX/ORY 0 0
+C 267 trace: NRX/NRY 0 0
+C 267 g HA9
+C 268 trace: OX/OY 0 0
+C 268 trace: NX/NY 0 0
+C 268 trace: ORX/ORY 0 0
+C 268 trace: NRX/NRY 0 0
+C 268 g EfC
+C 269 trace: OX/OY 0 0
+C 269 trace: NX/NY 0 0
+C 269 trace: ORX/ORY 0 0
+C 269 trace: NRX/NRY 0 0
+C 269 g HA9
+C 270 trace: OX/OY 0 0
+C 270 trace: NX/NY 0 0
+C 270 trace: ORX/ORY 0 0
+C 270 trace: NRX/NRY 0 0
+C 270 g EfC
+C 271 trace: OX/OY 0 0
+C 271 trace: NX/NY 0 0
+C 271 trace: ORX/ORY 0 0
+C 271 trace: NRX/NRY 0 0
+C 271 g HA9
+C 272 trace: OX/OY 0 0
+C 272 trace: NX/NY 0 0
+C 272 trace: ORX/ORY 0 0
+C 272 trace: NRX/NRY 0 0
+C 272 g EfC
+C 273 trace: OX/OY 0 0
+C 273 trace: NX/NY 0 0
+C 273 trace: ORX/ORY 0 0
+C 273 trace: NRX/NRY 0 0
+C 273 g HA9
+C 274 trace: OX/OY 0 0
+C 274 trace: NX/NY 0 0
+C 274 trace: ORX/ORY 0 0
+C 274 trace: NRX/NRY 0 0
+C 274 g EfC
+C 275 trace: OX/OY 0 0
+C 275 trace: NX/NY 0 0
+C 275 trace: ORX/ORY 0 0
+C 275 trace: NRX/NRY 0 0
+C 275 g HA9
+C 276 trace: OX/OY 0 0
+C 276 trace: NX/NY 0 0
+C 276 trace: ORX/ORY 0 0
+C 276 trace: NRX/NRY 0 0
+C 276 g EfC
+C 277 trace: OX/OY 0 0
+C 277 trace: NX/NY 0 0
+C 277 trace: ORX/ORY 0 0
+C 277 trace: NRX/NRY 0 0
+C 277 g DfK
+D 277 Right
+C 278 trace: OX/OY 0 0
+C 278 trace: NX/NY 256 0
+C 278 trace: ORX/ORY 0 0
+C 278 trace: NRX/NRY 256 0
+C 278 g Hb"
+C 279 scr=17
+R 279 0 257 1688180100
+C 279 trace: OX/OY 0 0
+C 279 trace: NX/NY 256 0
+C 279 trace: ORX/ORY 0 0
+C 279 trace: NRX/NRY 256 0
+C 279 g G}i
+C 280 trace: OX/OY 0 0
+C 280 trace: NX/NY 256 0
+C 280 trace: ORX/ORY 0 0
+C 280 trace: NRX/NRY 256 0
+C 280 g C0J
+C 281 trace: OX/OY -4 0
+C 281 trace: NX/NY 252 0
+C 281 trace: ORX/ORY -4 0
+C 281 trace: NRX/NRY 252 0
+C 281 g DWK
+C 282 trace: OX/OY -8 0
+C 282 trace: NX/NY 248 0
+C 282 trace: ORX/ORY -8 0
+C 282 trace: NRX/NRY 248 0
+C 282 g H/K
+C 283 trace: OX/OY -12 0
+C 283 trace: NX/NY 244 0
+C 283 trace: ORX/ORY -12 0
+C 283 trace: NRX/NRY 244 0
+C 283 g E9n
+C 284 trace: OX/OY -16 0
+C 284 trace: NX/NY 240 0
+C 284 trace: ORX/ORY -16 0
+C 284 trace: NRX/NRY 240 0
+C 284 g Hm6
+C 285 trace: OX/OY -20 0
+C 285 trace: NX/NY 236 0
+C 285 trace: ORX/ORY -20 0
+C 285 trace: NRX/NRY 236 0
+C 285 g HIE
+C 286 trace: OX/OY -24 0
+C 286 trace: NX/NY 232 0
+C 286 trace: ORX/ORY -24 0
+C 286 trace: NRX/NRY 232 0
+C 286 g H+O
+C 287 trace: OX/OY -28 0
+C 287 trace: NX/NY 228 0
+C 287 trace: ORX/ORY -28 0
+C 287 trace: NRX/NRY 228 0
+C 287 g DEC
+C 288 trace: OX/OY -32 0
+C 288 trace: NX/NY 224 0
+C 288 trace: ORX/ORY -32 0
+C 288 trace: NRX/NRY 224 0
+C 288 g I5
+C 289 trace: OX/OY -36 0
+C 289 trace: NX/NY 220 0
+C 289 trace: ORX/ORY -36 0
+C 289 trace: NRX/NRY 220 0
+C 289 g ByO
+C 290 trace: OX/OY -40 0
+C 290 trace: NX/NY 216 0
+C 290 trace: ORX/ORY -40 0
+C 290 trace: NRX/NRY 216 0
+C 290 g FTv
+C 291 trace: OX/OY -44 0
+C 291 trace: NX/NY 212 0
+C 291 trace: ORX/ORY -44 0
+C 291 trace: NRX/NRY 212 0
+C 291 g H4L
+C 292 trace: OX/OY -48 0
+C 292 trace: NX/NY 208 0
+C 292 trace: ORX/ORY -48 0
+C 292 trace: NRX/NRY 208 0
+C 292 g H5A
+C 293 trace: OX/OY -52 0
+C 293 trace: NX/NY 204 0
+C 293 trace: ORX/ORY -52 0
+C 293 trace: NRX/NRY 204 0
+C 293 g F9T
+C 294 trace: OX/OY -56 0
+C 294 trace: NX/NY 200 0
+C 294 trace: ORX/ORY -56 0
+C 294 trace: NRX/NRY 200 0
+C 294 g Cl4
+C 295 trace: OX/OY -60 0
+C 295 trace: NX/NY 196 0
+C 295 trace: ORX/ORY -60 0
+C 295 trace: NRX/NRY 196 0
+C 295 g UA
+C 296 trace: OX/OY -64 0
+C 296 trace: NX/NY 192 0
+C 296 trace: ORX/ORY -64 0
+C 296 trace: NRX/NRY 192 0
+C 296 g CG}
+C 297 trace: OX/OY -68 0
+C 297 trace: NX/NY 188 0
+C 297 trace: ORX/ORY -68 0
+C 297 trace: NRX/NRY 188 0
+C 297 g FK0
+C 298 trace: OX/OY -72 0
+C 298 trace: NX/NY 184 0
+C 298 trace: ORX/ORY -72 0
+C 298 trace: NRX/NRY 184 0
+C 298 g H[a
+C 299 trace: OX/OY -76 0
+C 299 trace: NX/NY 180 0
+C 299 trace: ORX/ORY -76 0
+C 299 trace: NRX/NRY 180 0
+C 299 g D:$
+C 300 trace: OX/OY -80 0
+C 300 trace: NX/NY 176 0
+C 300 trace: ORX/ORY -80 0
+C 300 trace: NRX/NRY 176 0
+C 300 g E{w
+C 301 trace: OX/OY -84 0
+C 301 trace: NX/NY 172 0
+C 301 trace: ORX/ORY -84 0
+C 301 trace: NRX/NRY 172 0
+C 301 g ,q
+C 302 trace: OX/OY -88 0
+C 302 trace: NX/NY 168 0
+C 302 trace: ORX/ORY -88 0
+C 302 trace: NRX/NRY 168 0
+C 302 g F{M
+C 303 trace: OX/OY -92 0
+C 303 trace: NX/NY 164 0
+C 303 trace: ORX/ORY -92 0
+C 303 trace: NRX/NRY 164 0
+C 303 g Gzh
+C 304 trace: OX/OY -96 0
+C 304 trace: NX/NY 160 0
+C 304 trace: ORX/ORY -96 0
+C 304 trace: NRX/NRY 160 0
+C 304 g B|{
+C 305 trace: OX/OY -100 0
+C 305 trace: NX/NY 156 0
+C 305 trace: ORX/ORY -100 0
+C 305 trace: NRX/NRY 156 0
+C 305 g H3
+C 306 trace: OX/OY -104 0
+C 306 trace: NX/NY 152 0
+C 306 trace: ORX/ORY -104 0
+C 306 trace: NRX/NRY 152 0
+C 306 g E]l
+C 307 trace: OX/OY -108 0
+C 307 trace: NX/NY 148 0
+C 307 trace: ORX/ORY -108 0
+C 307 trace: NRX/NRY 148 0
+C 307 g DLy
+C 308 trace: OX/OY -112 0
+C 308 trace: NX/NY 144 0
+C 308 trace: ORX/ORY -112 0
+C 308 trace: NRX/NRY 144 0
+C 308 g C)!
+C 309 trace: OX/OY -116 0
+C 309 trace: NX/NY 140 0
+C 309 trace: ORX/ORY -116 0
+C 309 trace: NRX/NRY 140 0
+C 309 g HY<
+C 310 trace: OX/OY -120 0
+C 310 trace: NX/NY 136 0
+C 310 trace: ORX/ORY -120 0
+C 310 trace: NRX/NRY 136 0
+C 310 g F!2
+C 311 trace: OX/OY -124 0
+C 311 trace: NX/NY 132 0
+C 311 trace: ORX/ORY -124 0
+C 311 trace: NRX/NRY 132 0
+C 311 g B`4
+C 312 trace: OX/OY -128 0
+C 312 trace: NX/NY 128 0
+C 312 trace: ORX/ORY -128 0
+C 312 trace: NRX/NRY 128 0
+C 312 g E9P
+C 313 trace: OX/OY -132 0
+C 313 trace: NX/NY 124 0
+C 313 trace: ORX/ORY -132 0
+C 313 trace: NRX/NRY 124 0
+C 313 g Eub
+C 314 trace: OX/OY -136 0
+C 314 trace: NX/NY 120 0
+C 314 trace: ORX/ORY -136 0
+C 314 trace: NRX/NRY 120 0
+C 314 g D0m
+C 315 trace: OX/OY -140 0
+C 315 trace: NX/NY 116 0
+C 315 trace: ORX/ORY -140 0
+C 315 trace: NRX/NRY 116 0
+C 315 g Dfu
+C 316 trace: OX/OY -144 0
+C 316 trace: NX/NY 112 0
+C 316 trace: ORX/ORY -144 0
+C 316 trace: NRX/NRY 112 0
+C 316 g Hok
+C 317 trace: OX/OY -148 0
+C 317 trace: NX/NY 108 0
+C 317 trace: ORX/ORY -148 0
+C 317 trace: NRX/NRY 108 0
+C 317 g CZe
+C 318 trace: OX/OY -152 0
+C 318 trace: NX/NY 104 0
+C 318 trace: ORX/ORY -152 0
+C 318 trace: NRX/NRY 104 0
+C 318 g E%G
+C 319 trace: OX/OY -156 0
+C 319 trace: NX/NY 100 0
+C 319 trace: ORX/ORY -156 0
+C 319 trace: NRX/NRY 100 0
+C 319 g FAo
+C 320 trace: OX/OY -160 0
+C 320 trace: NX/NY 96 0
+C 320 trace: ORX/ORY -160 0
+C 320 trace: NRX/NRY 96 0
+C 320 g C+/
+C 321 trace: OX/OY -164 0
+C 321 trace: NX/NY 92 0
+C 321 trace: ORX/ORY -164 0
+C 321 trace: NRX/NRY 92 0
+C 321 g Dp/
+C 322 trace: OX/OY -168 0
+C 322 trace: NX/NY 88 0
+C 322 trace: ORX/ORY -168 0
+C 322 trace: NRX/NRY 88 0
+C 322 g h{
+C 323 trace: OX/OY -172 0
+C 323 trace: NX/NY 84 0
+C 323 trace: ORX/ORY -172 0
+C 323 trace: NRX/NRY 84 0
+C 323 g GhJ
+C 324 trace: OX/OY -176 0
+C 324 trace: NX/NY 80 0
+C 324 trace: ORX/ORY -176 0
+C 324 trace: NRX/NRY 80 0
+C 324 g G9r
+C 325 trace: OX/OY -180 0
+C 325 trace: NX/NY 76 0
+C 325 trace: ORX/ORY -180 0
+C 325 trace: NRX/NRY 76 0
+C 325 g B(D
+C 326 trace: OX/OY -184 0
+C 326 trace: NX/NY 72 0
+C 326 trace: ORX/ORY -184 0
+C 326 trace: NRX/NRY 72 0
+C 326 g CI8
+C 327 trace: OX/OY -188 0
+C 327 trace: NX/NY 68 0
+C 327 trace: ORX/ORY -188 0
+C 327 trace: NRX/NRY 68 0
+C 327 g G6F
+C 328 trace: OX/OY -192 0
+C 328 trace: NX/NY 64 0
+C 328 trace: ORX/ORY -192 0
+C 328 trace: NRX/NRY 64 0
+C 328 g Ccj
+C 329 trace: OX/OY -196 0
+C 329 trace: NX/NY 60 0
+C 329 trace: ORX/ORY -196 0
+C 329 trace: NRX/NRY 60 0
+C 329 g ?K
+C 330 trace: OX/OY -200 0
+C 330 trace: NX/NY 56 0
+C 330 trace: ORX/ORY -200 0
+C 330 trace: NRX/NRY 56 0
+C 330 g BqE
+C 331 trace: OX/OY -204 0
+C 331 trace: NX/NY 52 0
+C 331 trace: ORX/ORY -204 0
+C 331 trace: NRX/NRY 52 0
+C 331 g =E
+C 332 trace: OX/OY -208 0
+C 332 trace: NX/NY 48 0
+C 332 trace: ORX/ORY -208 0
+C 332 trace: NRX/NRY 48 0
+C 332 g E,a
+C 333 trace: OX/OY -212 0
+C 333 trace: NX/NY 44 0
+C 333 trace: ORX/ORY -212 0
+C 333 trace: NRX/NRY 44 0
+C 333 g E}s
+C 334 trace: OX/OY -216 0
+C 334 trace: NX/NY 40 0
+C 334 trace: ORX/ORY -216 0
+C 334 trace: NRX/NRY 40 0
+C 334 g :g
+C 335 trace: OX/OY -220 0
+C 335 trace: NX/NY 36 0
+C 335 trace: ORX/ORY -220 0
+C 335 trace: NRX/NRY 36 0
+C 335 g D69
+C 336 trace: OX/OY -224 0
+C 336 trace: NX/NY 32 0
+C 336 trace: ORX/ORY -224 0
+C 336 trace: NRX/NRY 32 0
+C 336 g G`k
+C 337 trace: OX/OY -228 0
+C 337 trace: NX/NY 28 0
+C 337 trace: ORX/ORY -228 0
+C 337 trace: NRX/NRY 28 0
+C 337 g B~$
+C 338 trace: OX/OY -232 0
+C 338 trace: NX/NY 24 0
+C 338 trace: ORX/ORY -232 0
+C 338 trace: NRX/NRY 24 0
+C 338 g B!#
+C 339 trace: OX/OY -236 0
+C 339 trace: NX/NY 20 0
+C 339 trace: ORX/ORY -236 0
+C 339 trace: NRX/NRY 20 0
+C 339 g G5[
+C 340 trace: OX/OY -240 0
+C 340 trace: NX/NY 16 0
+C 340 trace: ORX/ORY -240 0
+C 340 trace: NRX/NRY 16 0
+C 340 g CQA
+C 341 trace: OX/OY -244 0
+C 341 trace: NX/NY 12 0
+C 341 trace: ORX/ORY -244 0
+C 341 trace: NRX/NRY 12 0
+C 341 g GEh
+C 342 trace: OX/OY -248 0
+C 342 trace: NX/NY 8 0
+C 342 trace: ORX/ORY -248 0
+C 342 trace: NRX/NRY 8 0
+C 342 g BF`
+C 343 trace: OX/OY -252 0
+C 343 trace: NX/NY 4 0
+C 343 trace: ORX/ORY -252 0
+C 343 trace: NRX/NRY 4 0
+C 343 g BbV
+C 344 trace: OX/OY -256 0
+C 344 trace: NX/NY 0 0
+C 344 trace: ORX/ORY -256 0
+C 344 trace: NRX/NRY 0 0
+C 344 g ]3
+C 345 trace: OX/OY 0 0
+C 345 trace: NX/NY 0 0
+C 345 trace: ORX/ORY 0 0
+C 345 trace: NRX/NRY 0 0
+C 345 h 0 52
+C 345 g E3{
+C 346 trace: OX/OY 0 0
+C 346 trace: NX/NY 0 0
+C 346 trace: ORX/ORY 0 0
+C 346 trace: NRX/NRY 0 0
+C 346 h 2 52
+C 346 g F6/
+C 347 trace: OX/OY 0 0
+C 347 trace: NX/NY 0 0
+C 347 trace: ORX/ORY 0 0
+C 347 trace: NRX/NRY 0 0
+C 347 h 3 52
+C 347 g B8^
+C 348 trace: OX/OY 0 0
+C 348 trace: NX/NY 0 0
+C 348 trace: ORX/ORY 0 0
+C 348 trace: NRX/NRY 0 0
+C 348 h 5 52
+C 348 g FoZ
+C 349 trace: OX/OY 0 0
+C 349 trace: NX/NY 0 0
+C 349 trace: ORX/ORY 0 0
+C 349 trace: NRX/NRY 0 0
+C 349 h 6 52
+C 349 g Ck|
+C 350 trace: OX/OY 0 0
+C 350 trace: NX/NY 0 0
+C 350 trace: ORX/ORY 0 0
+C 350 trace: NRX/NRY 0 0
+C 350 h 8 52
+C 350 g ELI
+C 351 trace: OX/OY 0 0
+C 351 trace: NX/NY 0 0
+C 351 trace: ORX/ORY 0 0
+C 351 trace: NRX/NRY 0 0
+C 351 h 9 52
+C 351 g Ew_
+C 352 trace: OX/OY 0 0
+C 352 trace: NX/NY 0 0
+C 352 trace: ORX/ORY 0 0
+C 352 trace: NRX/NRY 0 0
+C 352 h b 52
+C 352 g Bk2
+C 353 trace: OX/OY 0 0
+C 353 trace: NX/NY 0 0
+C 353 trace: ORX/ORY 0 0
+C 353 trace: NRX/NRY 0 0
+C 353 h c 52
+C 353 g n_
+C 354 trace: OX/OY 0 0
+C 354 trace: NX/NY 0 0
+C 354 trace: ORX/ORY 0 0
+C 354 trace: NRX/NRY 0 0
+C 354 h e 52
+C 354 g vv
+C 355 trace: OX/OY 0 0
+C 355 trace: NX/NY 0 0
+C 355 trace: ORX/ORY 0 0
+C 355 trace: NRX/NRY 0 0
+C 355 h f 52
+C 355 g Db}
+C 356 trace: OX/OY 0 0
+C 356 trace: NX/NY 0 0
+C 356 trace: ORX/ORY 0 0
+C 356 trace: NRX/NRY 0 0
+C 356 h 11 52
+C 356 g Fqe
+C 357 trace: OX/OY 0 0
+C 357 trace: NX/NY 0 0
+C 357 trace: ORX/ORY 0 0
+C 357 trace: NRX/NRY 0 0
+C 357 h 12 52
+C 357 g EKf
+C 358 trace: OX/OY 0 0
+C 358 trace: NX/NY 0 0
+C 358 trace: ORX/ORY 0 0
+C 358 trace: NRX/NRY 0 0
+C 358 h 14 52
+C 358 g F[&
+C 359 trace: OX/OY 0 0
+C 359 trace: NX/NY 0 0
+C 359 trace: ORX/ORY 0 0
+C 359 trace: NRX/NRY 0 0
+C 359 h 15 51
+C 359 g E7B
+D 359 Up
+C 360 trace: OX/OY 0 0
+C 360 trace: NX/NY 0 0
+C 360 trace: ORX/ORY 0 0
+C 360 trace: NRX/NRY 0 0
+C 360 h 16 50
+C 360 g X=
+C 361 trace: OX/OY 0 0
+C 361 trace: NX/NY 0 0
+C 361 trace: ORX/ORY 0 0
+C 361 trace: NRX/NRY 0 0
+C 361 h 17 4f
+C 361 g F&`
+C 362 trace: OX/OY 0 0
+C 362 trace: NX/NY 0 0
+C 362 trace: ORX/ORY 0 0
+C 362 trace: NRX/NRY 0 0
+C 362 h 18 4e
+C 362 g Hn]
+C 363 trace: OX/OY 0 0
+C 363 trace: NX/NY 0 0
+C 363 trace: ORX/ORY 0 0
+C 363 trace: NRX/NRY 0 0
+C 363 h 19 4d
+C 363 g GW5
+C 364 trace: OX/OY 0 0
+C 364 trace: NX/NY 0 0
+C 364 trace: ORX/ORY 0 0
+C 364 trace: NRX/NRY 0 0
+C 364 h 1a 4c
+C 364 g GtD
+C 365 trace: OX/OY 0 0
+C 365 trace: NX/NY 0 0
+C 365 trace: ORX/ORY 0 0
+C 365 trace: NRX/NRY 0 0
+C 365 h 1b 4a
+C 365 g B<V
+C 366 trace: OX/OY 0 0
+C 366 trace: NX/NY 0 0
+C 366 trace: ORX/ORY 0 0
+C 366 trace: NRX/NRY 0 0
+C 366 h 1c 49
+C 366 g C1a
+C 367 trace: OX/OY 0 0
+C 367 trace: NX/NY 0 0
+C 367 trace: ORX/ORY 0 0
+C 367 trace: NRX/NRY 0 0
+C 367 h 1d 48
+C 367 g PU
+C 368 trace: OX/OY 0 0
+C 368 trace: NX/NY 0 0
+C 368 trace: ORX/ORY 0 0
+C 368 trace: NRX/NRY 0 0
+C 368 h 1e 47
+C 368 g Dn2
+C 369 trace: OX/OY 0 0
+C 369 trace: NX/NY 0 0
+C 369 trace: ORX/ORY 0 0
+C 369 trace: NRX/NRY 0 0
+C 369 h 1f 46
+C 369 g (8
+C 370 trace: OX/OY 0 0
+C 370 trace: NX/NY 0 0
+C 370 trace: ORX/ORY 0 0
+C 370 trace: NRX/NRY 0 0
+C 370 h 20 45
+C 370 g G6b
+C 371 trace: OX/OY 0 0
+C 371 trace: NX/NY 0 0
+C 371 trace: ORX/ORY 0 0
+C 371 trace: NRX/NRY 0 0
+C 371 h 21 44
+C 371 g e$
+C 372 trace: OX/OY 0 0
+C 372 trace: NX/NY 0 0
+C 372 trace: ORX/ORY 0 0
+C 372 trace: NRX/NRY 0 0
+C 372 h 22 43
+C 372 g E6o
+C 373 trace: OX/OY 0 0
+C 373 trace: NX/NY 0 0
+C 373 trace: ORX/ORY 0 0
+C 373 trace: NRX/NRY 0 0
+C 373 h 23 42
+C 373 g $2
+C 374 trace: OX/OY 0 0
+C 374 trace: NX/NY 0 0
+C 374 trace: ORX/ORY 0 0
+C 374 trace: NRX/NRY 0 0
+C 374 h 24 41
+C 374 g D.w
+C 375 trace: OX/OY 0 0
+C 375 trace: NX/NY 0 0
+C 375 trace: ORX/ORY 0 0
+C 375 trace: NRX/NRY 0 0
+C 375 h 26 40
+C 375 g Co@
+C 376 trace: OX/OY 0 0
+C 376 trace: NX/NY 0 0
+C 376 trace: ORX/ORY 0 0
+C 376 trace: NRX/NRY 0 0
+C 376 h 27 3f
+C 376 g Dnz
+C 377 trace: OX/OY 0 0
+C 377 trace: NX/NY 0 0
+C 377 trace: ORX/ORY 0 0
+C 377 trace: NRX/NRY 0 0
+C 377 h 28 3e
+C 377 g F$p
+C 378 trace: OX/OY 0 0
+C 378 trace: NX/NY 0 0
+C 378 trace: ORX/ORY 0 0
+C 378 trace: NRX/NRY 0 0
+C 378 h 29 3d
+C 378 g B}`
+C 379 trace: OX/OY 0 0
+C 379 trace: NX/NY 0 0
+C 379 trace: ORX/ORY 0 0
+C 379 trace: NRX/NRY 0 0
+C 379 h 2a 3c
+C 379 g GlZ
+C 380 trace: OX/OY 0 0
+C 380 trace: NX/NY 0 0
+C 380 trace: ORX/ORY 0 0
+C 380 trace: NRX/NRY 0 0
+C 380 h 2b 3b
+C 380 g H.t
+C 381 trace: OX/OY 0 0
+C 381 trace: NX/NY 0 0
+C 381 trace: ORX/ORY 0 0
+C 381 trace: NRX/NRY 0 0
+C 381 h 2c 3a
+C 381 g GD=
+C 382 trace: OX/OY 0 0
+C 382 trace: NX/NY 0 0
+C 382 trace: ORX/ORY 0 0
+C 382 trace: NRX/NRY 0 0
+C 382 h 2d 38
+C 382 g P
+C 383 trace: OX/OY 0 0
+C 383 trace: NX/NY 0 0
+C 383 trace: ORX/ORY 0 0
+C 383 trace: NRX/NRY 0 0
+C 383 h 2e 37
+C 383 g DAP
+C 384 trace: OX/OY 0 0
+C 384 trace: NX/NY 0 0
+C 384 trace: ORX/ORY 0 0
+C 384 trace: NRX/NRY 0 0
+C 384 h 2f 36
+C 384 g Hrl
+C 385 trace: OX/OY 0 0
+C 385 trace: NX/NY 0 0
+C 385 trace: ORX/ORY 0 0
+C 385 trace: NRX/NRY 0 0
+C 385 h 30 35
+C 385 g b4
+C 386 trace: OX/OY 0 0
+C 386 trace: NX/NY 0 0
+C 386 trace: ORX/ORY 0 0
+C 386 trace: NRX/NRY 0 0
+C 386 h 31 34
+C 386 g GO/
+C 387 trace: OX/OY 0 0
+C 387 trace: NX/NY 0 0
+C 387 trace: ORX/ORY 0 0
+C 387 trace: NRX/NRY 0 0
+C 387 h 32 33
+C 387 g E_c
+C 388 trace: OX/OY 0 0
+C 388 trace: NX/NY 0 0
+C 388 trace: ORX/ORY 0 0
+C 388 trace: NRX/NRY 0 0
+C 388 h 33 32
+C 388 g C##
+C 389 trace: OX/OY 0 0
+C 389 trace: NX/NY 0 0
+C 389 trace: ORX/ORY 0 0
+C 389 trace: NRX/NRY 0 0
+C 389 h 34 31
+C 389 g Bb_
+C 390 trace: OX/OY 0 0
+C 390 trace: NX/NY 0 0
+C 390 trace: ORX/ORY 0 0
+C 390 trace: NRX/NRY 0 0
+C 390 h 35 30
+C 390 g Cam
+C 391 trace: OX/OY 0 0
+C 391 trace: NX/NY 0 0
+C 391 trace: ORX/ORY 0 0
+C 391 trace: NRX/NRY 0 0
+C 391 h 36 2f
+C 391 g FL5
+C 392 trace: OX/OY 0 0
+C 392 trace: NX/NY 0 0
+C 392 trace: ORX/ORY 0 0
+C 392 trace: NRX/NRY 0 0
+C 392 h 38 2e
+C 392 g GuP
+C 393 trace: OX/OY 0 0
+C 393 trace: NX/NY 0 0
+C 393 trace: ORX/ORY 0 0
+C 393 trace: NRX/NRY 0 0
+C 393 h 39 2d
+C 393 g ClQ
+C 394 trace: OX/OY 0 0
+C 394 trace: NX/NY 0 0
+C 394 trace: ORX/ORY 0 0
+C 394 trace: NRX/NRY 0 0
+C 394 h 3a 2c
+C 394 g HQa
+C 395 trace: OX/OY 0 0
+C 395 trace: NX/NY 0 0
+C 395 trace: ORX/ORY 0 0
+C 395 trace: NRX/NRY 0 0
+C 395 h 3b 2b
+C 395 g Emp
+C 396 trace: OX/OY 0 0
+C 396 trace: NX/NY 0 0
+C 396 trace: ORX/ORY 0 0
+C 396 trace: NRX/NRY 0 0
+C 396 h 3c 2a
+C 396 g CRt
+C 397 trace: OX/OY 0 0
+C 397 trace: NX/NY 0 0
+C 397 trace: ORX/ORY 0 0
+C 397 trace: NRX/NRY 0 0
+C 397 h 3d 29
+C 397 g Hk2
+C 398 trace: OX/OY 0 0
+C 398 trace: NX/NY 0 0
+C 398 trace: ORX/ORY 0 0
+C 398 trace: NRX/NRY 0 0
+C 398 h 3e 27
+C 398 g uV
+C 399 trace: OX/OY 0 0
+C 399 trace: NX/NY 0 0
+C 399 trace: ORX/ORY 0 0
+C 399 trace: NRX/NRY 0 0
+C 399 h 3f 26
+C 399 g HHP
+C 400 trace: OX/OY 0 0
+C 400 trace: NX/NY 0 0
+C 400 trace: ORX/ORY 0 0
+C 400 trace: NRX/NRY 0 0
+C 400 h 40 25
+C 400 g B7^
+C 401 trace: OX/OY 0 0
+C 401 trace: NX/NY 0 0
+C 401 trace: ORX/ORY 0 0
+C 401 trace: NRX/NRY 0 0
+C 401 h 41 24
+C 401 g EyN
+C 402 trace: OX/OY 0 0
+C 402 trace: NX/NY 0 0
+C 402 trace: ORX/ORY 0 0
+C 402 trace: NRX/NRY 0 0
+C 402 h 42 23
+C 402 g B@=
+C 403 trace: OX/OY 0 0
+C 403 trace: NX/NY 0 0
+C 403 trace: ORX/ORY 0 0
+C 403 trace: NRX/NRY 0 0
+C 403 h 43 22
+C 403 g FZ#
+C 404 trace: OX/OY 0 0
+C 404 trace: NX/NY 0 0
+C 404 trace: ORX/ORY 0 0
+C 404 trace: NRX/NRY 0 0
+C 404 h 44 21
+C 404 g E[e
+C 405 trace: OX/OY 0 0
+C 405 trace: NX/NY 0 0
+C 405 trace: ORX/ORY 0 0
+C 405 trace: NRX/NRY 0 0
+C 405 h 45 20
+C 405 g BRA
+C 406 trace: OX/OY 0 0
+C 406 trace: NX/NY 0 0
+C 406 trace: ORX/ORY 0 0
+C 406 trace: NRX/NRY 0 0
+C 406 h 46 1f
+C 406 g D*V
+C 407 trace: OX/OY 0 0
+C 407 trace: NX/NY 0 0
+C 407 trace: ORX/ORY 0 0
+C 407 trace: NRX/NRY 0 0
+C 407 h 47 1e
+C 407 g Bn/
+C 408 trace: OX/OY 0 0
+C 408 trace: NX/NY 0 0
+C 408 trace: ORX/ORY 0 0
+C 408 trace: NRX/NRY 0 0
+C 408 h 49 1d
+C 408 g BW2
+C 409 trace: OX/OY 0 0
+C 409 trace: NX/NY 0 0
+C 409 trace: ORX/ORY 0 0
+C 409 trace: NRX/NRY 0 0
+C 409 h 4a 1c
+C 409 g B4?
+C 410 trace: OX/OY 0 0
+C 410 trace: NX/NY 0 0
+C 410 trace: ORX/ORY 0 0
+C 410 trace: NRX/NRY 0 0
+C 410 h 4b 1b
+C 410 g E2t
+C 411 trace: OX/OY 0 0
+C 411 trace: NX/NY 0 0
+C 411 trace: ORX/ORY 0 0
+C 411 trace: NRX/NRY 0 0
+C 411 h 4c 1a
+C 411 g Dk{
+C 412 trace: OX/OY 0 0
+C 412 trace: NX/NY 0 0
+C 412 trace: ORX/ORY 0 0
+C 412 trace: NRX/NRY 0 0
+C 412 h 4d 19
+C 412 g h{
+C 413 trace: OX/OY 0 0
+C 413 trace: NX/NY 0 0
+C 413 trace: ORX/ORY 0 0
+C 413 trace: NRX/NRY 0 0
+C 413 h 4e 18
+C 413 g EAB
+C 414 trace: OX/OY 0 0
+C 414 trace: NX/NY 0 0
+C 414 trace: ORX/ORY 0 0
+C 414 trace: NRX/NRY 0 0
+C 414 h 4f 17
+C 414 g CDV
+C 415 trace: OX/OY 0 0
+C 415 trace: NX/NY 0 0
+C 415 trace: ORX/ORY 0 0
+C 415 trace: NRX/NRY 0 0
+C 415 h 50 15
+C 415 g H>l
+C 416 trace: OX/OY 0 0
+C 416 trace: NX/NY 0 0
+C 416 trace: ORX/ORY 0 0
+C 416 trace: NRX/NRY 0 0
+C 416 h 51 14
+C 416 g G"2
+C 417 trace: OX/OY 0 0
+C 417 trace: NX/NY 0 0
+C 417 trace: ORX/ORY 0 0
+C 417 trace: NRX/NRY 0 0
+C 417 h 52 13
+C 417 g Hwc
+C 418 trace: OX/OY 0 0
+C 418 trace: NX/NY 0 0
+C 418 trace: ORX/ORY 0 0
+C 418 trace: NRX/NRY 0 0
+C 418 h 53 12
+C 418 g Hl@
+C 419 trace: OX/OY 0 0
+C 419 trace: NX/NY 0 0
+C 419 trace: ORX/ORY 0 0
+C 419 trace: NRX/NRY 0 0
+C 419 h 54 11
+C 419 g D^?
+C 420 trace: OX/OY 0 0
+C 420 trace: NX/NY 0 0
+C 420 trace: ORX/ORY 0 0
+C 420 trace: NRX/NRY 0 0
+C 420 h 55 10
+C 420 g Gd
+C 421 trace: OX/OY 0 0
+C 421 trace: NX/NY 0 0
+C 421 trace: ORX/ORY 0 0
+C 421 trace: NRX/NRY 0 0
+C 421 h 56 f
+C 421 g EyM
+C 422 trace: OX/OY 0 0
+C 422 trace: NX/NY 0 0
+C 422 trace: ORX/ORY 0 0
+C 422 trace: NRX/NRY 0 0
+C 422 h 57 e
+C 422 g sX
+C 423 trace: OX/OY 0 0
+C 423 trace: NX/NY 0 0
+C 423 trace: ORX/ORY 0 0
+C 423 trace: NRX/NRY 0 0
+C 423 h 58 d
+C 423 g C5E
+C 424 trace: OX/OY 0 0
+C 424 trace: NX/NY 0 0
+C 424 trace: ORX/ORY 0 0
+C 424 trace: NRX/NRY 0 0
+C 424 h 59 c
+C 424 g Bw@
+C 425 trace: OX/OY 0 0
+C 425 trace: NX/NY 0 0
+C 425 trace: ORX/ORY 0 0
+C 425 trace: NRX/NRY 0 0
+C 425 h 5b b
+C 425 g /Y
+C 426 trace: OX/OY 0 0
+C 426 trace: NX/NY 0 0
+C 426 trace: ORX/ORY 0 0
+C 426 trace: NRX/NRY 0 0
+C 426 h 5c a
+C 426 g FxY
+C 427 trace: OX/OY 0 0
+C 427 trace: NX/NY 0 0
+C 427 trace: ORX/ORY 0 0
+C 427 trace: NRX/NRY 0 0
+C 427 h 5d 9
+C 427 g G{0
+C 428 trace: OX/OY 0 0
+C 428 trace: NX/NY 0 0
+C 428 trace: ORX/ORY 0 0
+C 428 trace: NRX/NRY 0 0
+C 428 h 5d 7
+C 428 g }9
+U 428 Right
+C 429 trace: OX/OY 0 0
+C 429 trace: NX/NY 0 0
+C 429 trace: ORX/ORY 0 0
+C 429 trace: NRX/NRY 0 0
+C 429 h 5d 6
+C 429 g ve
+C 430 trace: OX/OY 0 0
+C 430 trace: NX/NY 0 0
+C 430 trace: ORX/ORY 0 0
+C 430 trace: NRX/NRY 0 0
+C 430 h 5d 4
+C 430 g EIA
+C 431 trace: OX/OY 0 0
+C 431 trace: NX/NY 0 0
+C 431 trace: ORX/ORY 0 0
+C 431 trace: NRX/NRY 0 0
+C 431 h 5d 3
+C 431 g F@*
+C 432 trace: OX/OY 0 0
+C 432 trace: NX/NY 0 0
+C 432 trace: ORX/ORY 0 0
+C 432 trace: NRX/NRY 0 0
+C 432 h 5d 1
+C 432 g D]U
+C 433 trace: OX/OY 0 0
+C 433 trace: NX/NY 0 0
+C 433 trace: ORX/ORY 0 0
+C 433 trace: NRX/NRY 0 0
+C 433 g GnY
+C 434 trace: OX/OY 0 0
+C 434 trace: NX/NY 0 -176
+C 434 trace: ORX/ORY 0 0
+C 434 trace: NRX/NRY 0 -176
+C 434 g E[*
+C 435 scr=1
+R 435 0 257 1688180103
+C 435 trace: OX/OY 0 0
+C 435 trace: NX/NY 0 -176
+C 435 trace: ORX/ORY 0 0
+C 435 trace: NRX/NRY 0 -176
+C 435 g EwQ
+C 436 trace: OX/OY 0 0
+C 436 trace: NX/NY 0 -176
+C 436 trace: ORX/ORY 0 0
+C 436 trace: NRX/NRY 0 -176
+C 436 g C<u
+C 437 trace: OX/OY 0 4
+C 437 trace: NX/NY 0 -172
+C 437 trace: ORX/ORY 0 4
+C 437 trace: NRX/NRY 0 -172
+C 437 g E#7
+C 438 trace: OX/OY 0 8
+C 438 trace: NX/NY 0 -168
+C 438 trace: ORX/ORY 0 8
+C 438 trace: NRX/NRY 0 -168
+C 438 g GhR
+C 439 trace: OX/OY 0 12
+C 439 trace: NX/NY 0 -164
+C 439 trace: ORX/ORY 0 12
+C 439 trace: NRX/NRY 0 -164
+C 439 g C..
+C 440 trace: OX/OY 0 16
+C 440 trace: NX/NY 0 -160
+C 440 trace: ORX/ORY 0 16
+C 440 trace: NRX/NRY 0 -160
+C 440 g E`y
+C 441 trace: OX/OY 0 20
+C 441 trace: NX/NY 0 -156
+C 441 trace: ORX/ORY 0 20
+C 441 trace: NRX/NRY 0 -156
+C 441 g Ek5
+C 442 trace: OX/OY 0 24
+C 442 trace: NX/NY 0 -152
+C 442 trace: ORX/ORY 0 24
+C 442 trace: NRX/NRY 0 -152
+C 442 g FL]
+C 443 trace: OX/OY 0 28
+C 443 trace: NX/NY 0 -148
+C 443 trace: ORX/ORY 0 28
+C 443 trace: NRX/NRY 0 -148
+C 443 g E/e
+C 444 trace: OX/OY 0 32
+C 444 trace: NX/NY 0 -144
+C 444 trace: ORX/ORY 0 32
+C 444 trace: NRX/NRY 0 -144
+C 444 g ET1
+C 445 trace: OX/OY 0 36
+C 445 trace: NX/NY 0 -140
+C 445 trace: ORX/ORY 0 36
+C 445 trace: NRX/NRY 0 -140
+C 445 g Hp!
+C 446 trace: OX/OY 0 40
+C 446 trace: NX/NY 0 -136
+C 446 trace: ORX/ORY 0 40
+C 446 trace: NRX/NRY 0 -136
+C 446 g e#
+C 447 trace: OX/OY 0 44
+C 447 trace: NX/NY 0 -132
+C 447 trace: ORX/ORY 0 44
+C 447 trace: NRX/NRY 0 -132
+C 447 g GjH
+C 448 trace: OX/OY 0 48
+C 448 trace: NX/NY 0 -128
+C 448 trace: ORX/ORY 0 48
+C 448 trace: NRX/NRY 0 -128
+C 448 g Ew;
+C 449 trace: OX/OY 0 52
+C 449 trace: NX/NY 0 -124
+C 449 trace: ORX/ORY 0 52
+C 449 trace: NRX/NRY 0 -124
+C 449 g ^m
+C 450 trace: OX/OY 0 56
+C 450 trace: NX/NY 0 -120
+C 450 trace: ORX/ORY 0 56
+C 450 trace: NRX/NRY 0 -120
+C 450 g EH#
+C 451 trace: OX/OY 0 60
+C 451 trace: NX/NY 0 -116
+C 451 trace: ORX/ORY 0 60
+C 451 trace: NRX/NRY 0 -116
+C 451 g G2&
+C 452 trace: OX/OY 0 64
+C 452 trace: NX/NY 0 -112
+C 452 trace: ORX/ORY 0 64
+C 452 trace: NRX/NRY 0 -112
+C 452 g C;L
+C 453 trace: OX/OY 0 68
+C 453 trace: NX/NY 0 -108
+C 453 trace: ORX/ORY 0 68
+C 453 trace: NRX/NRY 0 -108
+C 453 g Uc
+C 454 trace: OX/OY 0 72
+C 454 trace: NX/NY 0 -104
+C 454 trace: ORX/ORY 0 72
+C 454 trace: NRX/NRY 0 -104
+C 454 g H]E
+C 455 trace: OX/OY 0 76
+C 455 trace: NX/NY 0 -100
+C 455 trace: ORX/ORY 0 76
+C 455 trace: NRX/NRY 0 -100
+C 455 g lM
+C 456 trace: OX/OY 0 80
+C 456 trace: NX/NY 0 -96
+C 456 trace: ORX/ORY 0 80
+C 456 trace: NRX/NRY 0 -96
+C 456 g HbP
+C 457 trace: OX/OY 0 84
+C 457 trace: NX/NY 0 -92
+C 457 trace: ORX/ORY 0 84
+C 457 trace: NRX/NRY 0 -92
+C 457 g FtO
+C 458 trace: OX/OY 0 88
+C 458 trace: NX/NY 0 -88
+C 458 trace: ORX/ORY 0 88
+C 458 trace: NRX/NRY 0 -88
+C 458 g DH%
+C 459 trace: OX/OY 0 92
+C 459 trace: NX/NY 0 -84
+C 459 trace: ORX/ORY 0 92
+C 459 trace: NRX/NRY 0 -84
+C 459 g DrG
+C 460 trace: OX/OY 0 96
+C 460 trace: NX/NY 0 -80
+C 460 trace: ORX/ORY 0 96
+C 460 trace: NRX/NRY 0 -80
+C 460 g EjS
+C 461 trace: OX/OY 0 100
+C 461 trace: NX/NY 0 -76
+C 461 trace: ORX/ORY 0 100
+C 461 trace: NRX/NRY 0 -76
+C 461 g DkM
+C 462 trace: OX/OY 0 104
+C 462 trace: NX/NY 0 -72
+C 462 trace: ORX/ORY 0 104
+C 462 trace: NRX/NRY 0 -72
+C 462 g EYN
+C 463 trace: OX/OY 0 108
+C 463 trace: NX/NY 0 -68
+C 463 trace: ORX/ORY 0 108
+C 463 trace: NRX/NRY 0 -68
+C 463 g Hi=
+C 464 trace: OX/OY 0 112
+C 464 trace: NX/NY 0 -64
+C 464 trace: ORX/ORY 0 112
+C 464 trace: NRX/NRY 0 -64
+C 464 g CW?
+C 465 trace: OX/OY 0 116
+C 465 trace: NX/NY 0 -60
+C 465 trace: ORX/ORY 0 116
+C 465 trace: NRX/NRY 0 -60
+C 465 g CWy
+C 466 trace: OX/OY 0 120
+C 466 trace: NX/NY 0 -56
+C 466 trace: ORX/ORY 0 120
+C 466 trace: NRX/NRY 0 -56
+C 466 g Hh+
+C 467 trace: OX/OY 0 124
+C 467 trace: NX/NY 0 -52
+C 467 trace: ORX/ORY 0 124
+C 467 trace: NRX/NRY 0 -52
+C 467 g GX[
+C 468 trace: OX/OY 0 128
+C 468 trace: NX/NY 0 -48
+C 468 trace: ORX/ORY 0 128
+C 468 trace: NRX/NRY 0 -48
+C 468 g Fh)
+C 469 trace: OX/OY 0 132
+C 469 trace: NX/NY 0 -44
+C 469 trace: ORX/ORY 0 132
+C 469 trace: NRX/NRY 0 -44
+C 469 g G~x
+C 470 trace: OX/OY 0 136
+C 470 trace: NX/NY 0 -40
+C 470 trace: ORX/ORY 0 136
+C 470 trace: NRX/NRY 0 -40
+C 470 g B?y
+C 471 trace: OX/OY 0 140
+C 471 trace: NX/NY 0 -36
+C 471 trace: ORX/ORY 0 140
+C 471 trace: NRX/NRY 0 -36
+C 471 g LG
+C 472 trace: OX/OY 0 144
+C 472 trace: NX/NY 0 -32
+C 472 trace: ORX/ORY 0 144
+C 472 trace: NRX/NRY 0 -32
+C 472 g B1|
+C 473 trace: OX/OY 0 148
+C 473 trace: NX/NY 0 -28
+C 473 trace: ORX/ORY 0 148
+C 473 trace: NRX/NRY 0 -28
+C 473 g HX$
+C 474 trace: OX/OY 0 152
+C 474 trace: NX/NY 0 -24
+C 474 trace: ORX/ORY 0 152
+C 474 trace: NRX/NRY 0 -24
+C 474 g Ezq
+C 475 trace: OX/OY 0 156
+C 475 trace: NX/NY 0 -20
+C 475 trace: ORX/ORY 0 156
+C 475 trace: NRX/NRY 0 -20
+C 475 g BAH
+C 476 trace: OX/OY 0 160
+C 476 trace: NX/NY 0 -16
+C 476 trace: ORX/ORY 0 160
+C 476 trace: NRX/NRY 0 -16
+C 476 g E`j
+C 477 trace: OX/OY 0 164
+C 477 trace: NX/NY 0 -12
+C 477 trace: ORX/ORY 0 164
+C 477 trace: NRX/NRY 0 -12
+C 477 g D]3
+C 478 trace: OX/OY 0 168
+C 478 trace: NX/NY 0 -8
+C 478 trace: ORX/ORY 0 168
+C 478 trace: NRX/NRY 0 -8
+C 478 g D7&
+C 479 trace: OX/OY 0 172
+C 479 trace: NX/NY 0 -4
+C 479 trace: ORX/ORY 0 172
+C 479 trace: NRX/NRY 0 -4
+C 479 g Gs5
+C 480 trace: OX/OY 0 176
+C 480 trace: NX/NY 0 0
+C 480 trace: ORX/ORY 0 176
+C 480 trace: NRX/NRY 0 0
+C 480 g F9t
+C 481 trace: OX/OY 0 176
+C 481 trace: NX/NY 0 0
+C 481 trace: ORX/ORY 0 176
+C 481 trace: NRX/NRY 0 0
+C 481 g Gs5
+C 482 trace: OX/OY 0 176
+C 482 trace: NX/NY 0 0
+C 482 trace: ORX/ORY 0 176
+C 482 trace: NRX/NRY 0 0
+C 482 g F9t
+C 483 trace: OX/OY 0 176
+C 483 trace: NX/NY 0 0
+C 483 trace: ORX/ORY 0 176
+C 483 trace: NRX/NRY 0 0
+C 483 g Gs5
+C 484 trace: OX/OY 0 176
+C 484 trace: NX/NY 0 0
+C 484 trace: ORX/ORY 0 176
+C 484 trace: NRX/NRY 0 0
+C 484 g F9t
+C 485 trace: OX/OY 0 0
+C 485 trace: NX/NY 0 0
+C 485 trace: ORX/ORY 0 0
+C 485 trace: NRX/NRY 0 0
+C 485 h 5d a0
+C 485 g F*d
+C 486 trace: OX/OY 0 0
+C 486 trace: NX/NY 0 0
+C 486 trace: ORX/ORY 0 0
+C 486 trace: NRX/NRY 0 0
+C 486 g C&?
+U 486 Up
+D 486 Down
+C 487 trace: OX/OY 0 0
+C 487 trace: NX/NY 0 176
+C 487 trace: ORX/ORY 0 0
+C 487 trace: NRX/NRY 0 176
+C 487 g FHM
+C 488 scr=17
+R 488 0 257 1688180104
+C 488 trace: OX/OY 0 0
+C 488 trace: NX/NY 0 176
+C 488 trace: ORX/ORY 0 0
+C 488 trace: NRX/NRY 0 176
+C 488 g `x
+C 489 trace: OX/OY 0 0
+C 489 trace: NX/NY 0 176
+C 489 trace: ORX/ORY 0 0
+C 489 trace: NRX/NRY 0 176
+C 489 g Gy,
+C 490 trace: OX/OY 0 -4
+C 490 trace: NX/NY 0 172
+C 490 trace: ORX/ORY 0 -4
+C 490 trace: NRX/NRY 0 172
+C 490 g CrG
+C 491 trace: OX/OY 0 -8
+C 491 trace: NX/NY 0 168
+C 491 trace: ORX/ORY 0 -8
+C 491 trace: NRX/NRY 0 168
+C 491 g B9`
+C 492 trace: OX/OY 0 -12
+C 492 trace: NX/NY 0 164
+C 492 trace: ORX/ORY 0 -12
+C 492 trace: NRX/NRY 0 164
+C 492 g GEc
+C 493 trace: OX/OY 0 -16
+C 493 trace: NX/NY 0 160
+C 493 trace: ORX/ORY 0 -16
+C 493 trace: NRX/NRY 0 160
+C 493 g C_B
+C 494 trace: OX/OY 0 -20
+C 494 trace: NX/NY 0 156
+C 494 trace: ORX/ORY 0 -20
+C 494 trace: NRX/NRY 0 156
+C 494 g Ep(
+C 495 trace: OX/OY 0 -24
+C 495 trace: NX/NY 0 152
+C 495 trace: ORX/ORY 0 -24
+C 495 trace: NRX/NRY 0 152
+C 495 g H$"
+C 496 trace: OX/OY 0 -28
+C 496 trace: NX/NY 0 148
+C 496 trace: ORX/ORY 0 -28
+C 496 trace: NRX/NRY 0 148
+C 496 g Hw
+C 497 trace: OX/OY 0 -32
+C 497 trace: NX/NY 0 144
+C 497 trace: ORX/ORY 0 -32
+C 497 trace: NRX/NRY 0 144
+C 497 g DA{
+C 498 trace: OX/OY 0 -36
+C 498 trace: NX/NY 0 140
+C 498 trace: ORX/ORY 0 -36
+C 498 trace: NRX/NRY 0 140
+C 498 g Eb8
+C 499 trace: OX/OY 0 -40
+C 499 trace: NX/NY 0 136
+C 499 trace: ORX/ORY 0 -40
+C 499 trace: NRX/NRY 0 136
+C 499 g U`
+C 500 trace: OX/OY 0 -44
+C 500 trace: NX/NY 0 132
+C 500 trace: ORX/ORY 0 -44
+C 500 trace: NRX/NRY 0 132
+C 500 g G{w
+C 501 trace: OX/OY 0 -48
+C 501 trace: NX/NY 0 128
+C 501 trace: ORX/ORY 0 -48
+C 501 trace: NRX/NRY 0 128
+C 501 g DJv
+C 502 trace: OX/OY 0 -52
+C 502 trace: NX/NY 0 124
+C 502 trace: ORX/ORY 0 -52
+C 502 trace: NRX/NRY 0 124
+C 502 g BZ(
+C 503 trace: OX/OY 0 -56
+C 503 trace: NX/NY 0 120
+C 503 trace: ORX/ORY 0 -56
+C 503 trace: NRX/NRY 0 120
+C 503 g G4K
+C 504 trace: OX/OY 0 -60
+C 504 trace: NX/NY 0 116
+C 504 trace: ORX/ORY 0 -60
+C 504 trace: NRX/NRY 0 116
+C 504 g C3z
+C 505 trace: OX/OY 0 -64
+C 505 trace: NX/NY 0 112
+C 505 trace: ORX/ORY 0 -64
+C 505 trace: NRX/NRY 0 112
+C 505 g 0N
+C 506 trace: OX/OY 0 -68
+C 506 trace: NX/NY 0 108
+C 506 trace: ORX/ORY 0 -68
+C 506 trace: NRX/NRY 0 108
+C 506 g CKp
+C 507 trace: OX/OY 0 -72
+C 507 trace: NX/NY 0 104
+C 507 trace: ORX/ORY 0 -72
+C 507 trace: NRX/NRY 0 104
+C 507 g D}"
+C 508 trace: OX/OY 0 -76
+C 508 trace: NX/NY 0 100
+C 508 trace: ORX/ORY 0 -76
+C 508 trace: NRX/NRY 0 100
+C 508 g To
+C 509 trace: OX/OY 0 -80
+C 509 trace: NX/NY 0 96
+C 509 trace: ORX/ORY 0 -80
+C 509 trace: NRX/NRY 0 96
+C 509 g HYw
+C 510 trace: OX/OY 0 -84
+C 510 trace: NX/NY 0 92
+C 510 trace: ORX/ORY 0 -84
+C 510 trace: NRX/NRY 0 92
+C 510 g G:)
+C 511 trace: OX/OY 0 -88
+C 511 trace: NX/NY 0 88
+C 511 trace: ORX/ORY 0 -88
+C 511 trace: NRX/NRY 0 88
+C 511 g C<}
+C 512 trace: OX/OY 0 -92
+C 512 trace: NX/NY 0 84
+C 512 trace: ORX/ORY 0 -92
+C 512 trace: NRX/NRY 0 84
+C 512 g Gq#
+C 513 trace: OX/OY 0 -96
+C 513 trace: NX/NY 0 80
+C 513 trace: ORX/ORY 0 -96
+C 513 trace: NRX/NRY 0 80
+C 513 g H=e
+C 514 trace: OX/OY 0 -100
+C 514 trace: NX/NY 0 76
+C 514 trace: ORX/ORY 0 -100
+C 514 trace: NRX/NRY 0 76
+C 514 g BjV
+C 515 trace: OX/OY 0 -104
+C 515 trace: NX/NY 0 72
+C 515 trace: ORX/ORY 0 -104
+C 515 trace: NRX/NRY 0 72
+C 515 g ]c
+C 516 trace: OX/OY 0 -108
+C 516 trace: NX/NY 0 68
+C 516 trace: ORX/ORY 0 -108
+C 516 trace: NRX/NRY 0 68
+C 516 g D!"
+C 517 trace: OX/OY 0 -112
+C 517 trace: NX/NY 0 64
+C 517 trace: ORX/ORY 0 -112
+C 517 trace: NRX/NRY 0 64
+C 517 g B~d
+C 518 trace: OX/OY 0 -116
+C 518 trace: NX/NY 0 60
+C 518 trace: ORX/ORY 0 -116
+C 518 trace: NRX/NRY 0 60
+C 518 g GdO
+C 519 trace: OX/OY 0 -120
+C 519 trace: NX/NY 0 56
+C 519 trace: ORX/ORY 0 -120
+C 519 trace: NRX/NRY 0 56
+C 519 g DC[
+C 520 trace: OX/OY 0 -124
+C 520 trace: NX/NY 0 52
+C 520 trace: ORX/ORY 0 -124
+C 520 trace: NRX/NRY 0 52
+C 520 g Be@
+C 521 trace: OX/OY 0 -128
+C 521 trace: NX/NY 0 48
+C 521 trace: ORX/ORY 0 -128
+C 521 trace: NRX/NRY 0 48
+C 521 g DKa
+C 522 trace: OX/OY 0 -132
+C 522 trace: NX/NY 0 44
+C 522 trace: ORX/ORY 0 -132
+C 522 trace: NRX/NRY 0 44
+C 522 g D/w
+C 523 trace: OX/OY 0 -136
+C 523 trace: NX/NY 0 40
+C 523 trace: ORX/ORY 0 -136
+C 523 trace: NRX/NRY 0 40
+C 523 g t$
+C 524 trace: OX/OY 0 -140
+C 524 trace: NX/NY 0 36
+C 524 trace: ORX/ORY 0 -140
+C 524 trace: NRX/NRY 0 36
+C 524 g FGk
+C 525 trace: OX/OY 0 -144
+C 525 trace: NX/NY 0 32
+C 525 trace: ORX/ORY 0 -144
+C 525 trace: NRX/NRY 0 32
+C 525 g Dlw
+C 526 trace: OX/OY 0 -148
+C 526 trace: NX/NY 0 28
+C 526 trace: ORX/ORY 0 -148
+C 526 trace: NRX/NRY 0 28
+C 526 g G$y
+C 527 trace: OX/OY 0 -152
+C 527 trace: NX/NY 0 24
+C 527 trace: ORX/ORY 0 -152
+C 527 trace: NRX/NRY 0 24
+C 527 g D<~
+C 528 trace: OX/OY 0 -156
+C 528 trace: NX/NY 0 20
+C 528 trace: ORX/ORY 0 -156
+C 528 trace: NRX/NRY 0 20
+C 528 g DgI
+C 529 trace: OX/OY 0 -160
+C 529 trace: NX/NY 0 16
+C 529 trace: ORX/ORY 0 -160
+C 529 trace: NRX/NRY 0 16
+C 529 g G"]
+C 530 trace: OX/OY 0 -164
+C 530 trace: NX/NY 0 12
+C 530 trace: ORX/ORY 0 -164
+C 530 trace: NRX/NRY 0 12
+C 530 g HjH
+C 531 trace: OX/OY 0 -168
+C 531 trace: NX/NY 0 8
+C 531 trace: ORX/ORY 0 -168
+C 531 trace: NRX/NRY 0 8
+C 531 g tQ
+C 532 trace: OX/OY 0 -172
+C 532 trace: NX/NY 0 4
+C 532 trace: ORX/ORY 0 -172
+C 532 trace: NRX/NRY 0 4
+C 532 g GE9
+C 533 trace: OX/OY 0 -176
+C 533 trace: NX/NY 0 0
+C 533 trace: ORX/ORY 0 -176
+C 533 trace: NRX/NRY 0 0
+C 533 g FVG
+C 534 trace: OX/OY 0 -176
+C 534 trace: NX/NY 0 0
+C 534 trace: ORX/ORY 0 -176
+C 534 trace: NRX/NRY 0 0
+C 534 g GE9
+C 535 trace: OX/OY 0 -176
+C 535 trace: NX/NY 0 0
+C 535 trace: ORX/ORY 0 -176
+C 535 trace: NRX/NRY 0 0
+C 535 g B2E
+C 536 trace: OX/OY 0 -176
+C 536 trace: NX/NY 0 0
+C 536 trace: ORX/ORY 0 -176
+C 536 trace: NRX/NRY 0 0
+C 536 g Glj
+C 537 trace: OX/OY 0 -176
+C 537 trace: NX/NY 0 0
+C 537 trace: ORX/ORY 0 -176
+C 537 trace: NRX/NRY 0 0
+C 537 g B2E
+C 538 trace: OX/OY 0 0
+C 538 trace: NX/NY 0 0
+C 538 trace: ORX/ORY 0 0
+C 538 trace: NRX/NRY 0 0
+C 538 h 5d 0
+C 538 g E$6
+C 539 trace: OX/OY 0 0
+C 539 trace: NX/NY 0 0
+C 539 trace: ORX/ORY 0 0
+C 539 trace: NRX/NRY 0 0
+C 539 h 5e 1
+C 539 g pd
+D 539 Right
+C 540 trace: OX/OY 0 0
+C 540 trace: NX/NY 0 0
+C 540 trace: ORX/ORY 0 0
+C 540 trace: NRX/NRY 0 0
+C 540 h 5f 2
+C 540 g CW?
+C 541 trace: OX/OY 0 0
+C 541 trace: NX/NY 0 0
+C 541 trace: ORX/ORY 0 0
+C 541 trace: NRX/NRY 0 0
+C 541 h 60 3
+C 541 g BP*
+C 542 trace: OX/OY 0 0
+C 542 trace: NX/NY 0 0
+C 542 trace: ORX/ORY 0 0
+C 542 trace: NRX/NRY 0 0
+C 542 h 61 4
+C 542 g H89
+C 543 trace: OX/OY 0 0
+C 543 trace: NX/NY 0 0
+C 543 trace: ORX/ORY 0 0
+C 543 trace: NRX/NRY 0 0
+C 543 h 62 5
+C 543 g CCy
+C 544 trace: OX/OY 0 0
+C 544 trace: NX/NY 0 0
+C 544 trace: ORX/ORY 0 0
+C 544 trace: NRX/NRY 0 0
+C 544 h 63 6
+C 544 g C.f
+C 545 trace: OX/OY 0 0
+C 545 trace: NX/NY 0 0
+C 545 trace: ORX/ORY 0 0
+C 545 trace: NRX/NRY 0 0
+C 545 h 64 7
+C 545 g Gq%
+C 546 trace: OX/OY 0 0
+C 546 trace: NX/NY 0 0
+C 546 trace: ORX/ORY 0 0
+C 546 trace: NRX/NRY 0 0
+C 546 h 65 8
+C 546 g qv
+C 547 trace: OX/OY 0 0
+C 547 trace: NX/NY 0 0
+C 547 trace: ORX/ORY 0 0
+C 547 trace: NRX/NRY 0 0
+C 547 h 66 a
+C 547 g E#p
+C 548 trace: OX/OY 0 0
+C 548 trace: NX/NY 0 0
+C 548 trace: ORX/ORY 0 0
+C 548 trace: NRX/NRY 0 0
+C 548 h 67 b
+C 548 g F]d
+C 549 trace: OX/OY 0 0
+C 549 trace: NX/NY 0 0
+C 549 trace: ORX/ORY 0 0
+C 549 trace: NRX/NRY 0 0
+C 549 h 68 c
+C 549 g C}A
+C 550 trace: OX/OY 0 0
+C 550 trace: NX/NY 0 0
+C 550 trace: ORX/ORY 0 0
+C 550 trace: NRX/NRY 0 0
+C 550 h 69 d
+C 550 g F(|
+C 551 trace: OX/OY 0 0
+C 551 trace: NX/NY 0 0
+C 551 trace: ORX/ORY 0 0
+C 551 trace: NRX/NRY 0 0
+C 551 h 6a e
+C 551 g Hcw
+C 552 trace: OX/OY 0 0
+C 552 trace: NX/NY 0 0
+C 552 trace: ORX/ORY 0 0
+C 552 trace: NRX/NRY 0 0
+C 552 h 6c f
+C 552 g "9
+C 553 trace: OX/OY 0 0
+C 553 trace: NX/NY 0 0
+C 553 trace: ORX/ORY 0 0
+C 553 trace: NRX/NRY 0 0
+C 553 h 6d 10
+C 553 g DL0
+C 554 trace: OX/OY 0 0
+C 554 trace: NX/NY 0 0
+C 554 trace: ORX/ORY 0 0
+C 554 trace: NRX/NRY 0 0
+C 554 h 6e 11
+C 554 g HD!
+C 555 trace: OX/OY 0 0
+C 555 trace: NX/NY 0 0
+C 555 trace: ORX/ORY 0 0
+C 555 trace: NRX/NRY 0 0
+C 555 h 6f 12
+C 555 g F/`
+C 556 trace: OX/OY 0 0
+C 556 trace: NX/NY 0 0
+C 556 trace: ORX/ORY 0 0
+C 556 trace: NRX/NRY 0 0
+C 556 h 70 13
+C 556 g D^>
+C 557 trace: OX/OY 0 0
+C 557 trace: NX/NY 0 0
+C 557 trace: ORX/ORY 0 0
+C 557 trace: NRX/NRY 0 0
+C 557 h 71 14
+C 557 g C{0
+C 558 trace: OX/OY 0 0
+C 558 trace: NX/NY 0 0
+C 558 trace: ORX/ORY 0 0
+C 558 trace: NRX/NRY 0 0
+C 558 h 72 15
+C 558 g CDG
+C 559 trace: OX/OY 0 0
+C 559 trace: NX/NY 0 0
+C 559 trace: ORX/ORY 0 0
+C 559 trace: NRX/NRY 0 0
+C 559 h 73 16
+C 559 g C?2
+C 560 trace: OX/OY 0 0
+C 560 trace: NX/NY 0 0
+C 560 trace: ORX/ORY 0 0
+C 560 trace: NRX/NRY 0 0
+C 560 h 74 17
+C 560 g Gy<
+C 561 trace: OX/OY 0 0
+C 561 trace: NX/NY 0 0
+C 561 trace: ORX/ORY 0 0
+C 561 trace: NRX/NRY 0 0
+C 561 h 75 18
+C 561 g G~X
+C 562 trace: OX/OY 0 0
+C 562 trace: NX/NY 0 0
+C 562 trace: ORX/ORY 0 0
+C 562 trace: NRX/NRY 0 0
+C 562 h 76 19
+C 562 g D>k
+C 563 trace: OX/OY 0 0
+C 563 trace: NX/NY 0 0
+C 563 trace: ORX/ORY 0 0
+C 563 trace: NRX/NRY 0 0
+C 563 h 77 1b
+C 563 g `S
+C 564 trace: OX/OY 0 0
+C 564 trace: NX/NY 0 0
+C 564 trace: ORX/ORY 0 0
+C 564 trace: NRX/NRY 0 0
+C 564 h 78 1c
+C 564 g Bm;
+C 565 trace: OX/OY 0 0
+C 565 trace: NX/NY 0 0
+C 565 trace: ORX/ORY 0 0
+C 565 trace: NRX/NRY 0 0
+C 565 h 79 1d
+C 565 g DbH
+C 566 trace: OX/OY 0 0
+C 566 trace: NX/NY 0 0
+C 566 trace: ORX/ORY 0 0
+C 566 trace: NRX/NRY 0 0
+C 566 h 7a 1e
+C 566 g Tf
+C 567 trace: OX/OY 0 0
+C 567 trace: NX/NY 0 0
+C 567 trace: ORX/ORY 0 0
+C 567 trace: NRX/NRY 0 0
+C 567 h 7b 1f
+C 567 g x_
+C 568 trace: OX/OY 0 0
+C 568 trace: NX/NY 0 0
+C 568 trace: ORX/ORY 0 0
+C 568 trace: NRX/NRY 0 0
+C 568 h 7c 20
+C 568 g Bp|
+C 569 trace: OX/OY 0 0
+C 569 trace: NX/NY 0 0
+C 569 trace: ORX/ORY 0 0
+C 569 trace: NRX/NRY 0 0
+C 569 h 7e 21
+C 569 g Gwb
+C 570 trace: OX/OY 0 0
+C 570 trace: NX/NY 0 0
+C 570 trace: ORX/ORY 0 0
+C 570 trace: NRX/NRY 0 0
+C 570 h 7f 22
+C 570 g C:i
+C 571 trace: OX/OY 0 0
+C 571 trace: NX/NY 0 0
+C 571 trace: ORX/ORY 0 0
+C 571 trace: NRX/NRY 0 0
+C 571 h 80 23
+C 571 g C/X
+C 572 trace: OX/OY 0 0
+C 572 trace: NX/NY 0 0
+C 572 trace: ORX/ORY 0 0
+C 572 trace: NRX/NRY 0 0
+C 572 h 81 24
+C 572 g D9P
+C 573 trace: OX/OY 0 0
+C 573 trace: NX/NY 0 0
+C 573 trace: ORX/ORY 0 0
+C 573 trace: NRX/NRY 0 0
+C 573 h 82 25
+C 573 g C7Y
+C 574 trace: OX/OY 0 0
+C 574 trace: NX/NY 0 0
+C 574 trace: ORX/ORY 0 0
+C 574 trace: NRX/NRY 0 0
+C 574 h 83 26
+C 574 g BPb
+C 575 trace: OX/OY 0 0
+C 575 trace: NX/NY 0 0
+C 575 trace: ORX/ORY 0 0
+C 575 trace: NRX/NRY 0 0
+C 575 h 84 27
+C 575 g Bmr
+C 576 trace: OX/OY 0 0
+C 576 trace: NX/NY 0 0
+C 576 trace: ORX/ORY 0 0
+C 576 trace: NRX/NRY 0 0
+C 576 h 85 28
+C 576 g FM}
+C 577 trace: OX/OY 0 0
+C 577 trace: NX/NY 0 0
+C 577 trace: ORX/ORY 0 0
+C 577 trace: NRX/NRY 0 0
+C 577 h 86 29
+C 577 g GqE
+C 578 trace: OX/OY 0 0
+C 578 trace: NX/NY 0 0
+C 578 trace: ORX/ORY 0 0
+C 578 trace: NRX/NRY 0 0
+C 578 h 87 2a
+C 578 g Hg]
+C 579 trace: OX/OY 0 0
+C 579 trace: NX/NY 0 0
+C 579 trace: ORX/ORY 0 0
+C 579 trace: NRX/NRY 0 0
+C 579 h 88 2b
+C 579 g #n
+C 580 trace: OX/OY 0 0
+C 580 trace: NX/NY 0 0
+C 580 trace: ORX/ORY 0 0
+C 580 trace: NRX/NRY 0 0
+C 580 h 89 2d
+C 580 g E$B
+C 581 trace: OX/OY 0 0
+C 581 trace: NX/NY 0 0
+C 581 trace: ORX/ORY 0 0
+C 581 trace: NRX/NRY 0 0
+C 581 h 8a 2e
+C 581 g GU,
+C 582 trace: OX/OY 0 0
+C 582 trace: NX/NY 0 0
+C 582 trace: ORX/ORY 0 0
+C 582 trace: NRX/NRY 0 0
+C 582 h 8b 2f
+C 582 g G2h
+C 583 trace: OX/OY 0 0
+C 583 trace: NX/NY 0 0
+C 583 trace: ORX/ORY 0 0
+C 583 trace: NRX/NRY 0 0
+C 583 h 8c 30
+C 583 g EqC
+C 584 trace: OX/OY 0 0
+C 584 trace: NX/NY 0 0
+C 584 trace: ORX/ORY 0 0
+C 584 trace: NRX/NRY 0 0
+C 584 h 8d 31
+C 584 g Cv;
+C 585 trace: OX/OY 0 0
+C 585 trace: NX/NY 0 0
+C 585 trace: ORX/ORY 0 0
+C 585 trace: NRX/NRY 0 0
+C 585 h 8f 32
+C 585 g CO9
+C 586 trace: OX/OY 0 0
+C 586 trace: NX/NY 0 0
+C 586 trace: ORX/ORY 0 0
+C 586 trace: NRX/NRY 0 0
+C 586 h 90 33
+C 586 g DYV
+C 587 trace: OX/OY 0 0
+C 587 trace: NX/NY 0 0
+C 587 trace: ORX/ORY 0 0
+C 587 trace: NRX/NRY 0 0
+C 587 h 91 34
+C 587 g GTR
+C 588 trace: OX/OY 0 0
+C 588 trace: NX/NY 0 0
+C 588 trace: ORX/ORY 0 0
+C 588 trace: NRX/NRY 0 0
+C 588 h 92 35
+C 588 g Cn[
+C 589 trace: OX/OY 0 0
+C 589 trace: NX/NY 0 0
+C 589 trace: ORX/ORY 0 0
+C 589 trace: NRX/NRY 0 0
+C 589 h 93 36
+C 589 g F9T
+C 590 trace: OX/OY 0 0
+C 590 trace: NX/NY 0 0
+C 590 trace: ORX/ORY 0 0
+C 590 trace: NRX/NRY 0 0
+C 590 h 94 37
+C 590 g FS;
+C 591 trace: OX/OY 0 0
+C 591 trace: NX/NY 0 0
+C 591 trace: ORX/ORY 0 0
+C 591 trace: NRX/NRY 0 0
+C 591 h 95 38
+C 591 g DZ|
+C 592 trace: OX/OY 0 0
+C 592 trace: NX/NY 0 0
+C 592 trace: ORX/ORY 0 0
+C 592 trace: NRX/NRY 0 0
+C 592 h 96 39
+C 592 g D2?
+C 593 trace: OX/OY 0 0
+C 593 trace: NX/NY 0 0
+C 593 trace: ORX/ORY 0 0
+C 593 trace: NRX/NRY 0 0
+C 593 h 97 3a
+C 593 g NR
+C 594 trace: OX/OY 0 0
+C 594 trace: NX/NY 0 0
+C 594 trace: ORX/ORY 0 0
+C 594 trace: NRX/NRY 0 0
+C 594 h 98 3b
+C 594 g B3x
+C 595 trace: OX/OY 0 0
+C 595 trace: NX/NY 0 0
+C 595 trace: ORX/ORY 0 0
+C 595 trace: NRX/NRY 0 0
+C 595 h 98 3d
+C 595 g B|h
+U 595 Right
+C 596 trace: OX/OY 0 0
+C 596 trace: NX/NY 0 0
+C 596 trace: ORX/ORY 0 0
+C 596 trace: NRX/NRY 0 0
+C 596 h 98 3e
+C 596 g D=N
+C 597 trace: OX/OY 0 0
+C 597 trace: NX/NY 0 0
+C 597 trace: ORX/ORY 0 0
+C 597 trace: NRX/NRY 0 0
+C 597 h 98 40
+C 597 g E}+
+C 598 trace: OX/OY 0 0
+C 598 trace: NX/NY 0 0
+C 598 trace: ORX/ORY 0 0
+C 598 trace: NRX/NRY 0 0
+C 598 h 98 41
+C 598 g FCp
+C 599 trace: OX/OY 0 0
+C 599 trace: NX/NY 0 0
+C 599 trace: ORX/ORY 0 0
+C 599 trace: NRX/NRY 0 0
+C 599 h 98 43
+C 599 g G.1
+C 600 trace: OX/OY 0 0
+C 600 trace: NX/NY 0 0
+C 600 trace: ORX/ORY 0 0
+C 600 trace: NRX/NRY 0 0
+C 600 h 98 44
+C 600 g Bbn
+C 601 trace: OX/OY 0 0
+C 601 trace: NX/NY 0 0
+C 601 trace: ORX/ORY 0 0
+C 601 trace: NRX/NRY 0 0
+C 601 h 98 46
+C 601 g Gti
+C 602 trace: OX/OY 0 0
+C 602 trace: NX/NY 0 0
+C 602 trace: ORX/ORY 0 0
+C 602 trace: NRX/NRY 0 0
+C 602 h 97 47
+C 602 g G=u
+D 602 Left
+C 603 trace: OX/OY 0 0
+C 603 trace: NX/NY 0 0
+C 603 trace: ORX/ORY 0 0
+C 603 trace: NRX/NRY 0 0
+C 603 h 96 48
+C 603 g Oc
+C 604 trace: OX/OY 0 0
+C 604 trace: NX/NY 0 0
+C 604 trace: ORX/ORY 0 0
+C 604 trace: NRX/NRY 0 0
+C 604 h 95 49
+C 604 g H<a
+C 605 trace: OX/OY 0 0
+C 605 trace: NX/NY 0 0
+C 605 trace: ORX/ORY 0 0
+C 605 trace: NRX/NRY 0 0
+C 605 h 94 4a
+C 605 g BW2
+C 606 trace: OX/OY 0 0
+C 606 trace: NX/NY 0 0
+C 606 trace: ORX/ORY 0 0
+C 606 trace: NRX/NRY 0 0
+C 606 h 93 4b
+C 606 g ^8
+C 607 trace: OX/OY 0 0
+C 607 trace: NX/NY 0 0
+C 607 trace: ORX/ORY 0 0
+C 607 trace: NRX/NRY 0 0
+C 607 h 92 4c
+C 607 g GC*
+C 608 trace: OX/OY 0 0
+C 608 trace: NX/NY 0 0
+C 608 trace: ORX/ORY 0 0
+C 608 trace: NRX/NRY 0 0
+C 608 h 91 4d
+C 608 g G%z
+C 609 trace: OX/OY 0 0
+C 609 trace: NX/NY 0 0
+C 609 trace: ORX/ORY 0 0
+C 609 trace: NRX/NRY 0 0
+C 609 h 90 4e
+C 609 g C?n
+C 610 trace: OX/OY 0 0
+C 610 trace: NX/NY 0 0
+C 610 trace: ORX/ORY 0 0
+C 610 trace: NRX/NRY 0 0
+C 610 h 8f 4f
+C 610 g C"O
+C 611 trace: OX/OY 0 0
+C 611 trace: NX/NY 0 0
+C 611 trace: ORX/ORY 0 0
+C 611 trace: NRX/NRY 0 0
+C 611 h 8d 50
+C 611 g E>o
+C 612 trace: OX/OY 0 0
+C 612 trace: NX/NY 0 0
+C 612 trace: ORX/ORY 0 0
+C 612 trace: NRX/NRY 0 0
+C 612 h 8c 52
+C 612 g DW
+C 613 trace: OX/OY 0 0
+C 613 trace: NX/NY 0 0
+C 613 trace: ORX/ORY 0 0
+C 613 trace: NRX/NRY 0 0
+C 613 h 8c 53
+C 613 g FwM
+U 613 Left
+C 614 trace: OX/OY 0 0
+C 614 trace: NX/NY 0 0
+C 614 trace: ORX/ORY 0 0
+C 614 trace: NRX/NRY 0 0
+C 614 h 8c 55
+C 614 g Fc0
+C 615 trace: OX/OY 0 0
+C 615 trace: NX/NY 0 0
+C 615 trace: ORX/ORY 0 0
+C 615 trace: NRX/NRY 0 0
+C 615 h 8c 56
+C 615 g GYv
+C 616 trace: OX/OY 0 0
+C 616 trace: NX/NY 0 0
+C 616 trace: ORX/ORY 0 0
+C 616 trace: NRX/NRY 0 0
+C 616 h 8c 58
+C 616 g DtI
+C 617 trace: OX/OY 0 0
+C 617 trace: NX/NY 0 0
+C 617 trace: ORX/ORY 0 0
+C 617 trace: NRX/NRY 0 0
+C 617 h 8c 59
+C 617 g BM6
+C 618 trace: OX/OY 0 0
+C 618 trace: NX/NY 0 0
+C 618 trace: ORX/ORY 0 0
+C 618 trace: NRX/NRY 0 0
+C 618 h 8c 5b
+C 618 g HK_
+C 619 trace: OX/OY 0 0
+C 619 trace: NX/NY 0 0
+C 619 trace: ORX/ORY 0 0
+C 619 trace: NRX/NRY 0 0
+C 619 h 8c 5c
+C 619 g }G
+C 620 trace: OX/OY 0 0
+C 620 trace: NX/NY 0 0
+C 620 trace: ORX/ORY 0 0
+C 620 trace: NRX/NRY 0 0
+C 620 h 8c 5e
+C 620 g C%%
+C 621 trace: OX/OY 0 0
+C 621 trace: NX/NY 0 0
+C 621 trace: ORX/ORY 0 0
+C 621 trace: NRX/NRY 0 0
+C 621 h 8c 5f
+C 621 g HeB
+C 622 trace: OX/OY 0 0
+C 622 trace: NX/NY 0 0
+C 622 trace: ORX/ORY 0 0
+C 622 trace: NRX/NRY 0 0
+C 622 h 8c 61
+C 622 g F?@
+C 623 trace: OX/OY 0 0
+C 623 trace: NX/NY 0 0
+C 623 trace: ORX/ORY 0 0
+C 623 trace: NRX/NRY 0 0
+C 623 h 8c 62
+C 623 g GWC
+C 624 trace: OX/OY 0 0
+C 624 trace: NX/NY 0 0
+C 624 trace: ORX/ORY 0 0
+C 624 trace: NRX/NRY 0 0
+C 624 h 8c 64
+C 624 g Hb`
+C 625 trace: OX/OY 0 0
+C 625 trace: NX/NY 0 0
+C 625 trace: ORX/ORY 0 0
+C 625 trace: NRX/NRY 0 0
+C 625 h 8c 65
+C 625 g B=s
+C 626 trace: OX/OY 0 0
+C 626 trace: NX/NY 0 0
+C 626 trace: ORX/ORY 0 0
+C 626 trace: NRX/NRY 0 0
+C 626 h 8c 67
+C 626 g Dqa
+C 627 trace: OX/OY 0 0
+C 627 trace: NX/NY 0 0
+C 627 trace: ORX/ORY 0 0
+C 627 trace: NRX/NRY 0 0
+C 627 h 8b 68
+C 627 g EE
+D 627 Left
+C 628 trace: OX/OY 0 0
+C 628 trace: NX/NY 0 0
+C 628 trace: ORX/ORY 0 0
+C 628 trace: NRX/NRY 0 0
+C 628 h 8a 69
+C 628 g C;A
+C 629 trace: OX/OY 0 0
+C 629 trace: NX/NY 0 0
+C 629 trace: ORX/ORY 0 0
+C 629 trace: NRX/NRY 0 0
+C 629 h 89 6a
+C 629 g HOU
+C 630 trace: OX/OY 0 0
+C 630 trace: NX/NY 0 0
+C 630 trace: ORX/ORY 0 0
+C 630 trace: NRX/NRY 0 0
+C 630 h 88 6b
+C 630 g C5R
+C 631 trace: OX/OY 0 0
+C 631 trace: NX/NY 0 0
+C 631 trace: ORX/ORY 0 0
+C 631 trace: NRX/NRY 0 0
+C 631 h 87 6c
+C 631 g s_
+C 632 trace: OX/OY 0 0
+C 632 trace: NX/NY 0 0
+C 632 trace: ORX/ORY 0 0
+C 632 trace: NRX/NRY 0 0
+C 632 h 86 6d
+C 632 g G/x
+C 633 trace: OX/OY 0 0
+C 633 trace: NX/NY 0 0
+C 633 trace: ORX/ORY 0 0
+C 633 trace: NRX/NRY 0 0
+C 633 h 85 6e
+C 633 g F6K
+C 634 trace: OX/OY 0 0
+C 634 trace: NX/NY 0 0
+C 634 trace: ORX/ORY 0 0
+C 634 trace: NRX/NRY 0 0
+C 634 h 84 6f
+C 634 g Fu%
+C 635 trace: OX/OY 0 0
+C 635 trace: NX/NY 0 0
+C 635 trace: ORX/ORY 0 0
+C 635 trace: NRX/NRY 0 0
+C 635 h 83 70
+C 635 g B;]
+C 636 trace: OX/OY 0 0
+C 636 trace: NX/NY 0 0
+C 636 trace: ORX/ORY 0 0
+C 636 trace: NRX/NRY 0 0
+C 636 h 83 72
+C 636 g Fj_
+U 636 Left
+C 637 trace: OX/OY 0 0
+C 637 trace: NX/NY 0 0
+C 637 trace: ORX/ORY 0 0
+C 637 trace: NRX/NRY 0 0
+C 637 h 83 73
+C 637 g jO
+C 638 trace: OX/OY 0 0
+C 638 trace: NX/NY 0 0
+C 638 trace: ORX/ORY 0 0
+C 638 trace: NRX/NRY 0 0
+C 638 h 83 75
+C 638 g D!W
+C 639 trace: OX/OY 0 0
+C 639 trace: NX/NY 0 0
+C 639 trace: ORX/ORY 0 0
+C 639 trace: NRX/NRY 0 0
+C 639 h 83 76
+C 639 g 4F
+C 640 trace: OX/OY 0 0
+C 640 trace: NX/NY 0 0
+C 640 trace: ORX/ORY 0 0
+C 640 trace: NRX/NRY 0 0
+C 640 h 83 78
+C 640 g E:}
+C 641 trace: OX/OY 0 0
+C 641 trace: NX/NY 0 0
+C 641 trace: ORX/ORY 0 0
+C 641 trace: NRX/NRY 0 0
+C 641 h 83 79
+C 641 g D4K
+C 642 trace: OX/OY 0 0
+C 642 trace: NX/NY 0 0
+C 642 trace: ORX/ORY 0 0
+C 642 trace: NRX/NRY 0 0
+C 642 h 83 7b
+C 642 g Fal
+C 643 trace: OX/OY 0 0
+C 643 trace: NX/NY 0 0
+C 643 trace: ORX/ORY 0 0
+C 643 trace: NRX/NRY 0 0
+C 643 h 83 7c
+C 643 g Fah
+C 644 trace: OX/OY 0 0
+C 644 trace: NX/NY 0 0
+C 644 trace: ORX/ORY 0 0
+C 644 trace: NRX/NRY 0 0
+C 644 h 83 7e
+C 644 g CHu
+C 645 trace: OX/OY 0 0
+C 645 trace: NX/NY 0 0
+C 645 trace: ORX/ORY 0 0
+C 645 trace: NRX/NRY 0 0
+C 645 h 83 7f
+C 645 g E}W
+C 646 trace: OX/OY 0 0
+C 646 trace: NX/NY 0 0
+C 646 trace: ORX/ORY 0 0
+C 646 trace: NRX/NRY 0 0
+C 646 h 83 81
+C 646 g Wd
+C 647 trace: OX/OY 0 0
+C 647 trace: NX/NY 0 0
+C 647 trace: ORX/ORY 0 0
+C 647 trace: NRX/NRY 0 0
+C 647 h 83 82
+C 647 g EDH
+C 648 trace: OX/OY 0 0
+C 648 trace: NX/NY 0 0
+C 648 trace: ORX/ORY 0 0
+C 648 trace: NRX/NRY 0 0
+C 648 h 83 84
+C 648 g Dq
+C 649 trace: OX/OY 0 0
+C 649 trace: NX/NY 0 0
+C 649 trace: ORX/ORY 0 0
+C 649 trace: NRX/NRY 0 0
+C 649 h 83 85
+C 649 g GjW
+C 650 trace: OX/OY 0 0
+C 650 trace: NX/NY 0 0
+C 650 trace: ORX/ORY 0 0
+C 650 trace: NRX/NRY 0 0
+C 650 h 83 87
+C 650 g G"_
+C 651 trace: OX/OY 0 0
+C 651 trace: NX/NY 0 0
+C 651 trace: ORX/ORY 0 0
+C 651 trace: NRX/NRY 0 0
+C 651 h 83 88
+C 651 g D&[
+C 652 trace: OX/OY 0 0
+C 652 trace: NX/NY 0 0
+C 652 trace: ORX/ORY 0 0
+C 652 trace: NRX/NRY 0 0
+C 652 h 83 8a
+C 652 g Cj6
+C 653 trace: OX/OY 0 0
+C 653 trace: NX/NY 0 0
+C 653 trace: ORX/ORY 0 0
+C 653 trace: NRX/NRY 0 0
+C 653 h 83 8b
+C 653 g BGL
+C 654 trace: OX/OY 0 0
+C 654 trace: NX/NY 0 0
+C 654 trace: ORX/ORY 0 0
+C 654 trace: NRX/NRY 0 0
+C 654 h 83 8d
+C 654 g (/
+C 655 trace: OX/OY 0 0
+C 655 trace: NX/NY 0 0
+C 655 trace: ORX/ORY 0 0
+C 655 trace: NRX/NRY 0 0
+C 655 h 83 8e
+C 655 g GB%
+C 656 trace: OX/OY 0 0
+C 656 trace: NX/NY 0 0
+C 656 trace: ORX/ORY 0 0
+C 656 trace: NRX/NRY 0 0
+C 656 h 83 90
+C 656 g B3M
+C 657 trace: OX/OY 0 0
+C 657 trace: NX/NY 0 0
+C 657 trace: ORX/ORY 0 0
+C 657 trace: NRX/NRY 0 0
+C 657 h 83 91
+C 657 g Dk"
+C 658 trace: OX/OY 0 0
+C 658 trace: NX/NY 0 0
+C 658 trace: ORX/ORY 0 0
+C 658 trace: NRX/NRY 0 0
+C 658 h 83 93
+C 658 g C6:
+C 659 trace: OX/OY 0 0
+C 659 trace: NX/NY 0 0
+C 659 trace: ORX/ORY 0 0
+C 659 trace: NRX/NRY 0 0
+C 659 h 83 94
+C 659 g F)C
+C 660 trace: OX/OY 0 0
+C 660 trace: NX/NY 0 0
+C 660 trace: ORX/ORY 0 0
+C 660 trace: NRX/NRY 0 0
+C 660 h 83 96
+C 660 g H7:
+C 661 trace: OX/OY 0 0
+C 661 trace: NX/NY 0 0
+C 661 trace: ORX/ORY 0 0
+C 661 trace: NRX/NRY 0 0
+C 661 h 83 97
+C 661 g FQy
+C 662 trace: OX/OY 0 0
+C 662 trace: NX/NY 0 0
+C 662 trace: ORX/ORY 0 0
+C 662 trace: NRX/NRY 0 0
+C 662 h 83 99
+C 662 g ESr
+C 663 trace: OX/OY 0 0
+C 663 trace: NX/NY 0 0
+C 663 trace: ORX/ORY 0 0
+C 663 trace: NRX/NRY 0 0
+C 663 h 83 9a
+C 663 g DQ%
+C 664 trace: OX/OY 0 0
+C 664 trace: NX/NY 0 0
+C 664 trace: ORX/ORY 0 0
+C 664 trace: NRX/NRY 0 0
+C 664 h 83 9c
+C 664 g C"f
+C 665 trace: OX/OY 0 0
+C 665 trace: NX/NY 0 0
+C 665 trace: ORX/ORY 0 0
+C 665 trace: NRX/NRY 0 0
+C 665 h 83 9d
+C 665 g FkJ
+C 666 trace: OX/OY 0 0
+C 666 trace: NX/NY 0 0
+C 666 trace: ORX/ORY 0 0
+C 666 trace: NRX/NRY 0 0
+C 666 h 83 9f
+C 666 g t0
+C 667 trace: OX/OY 0 0
+C 667 trace: NX/NY 0 0
+C 667 trace: ORX/ORY 0 0
+C 667 trace: NRX/NRY 0 0
+C 667 g Buf
+C 668 trace: OX/OY 0 0
+C 668 trace: NX/NY 0 176
+C 668 trace: ORX/ORY 0 0
+C 668 trace: NRX/NRY 0 176
+C 668 g B"_
+C 669 scr=33
+R 669 0 257 1688180107
+C 669 trace: OX/OY 0 0
+C 669 trace: NX/NY 0 176
+C 669 trace: ORX/ORY 0 0
+C 669 trace: NRX/NRY 0 176
+C 669 g F_H
+C 670 trace: OX/OY 0 0
+C 670 trace: NX/NY 0 176
+C 670 trace: ORX/ORY 0 0
+C 670 trace: NRX/NRY 0 176
+C 670 g Fwj
+C 671 trace: OX/OY 0 -4
+C 671 trace: NX/NY 0 172
+C 671 trace: ORX/ORY 0 -4
+C 671 trace: NRX/NRY 0 172
+C 671 g D]r
+C 672 trace: OX/OY 0 -8
+C 672 trace: NX/NY 0 168
+C 672 trace: ORX/ORY 0 -8
+C 672 trace: NRX/NRY 0 168
+C 672 g Fm^
+C 673 trace: OX/OY 0 -12
+C 673 trace: NX/NY 0 164
+C 673 trace: ORX/ORY 0 -12
+C 673 trace: NRX/NRY 0 164
+C 673 g DvB
+C 674 trace: OX/OY 0 -16
+C 674 trace: NX/NY 0 160
+C 674 trace: ORX/ORY 0 -16
+C 674 trace: NRX/NRY 0 160
+C 674 g HLS
+C 675 trace: OX/OY 0 -20
+C 675 trace: NX/NY 0 156
+C 675 trace: ORX/ORY 0 -20
+C 675 trace: NRX/NRY 0 156
+C 675 g Et7
+C 676 trace: OX/OY 0 -24
+C 676 trace: NX/NY 0 152
+C 676 trace: ORX/ORY 0 -24
+C 676 trace: NRX/NRY 0 152
+C 676 g CMj
+C 677 trace: OX/OY 0 -28
+C 677 trace: NX/NY 0 148
+C 677 trace: ORX/ORY 0 -28
+C 677 trace: NRX/NRY 0 148
+C 677 g E2%
+C 678 trace: OX/OY 0 -32
+C 678 trace: NX/NY 0 144
+C 678 trace: ORX/ORY 0 -32
+C 678 trace: NRX/NRY 0 144
+C 678 g CjA
+C 679 trace: OX/OY 0 -36
+C 679 trace: NX/NY 0 140
+C 679 trace: ORX/ORY 0 -36
+C 679 trace: NRX/NRY 0 140
+C 679 g E2n
+C 680 trace: OX/OY 0 -40
+C 680 trace: NX/NY 0 136
+C 680 trace: ORX/ORY 0 -40
+C 680 trace: NRX/NRY 0 136
+C 680 g B!,
+C 681 trace: OX/OY 0 -44
+C 681 trace: NX/NY 0 132
+C 681 trace: ORX/ORY 0 -44
+C 681 trace: NRX/NRY 0 132
+C 681 g FbH
+C 682 trace: OX/OY 0 -48
+C 682 trace: NX/NY 0 128
+C 682 trace: ORX/ORY 0 -48
+C 682 trace: NRX/NRY 0 128
+C 682 g B$J
+C 683 trace: OX/OY 0 -52
+C 683 trace: NX/NY 0 124
+C 683 trace: ORX/ORY 0 -52
+C 683 trace: NRX/NRY 0 124
+C 683 g FR/
+C 684 trace: OX/OY 0 -56
+C 684 trace: NX/NY 0 120
+C 684 trace: ORX/ORY 0 -56
+C 684 trace: NRX/NRY 0 120
+C 684 g E"a
+C 685 trace: OX/OY 0 -60
+C 685 trace: NX/NY 0 116
+C 685 trace: ORX/ORY 0 -60
+C 685 trace: NRX/NRY 0 116
+C 685 g E5}
+C 686 trace: OX/OY 0 -64
+C 686 trace: NX/NY 0 112
+C 686 trace: ORX/ORY 0 -64
+C 686 trace: NRX/NRY 0 112
+C 686 g D14
+C 687 trace: OX/OY 0 -68
+C 687 trace: NX/NY 0 108
+C 687 trace: ORX/ORY 0 -68
+C 687 trace: NRX/NRY 0 108
+C 687 g B6y
+C 688 trace: OX/OY 0 -72
+C 688 trace: NX/NY 0 104
+C 688 trace: ORX/ORY 0 -72
+C 688 trace: NRX/NRY 0 104
+C 688 g ZC
+C 689 trace: OX/OY 0 -76
+C 689 trace: NX/NY 0 100
+C 689 trace: ORX/ORY 0 -76
+C 689 trace: NRX/NRY 0 100
+C 689 g BPD
+C 690 trace: OX/OY 0 -80
+C 690 trace: NX/NY 0 96
+C 690 trace: ORX/ORY 0 -80
+C 690 trace: NRX/NRY 0 96
+C 690 g Exc
+C 691 trace: OX/OY 0 -84
+C 691 trace: NX/NY 0 92
+C 691 trace: ORX/ORY 0 -84
+C 691 trace: NRX/NRY 0 92
+C 691 g GA$
+C 692 trace: OX/OY 0 -88
+C 692 trace: NX/NY 0 88
+C 692 trace: ORX/ORY 0 -88
+C 692 trace: NRX/NRY 0 88
+C 692 g BBD
+C 693 trace: OX/OY 0 -92
+C 693 trace: NX/NY 0 84
+C 693 trace: ORX/ORY 0 -92
+C 693 trace: NRX/NRY 0 84
+C 693 g o)
+C 694 trace: OX/OY 0 -96
+C 694 trace: NX/NY 0 80
+C 694 trace: ORX/ORY 0 -96
+C 694 trace: NRX/NRY 0 80
+C 694 g DcS
+C 695 trace: OX/OY 0 -100
+C 695 trace: NX/NY 0 76
+C 695 trace: ORX/ORY 0 -100
+C 695 trace: NRX/NRY 0 76
+C 695 g BLN
+C 696 trace: OX/OY 0 -104
+C 696 trace: NX/NY 0 72
+C 696 trace: ORX/ORY 0 -104
+C 696 trace: NRX/NRY 0 72
+C 696 g GMm
+C 697 trace: OX/OY 0 -108
+C 697 trace: NX/NY 0 68
+C 697 trace: ORX/ORY 0 -108
+C 697 trace: NRX/NRY 0 68
+C 697 g Czv
+C 698 trace: OX/OY 0 -112
+C 698 trace: NX/NY 0 64
+C 698 trace: ORX/ORY 0 -112
+C 698 trace: NRX/NRY 0 64
+C 698 g H%[
+C 699 trace: OX/OY 0 -116
+C 699 trace: NX/NY 0 60
+C 699 trace: ORX/ORY 0 -116
+C 699 trace: NRX/NRY 0 60
+C 699 g Daw
+C 700 trace: OX/OY 0 -120
+C 700 trace: NX/NY 0 56
+C 700 trace: ORX/ORY 0 -120
+C 700 trace: NRX/NRY 0 56
+C 700 g DvG
+C 701 trace: OX/OY 0 -124
+C 701 trace: NX/NY 0 52
+C 701 trace: ORX/ORY 0 -124
+C 701 trace: NRX/NRY 0 52
+C 701 g C#z
+C 702 trace: OX/OY 0 -128
+C 702 trace: NX/NY 0 48
+C 702 trace: ORX/ORY 0 -128
+C 702 trace: NRX/NRY 0 48
+C 702 g G^~
+C 703 trace: OX/OY 0 -132
+C 703 trace: NX/NY 0 44
+C 703 trace: ORX/ORY 0 -132
+C 703 trace: NRX/NRY 0 44
+C 703 g E;g
+C 704 trace: OX/OY 0 -136
+C 704 trace: NX/NY 0 40
+C 704 trace: ORX/ORY 0 -136
+C 704 trace: NRX/NRY 0 40
+C 704 g F#w
+C 705 trace: OX/OY 0 -140
+C 705 trace: NX/NY 0 36
+C 705 trace: ORX/ORY 0 -140
+C 705 trace: NRX/NRY 0 36
+C 705 g C$_
+C 706 trace: OX/OY 0 -144
+C 706 trace: NX/NY 0 32
+C 706 trace: ORX/ORY 0 -144
+C 706 trace: NRX/NRY 0 32
+C 706 g D/K
+C 707 trace: OX/OY 0 -148
+C 707 trace: NX/NY 0 28
+C 707 trace: ORX/ORY 0 -148
+C 707 trace: NRX/NRY 0 28
+C 707 g EfS
+C 708 trace: OX/OY 0 -152
+C 708 trace: NX/NY 0 24
+C 708 trace: ORX/ORY 0 -152
+C 708 trace: NRX/NRY 0 24
+C 708 g FWZ
+C 709 trace: OX/OY 0 -156
+C 709 trace: NX/NY 0 20
+C 709 trace: ORX/ORY 0 -156
+C 709 trace: NRX/NRY 0 20
+C 709 g B}6
+C 710 trace: OX/OY 0 -160
+C 710 trace: NX/NY 0 16
+C 710 trace: ORX/ORY 0 -160
+C 710 trace: NRX/NRY 0 16
+C 710 g F|B
+C 711 trace: OX/OY 0 -164
+C 711 trace: NX/NY 0 12
+C 711 trace: ORX/ORY 0 -164
+C 711 trace: NRX/NRY 0 12
+C 711 g F[f
+C 712 trace: OX/OY 0 -168
+C 712 trace: NX/NY 0 8
+C 712 trace: ORX/ORY 0 -168
+C 712 trace: NRX/NRY 0 8
+C 712 g EtV
+C 713 trace: OX/OY 0 -172
+C 713 trace: NX/NY 0 4
+C 713 trace: ORX/ORY 0 -172
+C 713 trace: NRX/NRY 0 4
+C 713 g Cg3
+C 714 trace: OX/OY 0 -176
+C 714 trace: NX/NY 0 0
+C 714 trace: ORX/ORY 0 -176
+C 714 trace: NRX/NRY 0 0
+C 714 g 0:
+C 715 trace: OX/OY 0 -176
+C 715 trace: NX/NY 0 0
+C 715 trace: ORX/ORY 0 -176
+C 715 trace: NRX/NRY 0 0
+C 715 g Cg3
+C 716 trace: OX/OY 0 -176
+C 716 trace: NX/NY 0 0
+C 716 trace: ORX/ORY 0 -176
+C 716 trace: NRX/NRY 0 0
+C 716 g GM{
+C 717 trace: OX/OY 0 -176
+C 717 trace: NX/NY 0 0
+C 717 trace: ORX/ORY 0 -176
+C 717 trace: NRX/NRY 0 0
+C 717 g HJG
+C 718 trace: OX/OY 0 -176
+C 718 trace: NX/NY 0 0
+C 718 trace: ORX/ORY 0 -176
+C 718 trace: NRX/NRY 0 0
+C 718 g GM{
+C 719 trace: OX/OY 0 0
+C 719 trace: NX/NY 0 0
+C 719 trace: ORX/ORY 0 0
+C 719 trace: NRX/NRY 0 0
+C 719 h 83 0
+C 719 g CjV
+C 720 trace: OX/OY 0 0
+C 720 trace: NX/NY 0 0
+C 720 trace: ORX/ORY 0 0
+C 720 trace: NRX/NRY 0 0
+C 720 h 84 0
+C 720 g Fgf
+U 720 Down
+D 720 Right
+C 721 trace: OX/OY 0 0
+C 721 trace: NX/NY 0 0
+C 721 trace: ORX/ORY 0 0
+C 721 trace: NRX/NRY 0 0
+C 721 h 86 0
+C 721 g E!i
+C 722 trace: OX/OY 0 0
+C 722 trace: NX/NY 0 0
+C 722 trace: ORX/ORY 0 0
+C 722 trace: NRX/NRY 0 0
+C 722 h 87 0
+C 722 g B[y
+C 723 trace: OX/OY 0 0
+C 723 trace: NX/NY 0 0
+C 723 trace: ORX/ORY 0 0
+C 723 trace: NRX/NRY 0 0
+C 723 h 89 0
+C 723 g B]^
+C 724 trace: OX/OY 0 0
+C 724 trace: NX/NY 0 0
+C 724 trace: ORX/ORY 0 0
+C 724 trace: NRX/NRY 0 0
+C 724 h 8a 0
+C 724 g C>%
+C 725 trace: OX/OY 0 0
+C 725 trace: NX/NY 0 0
+C 725 trace: ORX/ORY 0 0
+C 725 trace: NRX/NRY 0 0
+C 725 h 8c 0
+C 725 g HL(
+C 726 trace: OX/OY 0 0
+C 726 trace: NX/NY 0 0
+C 726 trace: ORX/ORY 0 0
+C 726 trace: NRX/NRY 0 0
+C 726 h 8d 0
+C 726 g DiB
+C 727 trace: OX/OY 0 0
+C 727 trace: NX/NY 0 0
+C 727 trace: ORX/ORY 0 0
+C 727 trace: NRX/NRY 0 0
+C 727 h 8f 0
+C 727 g 6E
+C 728 trace: OX/OY 0 0
+C 728 trace: NX/NY 0 0
+C 728 trace: ORX/ORY 0 0
+C 728 trace: NRX/NRY 0 0
+C 728 h 90 0
+C 728 g G6W
+C 729 trace: OX/OY 0 0
+C 729 trace: NX/NY 0 0
+C 729 trace: ORX/ORY 0 0
+C 729 trace: NRX/NRY 0 0
+C 729 h 92 0
+C 729 g HzM
+C 730 trace: OX/OY 0 0
+C 730 trace: NX/NY 0 0
+C 730 trace: ORX/ORY 0 0
+C 730 trace: NRX/NRY 0 0
+C 730 h 93 0
+C 730 g DeJ
+C 731 trace: OX/OY 0 0
+C 731 trace: NX/NY 0 0
+C 731 trace: ORX/ORY 0 0
+C 731 trace: NRX/NRY 0 0
+C 731 h 95 0
+C 731 g BJ$
+C 732 trace: OX/OY 0 0
+C 732 trace: NX/NY 0 0
+C 732 trace: ORX/ORY 0 0
+C 732 trace: NRX/NRY 0 0
+C 732 h 96 0
+C 732 g @f
+C 733 trace: OX/OY 0 0
+C 733 trace: NX/NY 0 0
+C 733 trace: ORX/ORY 0 0
+C 733 trace: NRX/NRY 0 0
+C 733 h 98 0
+C 733 g Eq/
+C 734 trace: OX/OY 0 0
+C 734 trace: NX/NY 0 0
+C 734 trace: ORX/ORY 0 0
+C 734 trace: NRX/NRY 0 0
+C 734 g F&C
+D 734 Up
+C 735 trace: OX/OY 0 0
+C 735 trace: NX/NY 0 -176
+C 735 trace: ORX/ORY 0 0
+C 735 trace: NRX/NRY 0 -176
+C 735 g Bg1
+C 736 scr=17
+R 736 0 257 1688180108
+C 736 trace: OX/OY 0 0
+C 736 trace: NX/NY 0 -176
+C 736 trace: ORX/ORY 0 0
+C 736 trace: NRX/NRY 0 -176
+C 736 g DH.
+C 737 trace: OX/OY 0 0
+C 737 trace: NX/NY 0 -176
+C 737 trace: ORX/ORY 0 0
+C 737 trace: NRX/NRY 0 -176
+C 737 g GSi
+C 738 trace: OX/OY 0 4
+C 738 trace: NX/NY 0 -172
+C 738 trace: ORX/ORY 0 4
+C 738 trace: NRX/NRY 0 -172
+C 738 g v7
+C 739 trace: OX/OY 0 8
+C 739 trace: NX/NY 0 -168
+C 739 trace: ORX/ORY 0 8
+C 739 trace: NRX/NRY 0 -168
+C 739 g G4@
+C 740 trace: OX/OY 0 12
+C 740 trace: NX/NY 0 -164
+C 740 trace: ORX/ORY 0 12
+C 740 trace: NRX/NRY 0 -164
+C 740 g Cs.
+C 741 trace: OX/OY 0 16
+C 741 trace: NX/NY 0 -160
+C 741 trace: ORX/ORY 0 16
+C 741 trace: NRX/NRY 0 -160
+C 741 g FyW
+C 742 trace: OX/OY 0 20
+C 742 trace: NX/NY 0 -156
+C 742 trace: ORX/ORY 0 20
+C 742 trace: NRX/NRY 0 -156
+C 742 g G9t
+C 743 trace: OX/OY 0 24
+C 743 trace: NX/NY 0 -152
+C 743 trace: ORX/ORY 0 24
+C 743 trace: NRX/NRY 0 -152
+C 743 g @c
+C 744 trace: OX/OY 0 28
+C 744 trace: NX/NY 0 -148
+C 744 trace: ORX/ORY 0 28
+C 744 trace: NRX/NRY 0 -148
+C 744 g G%w
+C 745 trace: OX/OY 0 32
+C 745 trace: NX/NY 0 -144
+C 745 trace: ORX/ORY 0 32
+C 745 trace: NRX/NRY 0 -144
+C 745 g G6U
+C 746 trace: OX/OY 0 36
+C 746 trace: NX/NY 0 -140
+C 746 trace: ORX/ORY 0 36
+C 746 trace: NRX/NRY 0 -140
+C 746 g so
+C 747 trace: OX/OY 0 40
+C 747 trace: NX/NY 0 -136
+C 747 trace: ORX/ORY 0 40
+C 747 trace: NRX/NRY 0 -136
+C 747 g HZJ
+C 748 trace: OX/OY 0 44
+C 748 trace: NX/NY 0 -132
+C 748 trace: ORX/ORY 0 44
+C 748 trace: NRX/NRY 0 -132
+C 748 g F!(
+C 749 trace: OX/OY 0 48
+C 749 trace: NX/NY 0 -128
+C 749 trace: ORX/ORY 0 48
+C 749 trace: NRX/NRY 0 -128
+C 749 g Cd`
+C 750 trace: OX/OY 0 52
+C 750 trace: NX/NY 0 -124
+C 750 trace: ORX/ORY 0 52
+C 750 trace: NRX/NRY 0 -124
+C 750 g HUa
+C 751 trace: OX/OY 0 56
+C 751 trace: NX/NY 0 -120
+C 751 trace: ORX/ORY 0 56
+C 751 trace: NRX/NRY 0 -120
+C 751 g DOV
+C 752 trace: OX/OY 0 60
+C 752 trace: NX/NY 0 -116
+C 752 trace: ORX/ORY 0 60
+C 752 trace: NRX/NRY 0 -116
+C 752 g G<*
+C 753 trace: OX/OY 0 64
+C 753 trace: NX/NY 0 -112
+C 753 trace: ORX/ORY 0 64
+C 753 trace: NRX/NRY 0 -112
+C 753 g Coz
+C 754 trace: OX/OY 0 68
+C 754 trace: NX/NY 0 -108
+C 754 trace: ORX/ORY 0 68
+C 754 trace: NRX/NRY 0 -108
+C 754 g GX{
+C 755 trace: OX/OY 0 72
+C 755 trace: NX/NY 0 -104
+C 755 trace: ORX/ORY 0 72
+C 755 trace: NRX/NRY 0 -104
+C 755 g B*&
+C 756 trace: OX/OY 0 76
+C 756 trace: NX/NY 0 -100
+C 756 trace: ORX/ORY 0 76
+C 756 trace: NRX/NRY 0 -100
+C 756 g EBy
+C 757 trace: OX/OY 0 80
+C 757 trace: NX/NY 0 -96
+C 757 trace: ORX/ORY 0 80
+C 757 trace: NRX/NRY 0 -96
+C 757 g Czq
+C 758 trace: OX/OY 0 84
+C 758 trace: NX/NY 0 -92
+C 758 trace: ORX/ORY 0 84
+C 758 trace: NRX/NRY 0 -92
+C 758 g G9Z
+C 759 trace: OX/OY 0 88
+C 759 trace: NX/NY 0 -88
+C 759 trace: ORX/ORY 0 88
+C 759 trace: NRX/NRY 0 -88
+C 759 g EA,
+C 760 trace: OX/OY 0 92
+C 760 trace: NX/NY 0 -84
+C 760 trace: ORX/ORY 0 92
+C 760 trace: NRX/NRY 0 -84
+C 760 g ESo
+C 761 trace: OX/OY 0 96
+C 761 trace: NX/NY 0 -80
+C 761 trace: ORX/ORY 0 96
+C 761 trace: NRX/NRY 0 -80
+C 761 g .M
+C 762 trace: OX/OY 0 100
+C 762 trace: NX/NY 0 -76
+C 762 trace: ORX/ORY 0 100
+C 762 trace: NRX/NRY 0 -76
+C 762 g G>w
+C 763 trace: OX/OY 0 104
+C 763 trace: NX/NY 0 -72
+C 763 trace: ORX/ORY 0 104
+C 763 trace: NRX/NRY 0 -72
+C 763 g D3c
+C 764 trace: OX/OY 0 108
+C 764 trace: NX/NY 0 -68
+C 764 trace: ORX/ORY 0 108
+C 764 trace: NRX/NRY 0 -68
+C 764 g BZC
+C 765 trace: OX/OY 0 112
+C 765 trace: NX/NY 0 -64
+C 765 trace: ORX/ORY 0 112
+C 765 trace: NRX/NRY 0 -64
+C 765 g BLg
+C 766 trace: OX/OY 0 116
+C 766 trace: NX/NY 0 -60
+C 766 trace: ORX/ORY 0 116
+C 766 trace: NRX/NRY 0 -60
+C 766 g C0r
+C 767 trace: OX/OY 0 120
+C 767 trace: NX/NY 0 -56
+C 767 trace: ORX/ORY 0 120
+C 767 trace: NRX/NRY 0 -56
+C 767 g EW^
+C 768 trace: OX/OY 0 124
+C 768 trace: NX/NY 0 -52
+C 768 trace: ORX/ORY 0 124
+C 768 trace: NRX/NRY 0 -52
+C 768 g Ge5
+C 769 trace: OX/OY 0 128
+C 769 trace: NX/NY 0 -48
+C 769 trace: ORX/ORY 0 128
+C 769 trace: NRX/NRY 0 -48
+C 769 g D5(
+C 770 trace: OX/OY 0 132
+C 770 trace: NX/NY 0 -44
+C 770 trace: ORX/ORY 0 132
+C 770 trace: NRX/NRY 0 -44
+C 770 g D=(
+C 771 trace: OX/OY 0 136
+C 771 trace: NX/NY 0 -40
+C 771 trace: ORX/ORY 0 136
+C 771 trace: NRX/NRY 0 -40
+C 771 g B3x
+C 772 trace: OX/OY 0 140
+C 772 trace: NX/NY 0 -36
+C 772 trace: ORX/ORY 0 140
+C 772 trace: NRX/NRY 0 -36
+C 772 g 7c
+C 773 trace: OX/OY 0 144
+C 773 trace: NX/NY 0 -32
+C 773 trace: ORX/ORY 0 144
+C 773 trace: NRX/NRY 0 -32
+C 773 g BZA
+C 774 trace: OX/OY 0 148
+C 774 trace: NX/NY 0 -28
+C 774 trace: ORX/ORY 0 148
+C 774 trace: NRX/NRY 0 -28
+C 774 g Ek+
+C 775 trace: OX/OY 0 152
+C 775 trace: NX/NY 0 -24
+C 775 trace: ORX/ORY 0 152
+C 775 trace: NRX/NRY 0 -24
+C 775 g CJ:
+C 776 trace: OX/OY 0 156
+C 776 trace: NX/NY 0 -20
+C 776 trace: ORX/ORY 0 156
+C 776 trace: NRX/NRY 0 -20
+C 776 g BnP
+C 777 trace: OX/OY 0 160
+C 777 trace: NX/NY 0 -16
+C 777 trace: ORX/ORY 0 160
+C 777 trace: NRX/NRY 0 -16
+C 777 g E`P
+C 778 trace: OX/OY 0 164
+C 778 trace: NX/NY 0 -12
+C 778 trace: ORX/ORY 0 164
+C 778 trace: NRX/NRY 0 -12
+C 778 g Eir
+C 779 trace: OX/OY 0 168
+C 779 trace: NX/NY 0 -8
+C 779 trace: ORX/ORY 0 168
+C 779 trace: NRX/NRY 0 -8
+C 779 g FDf
+C 780 trace: OX/OY 0 172
+C 780 trace: NX/NY 0 -4
+C 780 trace: ORX/ORY 0 172
+C 780 trace: NRX/NRY 0 -4
+C 780 g GJy
+C 781 trace: OX/OY 0 176
+C 781 trace: NX/NY 0 0
+C 781 trace: ORX/ORY 0 176
+C 781 trace: NRX/NRY 0 0
+C 781 g B!g
+C 782 trace: OX/OY 0 176
+C 782 trace: NX/NY 0 0
+C 782 trace: ORX/ORY 0 176
+C 782 trace: NRX/NRY 0 0
+C 782 g GJy
+C 783 trace: OX/OY 0 176
+C 783 trace: NX/NY 0 0
+C 783 trace: ORX/ORY 0 176
+C 783 trace: NRX/NRY 0 0
+C 783 g B!g
+C 784 trace: OX/OY 0 176
+C 784 trace: NX/NY 0 0
+C 784 trace: ORX/ORY 0 176
+C 784 trace: NRX/NRY 0 0
+C 784 g GJy
+C 785 trace: OX/OY 0 176
+C 785 trace: NX/NY 0 0
+C 785 trace: ORX/ORY 0 176
+C 785 trace: NRX/NRY 0 0
+C 785 g B!g
+C 786 trace: OX/OY 0 0
+C 786 trace: NX/NY 0 0
+C 786 trace: ORX/ORY 0 0
+C 786 trace: NRX/NRY 0 0
+C 786 h 99 a0
+C 786 g BMn
+C 787 trace: OX/OY 0 0
+C 787 trace: NX/NY 0 0
+C 787 trace: ORX/ORY 0 0
+C 787 trace: NRX/NRY 0 0
+C 787 h 9a 9f
+C 787 g GS9
+C 788 trace: OX/OY 0 0
+C 788 trace: NX/NY 0 0
+C 788 trace: ORX/ORY 0 0
+C 788 trace: NRX/NRY 0 0
+C 788 h 9b 9e
+C 788 g HFK
+C 789 trace: OX/OY 0 0
+C 789 trace: NX/NY 0 0
+C 789 trace: ORX/ORY 0 0
+C 789 trace: NRX/NRY 0 0
+C 789 h 9c 9d
+C 789 g E"O
+C 790 trace: OX/OY 0 0
+C 790 trace: NX/NY 0 0
+C 790 trace: ORX/ORY 0 0
+C 790 trace: NRX/NRY 0 0
+C 790 h 9d 9c
+C 790 g Ge4
+C 791 trace: OX/OY 0 0
+C 791 trace: NX/NY 0 0
+C 791 trace: ORX/ORY 0 0
+C 791 trace: NRX/NRY 0 0
+C 791 h 9e 9b
+C 791 g Gv>
+C 792 trace: OX/OY 0 0
+C 792 trace: NX/NY 0 0
+C 792 trace: ORX/ORY 0 0
+C 792 trace: NRX/NRY 0 0
+C 792 h 9f 9a
+C 792 g DOX
+C 793 trace: OX/OY 0 0
+C 793 trace: NX/NY 0 0
+C 793 trace: ORX/ORY 0 0
+C 793 trace: NRX/NRY 0 0
+C 793 h a0 99
+C 793 g HJ$
+C 794 trace: OX/OY 0 0
+C 794 trace: NX/NY 0 0
+C 794 trace: ORX/ORY 0 0
+C 794 trace: NRX/NRY 0 0
+C 794 h a1 98
+C 794 g DU8
+C 795 trace: OX/OY 0 0
+C 795 trace: NX/NY 0 0
+C 795 trace: ORX/ORY 0 0
+C 795 trace: NRX/NRY 0 0
+C 795 h a2 96
+C 795 g Bpt
+C 796 trace: OX/OY 0 0
+C 796 trace: NX/NY 0 0
+C 796 trace: ORX/ORY 0 0
+C 796 trace: NRX/NRY 0 0
+C 796 h a4 95
+C 796 g Hqu
+C 797 trace: OX/OY 0 0
+C 797 trace: NX/NY 0 0
+C 797 trace: ORX/ORY 0 0
+C 797 trace: NRX/NRY 0 0
+C 797 h a5 94
+C 797 g E{[
+C 798 trace: OX/OY 0 0
+C 798 trace: NX/NY 0 0
+C 798 trace: ORX/ORY 0 0
+C 798 trace: NRX/NRY 0 0
+C 798 h a6 93
+C 798 g /3
+C 799 trace: OX/OY 0 0
+C 799 trace: NX/NY 0 0
+C 799 trace: ORX/ORY 0 0
+C 799 trace: NRX/NRY 0 0
+C 799 h a7 92
+C 799 g B}^
+C 800 trace: OX/OY 0 0
+C 800 trace: NX/NY 0 0
+C 800 trace: ORX/ORY 0 0
+C 800 trace: NRX/NRY 0 0
+C 800 h a8 91
+C 800 g F*^
+C 801 trace: OX/OY 0 0
+C 801 trace: NX/NY 0 0
+C 801 trace: ORX/ORY 0 0
+C 801 trace: NRX/NRY 0 0
+C 801 h a9 90
+C 801 g C9C
+C 802 trace: OX/OY 0 0
+C 802 trace: NX/NY 0 0
+C 802 trace: ORX/ORY 0 0
+C 802 trace: NRX/NRY 0 0
+C 802 h aa 8f
+C 802 g d{
+C 803 trace: OX/OY 0 0
+C 803 trace: NX/NY 0 0
+C 803 trace: ORX/ORY 0 0
+C 803 trace: NRX/NRY 0 0
+C 803 h ab 8e
+C 803 g F]@
+C 804 trace: OX/OY 0 0
+C 804 trace: NX/NY 0 0
+C 804 trace: ORX/ORY 0 0
+C 804 trace: NRX/NRY 0 0
+C 804 h ac 8d
+C 804 g D3^
+C 805 trace: OX/OY 0 0
+C 805 trace: NX/NY 0 0
+C 805 trace: ORX/ORY 0 0
+C 805 trace: NRX/NRY 0 0
+C 805 h ad 8c
+C 805 g E;S
+C 806 trace: OX/OY 0 0
+C 806 trace: NX/NY 0 0
+C 806 trace: ORX/ORY 0 0
+C 806 trace: NRX/NRY 0 0
+C 806 h ae 8b
+C 806 g C)k
+C 807 trace: OX/OY 0 0
+C 807 trace: NX/NY 0 0
+C 807 trace: ORX/ORY 0 0
+C 807 trace: NRX/NRY 0 0
+C 807 h af 8a
+C 807 g BXC
+C 808 trace: OX/OY 0 0
+C 808 trace: NX/NY 0 0
+C 808 trace: ORX/ORY 0 0
+C 808 trace: NRX/NRY 0 0
+C 808 h b0 89
+C 808 g BFu
+C 809 trace: OX/OY 0 0
+C 809 trace: NX/NY 0 0
+C 809 trace: ORX/ORY 0 0
+C 809 trace: NRX/NRY 0 0
+C 809 h b1 88
+C 809 g Ehn
+C 810 trace: OX/OY 0 0
+C 810 trace: NX/NY 0 0
+C 810 trace: ORX/ORY 0 0
+C 810 trace: NRX/NRY 0 0
+C 810 h b2 87
+C 810 g @.
+C 811 trace: OX/OY 0 0
+C 811 trace: NX/NY 0 0
+C 811 trace: ORX/ORY 0 0
+C 811 trace: NRX/NRY 0 0
+C 811 h b3 85
+C 811 g BgW
+C 812 trace: OX/OY 0 0
+C 812 trace: NX/NY 0 0
+C 812 trace: ORX/ORY 0 0
+C 812 trace: NRX/NRY 0 0
+C 812 h b4 84
+C 812 g G4#
+C 813 trace: OX/OY 0 0
+C 813 trace: NX/NY 0 0
+C 813 trace: ORX/ORY 0 0
+C 813 trace: NRX/NRY 0 0
+C 813 h b6 83
+C 813 g By]
+C 814 trace: OX/OY 0 0
+C 814 trace: NX/NY 0 0
+C 814 trace: ORX/ORY 0 0
+C 814 trace: NRX/NRY 0 0
+C 814 h b7 82
+C 814 g G2x
+C 815 trace: OX/OY 0 0
+C 815 trace: NX/NY 0 0
+C 815 trace: ORX/ORY 0 0
+C 815 trace: NRX/NRY 0 0
+C 815 h b8 81
+C 815 g GDZ
+C 816 trace: OX/OY 0 0
+C 816 trace: NX/NY 0 0
+C 816 trace: ORX/ORY 0 0
+C 816 trace: NRX/NRY 0 0
+C 816 h b9 80
+C 816 g Ey_
+C 817 trace: OX/OY 0 0
+C 817 trace: NX/NY 0 0
+C 817 trace: ORX/ORY 0 0
+C 817 trace: NRX/NRY 0 0
+C 817 h ba 7f
+C 817 g EIY
+C 818 trace: OX/OY 0 0
+C 818 trace: NX/NY 0 0
+C 818 trace: ORX/ORY 0 0
+C 818 trace: NRX/NRY 0 0
+C 818 h bb 7e
+C 818 g Cu4
+C 819 trace: OX/OY 0 0
+C 819 trace: NX/NY 0 0
+C 819 trace: ORX/ORY 0 0
+C 819 trace: NRX/NRY 0 0
+C 819 h bc 7d
+C 819 g n#
+C 820 trace: OX/OY 0 0
+C 820 trace: NX/NY 0 0
+C 820 trace: ORX/ORY 0 0
+C 820 trace: NRX/NRY 0 0
+C 820 h bd 7c
+C 820 g DAz
+C 821 trace: OX/OY 0 0
+C 821 trace: NX/NY 0 0
+C 821 trace: ORX/ORY 0 0
+C 821 trace: NRX/NRY 0 0
+C 821 h be 7b
+C 821 g FWp
+C 822 trace: OX/OY 0 0
+C 822 trace: NX/NY 0 0
+C 822 trace: ORX/ORY 0 0
+C 822 trace: NRX/NRY 0 0
+C 822 h bf 7a
+C 822 g w,
+C 823 trace: OX/OY 0 0
+C 823 trace: NX/NY 0 0
+C 823 trace: ORX/ORY 0 0
+C 823 trace: NRX/NRY 0 0
+C 823 h c0 79
+C 823 g CA|
+C 824 trace: OX/OY 0 0
+C 824 trace: NX/NY 0 0
+C 824 trace: ORX/ORY 0 0
+C 824 trace: NRX/NRY 0 0
+C 824 h c1 78
+C 824 g BIE
+C 825 trace: OX/OY 0 0
+C 825 trace: NX/NY 0 0
+C 825 trace: ORX/ORY 0 0
+C 825 trace: NRX/NRY 0 0
+C 825 h c2 77
+C 825 g G6U
+C 826 trace: OX/OY 0 0
+C 826 trace: NX/NY 0 0
+C 826 trace: ORX/ORY 0 0
+C 826 trace: NRX/NRY 0 0
+C 826 h c3 76
+C 826 g DBO
+C 827 trace: OX/OY 0 0
+C 827 trace: NX/NY 0 0
+C 827 trace: ORX/ORY 0 0
+C 827 trace: NRX/NRY 0 0
+C 827 h c4 75
+C 827 g Hrm
+C 828 trace: OX/OY 0 0
+C 828 trace: NX/NY 0 0
+C 828 trace: ORX/ORY 0 0
+C 828 trace: NRX/NRY 0 0
+C 828 h c5 73
+C 828 g Dz`
+C 829 trace: OX/OY 0 0
+C 829 trace: NX/NY 0 0
+C 829 trace: ORX/ORY 0 0
+C 829 trace: NRX/NRY 0 0
+C 829 h c7 72
+C 829 g G<D
+C 830 trace: OX/OY 0 0
+C 830 trace: NX/NY 0 0
+C 830 trace: ORX/ORY 0 0
+C 830 trace: NRX/NRY 0 0
+C 830 h c8 71
+C 830 g B~b
+C 831 trace: OX/OY 0 0
+C 831 trace: NX/NY 0 0
+C 831 trace: ORX/ORY 0 0
+C 831 trace: NRX/NRY 0 0
+C 831 h c9 70
+C 831 g B[e
+C 832 trace: OX/OY 0 0
+C 832 trace: NX/NY 0 0
+C 832 trace: ORX/ORY 0 0
+C 832 trace: NRX/NRY 0 0
+C 832 h ca 6f
+C 832 g Bc+
+C 833 trace: OX/OY 0 0
+C 833 trace: NX/NY 0 0
+C 833 trace: ORX/ORY 0 0
+C 833 trace: NRX/NRY 0 0
+C 833 h cb 6e
+C 833 g CWF
+C 834 trace: OX/OY 0 0
+C 834 trace: NX/NY 0 0
+C 834 trace: ORX/ORY 0 0
+C 834 trace: NRX/NRY 0 0
+C 834 h cc 6d
+C 834 g CO
+C 835 trace: OX/OY 0 0
+C 835 trace: NX/NY 0 0
+C 835 trace: ORX/ORY 0 0
+C 835 trace: NRX/NRY 0 0
+C 835 h cd 6c
+C 835 g F|/
+C 836 trace: OX/OY 0 0
+C 836 trace: NX/NY 0 0
+C 836 trace: ORX/ORY 0 0
+C 836 trace: NRX/NRY 0 0
+C 836 h ce 6b
+C 836 g GD,
+C 837 trace: OX/OY 0 0
+C 837 trace: NX/NY 0 0
+C 837 trace: ORX/ORY 0 0
+C 837 trace: NRX/NRY 0 0
+C 837 h cf 6a
+C 837 g 2e
+C 838 trace: OX/OY 0 0
+C 838 trace: NX/NY 0 0
+C 838 trace: ORX/ORY 0 0
+C 838 trace: NRX/NRY 0 0
+C 838 h d0 69
+C 838 g CM6
+C 839 trace: OX/OY 0 0
+C 839 trace: NX/NY 0 0
+C 839 trace: ORX/ORY 0 0
+C 839 trace: NRX/NRY 0 0
+C 839 h d1 68
+C 839 g G@+
+C 840 trace: OX/OY 0 0
+C 840 trace: NX/NY 0 0
+C 840 trace: ORX/ORY 0 0
+C 840 trace: NRX/NRY 0 0
+C 840 h d2 67
+C 840 g DM`
+C 841 trace: OX/OY 0 0
+C 841 trace: NX/NY 0 0
+C 841 trace: ORX/ORY 0 0
+C 841 trace: NRX/NRY 0 0
+C 841 h d3 66
+C 841 g B#s
+C 842 trace: OX/OY 0 0
+C 842 trace: NX/NY 0 0
+C 842 trace: ORX/ORY 0 0
+C 842 trace: NRX/NRY 0 0
+C 842 h d4 65
+C 842 g E,2
+C 843 trace: OX/OY 0 0
+C 843 trace: NX/NY 0 0
+C 843 trace: ORX/ORY 0 0
+C 843 trace: NRX/NRY 0 0
+C 843 h d5 64
+C 843 g Bd*
+C 844 trace: OX/OY 0 0
+C 844 trace: NX/NY 0 0
+C 844 trace: ORX/ORY 0 0
+C 844 trace: NRX/NRY 0 0
+C 844 h d6 62
+C 844 g rw
+C 845 trace: OX/OY 0 0
+C 845 trace: NX/NY 0 0
+C 845 trace: ORX/ORY 0 0
+C 845 trace: NRX/NRY 0 0
+C 845 h d7 61
+C 845 g CE
+C 846 trace: OX/OY 0 0
+C 846 trace: NX/NY 0 0
+C 846 trace: ORX/ORY 0 0
+C 846 trace: NRX/NRY 0 0
+C 846 h d9 60
+C 846 g ji
+C 847 trace: OX/OY 0 0
+C 847 trace: NX/NY 0 0
+C 847 trace: ORX/ORY 0 0
+C 847 trace: NRX/NRY 0 0
+C 847 h da 5f
+C 847 g B""
+C 848 trace: OX/OY 0 0
+C 848 trace: NX/NY 0 0
+C 848 trace: ORX/ORY 0 0
+C 848 trace: NRX/NRY 0 0
+C 848 h db 5e
+C 848 g 3/
+C 849 trace: OX/OY 0 0
+C 849 trace: NX/NY 0 0
+C 849 trace: ORX/ORY 0 0
+C 849 trace: NRX/NRY 0 0
+C 849 h dc 5d
+C 849 g HFL
+C 850 trace: OX/OY 0 0
+C 850 trace: NX/NY 0 0
+C 850 trace: ORX/ORY 0 0
+C 850 trace: NRX/NRY 0 0
+C 850 h dd 5c
+C 850 g Dl;
+C 851 trace: OX/OY 0 0
+C 851 trace: NX/NY 0 0
+C 851 trace: ORX/ORY 0 0
+C 851 trace: NRX/NRY 0 0
+C 851 h de 5b
+C 851 g B>~
+C 852 trace: OX/OY 0 0
+C 852 trace: NX/NY 0 0
+C 852 trace: ORX/ORY 0 0
+C 852 trace: NRX/NRY 0 0
+C 852 h df 5a
+C 852 g G[:
+C 853 trace: OX/OY 0 0
+C 853 trace: NX/NY 0 0
+C 853 trace: ORX/ORY 0 0
+C 853 trace: NRX/NRY 0 0
+C 853 h e0 5a
+C 853 g Ewc
+U 853 Up
+C 854 trace: OX/OY 0 0
+C 854 trace: NX/NY 0 0
+C 854 trace: ORX/ORY 0 0
+C 854 trace: NRX/NRY 0 0
+C 854 h e2 5a
+C 854 g E2B
+C 855 trace: OX/OY 0 0
+C 855 trace: NX/NY 0 0
+C 855 trace: ORX/ORY 0 0
+C 855 trace: NRX/NRY 0 0
+C 855 h e3 5a
+C 855 g B_2
+C 856 trace: OX/OY 0 0
+C 856 trace: NX/NY 0 0
+C 856 trace: ORX/ORY 0 0
+C 856 trace: NRX/NRY 0 0
+C 856 h e5 5a
+C 856 g F@.
+C 857 trace: OX/OY 0 0
+C 857 trace: NX/NY 0 0
+C 857 trace: ORX/ORY 0 0
+C 857 trace: NRX/NRY 0 0
+C 857 h e6 5a
+C 857 g F2V
+C 858 trace: OX/OY 0 0
+C 858 trace: NX/NY 0 0
+C 858 trace: ORX/ORY 0 0
+C 858 trace: NRX/NRY 0 0
+C 858 h e8 5a
+C 858 g E#j
+C 859 trace: OX/OY 0 0
+C 859 trace: NX/NY 0 0
+C 859 trace: ORX/ORY 0 0
+C 859 trace: NRX/NRY 0 0
+C 859 h e9 5a
+C 859 g Gla
+C 860 trace: OX/OY 0 0
+C 860 trace: NX/NY 0 0
+C 860 trace: ORX/ORY 0 0
+C 860 trace: NRX/NRY 0 0
+C 860 h eb 5a
+C 860 g Gvd
+C 861 trace: OX/OY 0 0
+C 861 trace: NX/NY 0 0
+C 861 trace: ORX/ORY 0 0
+C 861 trace: NRX/NRY 0 0
+C 861 h ec 5a
+C 861 g C7k
+C 862 trace: OX/OY 0 0
+C 862 trace: NX/NY 0 0
+C 862 trace: ORX/ORY 0 0
+C 862 trace: NRX/NRY 0 0
+C 862 h ee 5a
+C 862 g BbE
+C 863 trace: OX/OY 0 0
+C 863 trace: NX/NY 0 0
+C 863 trace: ORX/ORY 0 0
+C 863 trace: NRX/NRY 0 0
+C 863 h ef 5a
+C 863 g Hg)
+C 864 trace: OX/OY 0 0
+C 864 trace: NX/NY 0 0
+C 864 trace: ORX/ORY 0 0
+C 864 trace: NRX/NRY 0 0
+C 864 g DJ>
+C 865 trace: OX/OY 0 0
+C 865 trace: NX/NY 256 0
+C 865 trace: ORX/ORY 0 0
+C 865 trace: NRX/NRY 256 0
+C 865 g Db"
+C 866 scr=18
+R 866 0 257 1688180110
+C 866 trace: OX/OY 0 0
+C 866 trace: NX/NY 256 0
+C 866 trace: ORX/ORY 0 0
+C 866 trace: NRX/NRY 256 0
+C 866 g Gw@
+C 867 trace: OX/OY 0 0
+C 867 trace: NX/NY 256 0
+C 867 trace: ORX/ORY 0 0
+C 867 trace: NRX/NRY 256 0
+C 867 g B;=
+C 868 trace: OX/OY -4 0
+C 868 trace: NX/NY 252 0
+C 868 trace: ORX/ORY -4 0
+C 868 trace: NRX/NRY 252 0
+C 868 g :6
+C 869 trace: OX/OY -8 0
+C 869 trace: NX/NY 248 0
+C 869 trace: ORX/ORY -8 0
+C 869 trace: NRX/NRY 248 0
+C 869 g D}t
+C 870 trace: OX/OY -12 0
+C 870 trace: NX/NY 244 0
+C 870 trace: ORX/ORY -12 0
+C 870 trace: NRX/NRY 244 0
+C 870 g E2i
+C 871 trace: OX/OY -16 0
+C 871 trace: NX/NY 240 0
+C 871 trace: ORX/ORY -16 0
+C 871 trace: NRX/NRY 240 0
+C 871 g EQ2
+C 872 trace: OX/OY -20 0
+C 872 trace: NX/NY 236 0
+C 872 trace: ORX/ORY -20 0
+C 872 trace: NRX/NRY 236 0
+C 872 g E)T
+C 873 trace: OX/OY -24 0
+C 873 trace: NX/NY 232 0
+C 873 trace: ORX/ORY -24 0
+C 873 trace: NRX/NRY 232 0
+C 873 g G&}
+C 874 trace: OX/OY -28 0
+C 874 trace: NX/NY 228 0
+C 874 trace: ORX/ORY -28 0
+C 874 trace: NRX/NRY 228 0
+C 874 g DS(
+C 875 trace: OX/OY -32 0
+C 875 trace: NX/NY 224 0
+C 875 trace: ORX/ORY -32 0
+C 875 trace: NRX/NRY 224 0
+C 875 g a}
+C 876 trace: OX/OY -36 0
+C 876 trace: NX/NY 220 0
+C 876 trace: ORX/ORY -36 0
+C 876 trace: NRX/NRY 220 0
+C 876 g 91
+C 877 trace: OX/OY -40 0
+C 877 trace: NX/NY 216 0
+C 877 trace: ORX/ORY -40 0
+C 877 trace: NRX/NRY 216 0
+C 877 g G`c
+C 878 trace: OX/OY -44 0
+C 878 trace: NX/NY 212 0
+C 878 trace: ORX/ORY -44 0
+C 878 trace: NRX/NRY 212 0
+C 878 g C5#
+C 879 trace: OX/OY -48 0
+C 879 trace: NX/NY 208 0
+C 879 trace: ORX/ORY -48 0
+C 879 trace: NRX/NRY 208 0
+C 879 g Dwc
+C 880 trace: OX/OY -52 0
+C 880 trace: NX/NY 204 0
+C 880 trace: ORX/ORY -52 0
+C 880 trace: NRX/NRY 204 0
+C 880 g DfY
+C 881 trace: OX/OY -56 0
+C 881 trace: NX/NY 200 0
+C 881 trace: ORX/ORY -56 0
+C 881 trace: NRX/NRY 200 0
+C 881 g Gp;
+C 882 trace: OX/OY -60 0
+C 882 trace: NX/NY 196 0
+C 882 trace: ORX/ORY -60 0
+C 882 trace: NRX/NRY 196 0
+C 882 g HNy
+C 883 trace: OX/OY -64 0
+C 883 trace: NX/NY 192 0
+C 883 trace: ORX/ORY -64 0
+C 883 trace: NRX/NRY 192 0
+C 883 g H<R
+C 884 trace: OX/OY -68 0
+C 884 trace: NX/NY 188 0
+C 884 trace: ORX/ORY -68 0
+C 884 trace: NRX/NRY 188 0
+C 884 g BfH
+C 885 trace: OX/OY -72 0
+C 885 trace: NX/NY 184 0
+C 885 trace: ORX/ORY -72 0
+C 885 trace: NRX/NRY 184 0
+C 885 g Hx~
+C 886 trace: OX/OY -76 0
+C 886 trace: NX/NY 180 0
+C 886 trace: ORX/ORY -76 0
+C 886 trace: NRX/NRY 180 0
+C 886 g FL&
+C 887 trace: OX/OY -80 0
+C 887 trace: NX/NY 176 0
+C 887 trace: ORX/ORY -80 0
+C 887 trace: NRX/NRY 176 0
+C 887 g C%.
+C 888 trace: OX/OY -84 0
+C 888 trace: NX/NY 172 0
+C 888 trace: ORX/ORY -84 0
+C 888 trace: NRX/NRY 172 0
+C 888 g C:q
+C 889 trace: OX/OY -88 0
+C 889 trace: NX/NY 168 0
+C 889 trace: ORX/ORY -88 0
+C 889 trace: NRX/NRY 168 0
+C 889 g Gj4
+C 890 trace: OX/OY -92 0
+C 890 trace: NX/NY 164 0
+C 890 trace: ORX/ORY -92 0
+C 890 trace: NRX/NRY 164 0
+C 890 g HX?
+C 891 trace: OX/OY -96 0
+C 891 trace: NX/NY 160 0
+C 891 trace: ORX/ORY -96 0
+C 891 trace: NRX/NRY 160 0
+C 891 g H[a
+C 892 trace: OX/OY -100 0
+C 892 trace: NX/NY 156 0
+C 892 trace: ORX/ORY -100 0
+C 892 trace: NRX/NRY 156 0
+C 892 g H#0
+C 893 trace: OX/OY -104 0
+C 893 trace: NX/NY 152 0
+C 893 trace: ORX/ORY -104 0
+C 893 trace: NRX/NRY 152 0
+C 893 g EL~
+C 894 trace: OX/OY -108 0
+C 894 trace: NX/NY 148 0
+C 894 trace: ORX/ORY -108 0
+C 894 trace: NRX/NRY 148 0
+C 894 g H/H
+C 895 trace: OX/OY -112 0
+C 895 trace: NX/NY 144 0
+C 895 trace: ORX/ORY -112 0
+C 895 trace: NRX/NRY 144 0
+C 895 g HO5
+C 896 trace: OX/OY -116 0
+C 896 trace: NX/NY 140 0
+C 896 trace: ORX/ORY -116 0
+C 896 trace: NRX/NRY 140 0
+C 896 g dP
+C 897 trace: OX/OY -120 0
+C 897 trace: NX/NY 136 0
+C 897 trace: ORX/ORY -120 0
+C 897 trace: NRX/NRY 136 0
+C 897 g HkJ
+C 898 trace: OX/OY -124 0
+C 898 trace: NX/NY 132 0
+C 898 trace: ORX/ORY -124 0
+C 898 trace: NRX/NRY 132 0
+C 898 g CW;
+C 899 trace: OX/OY -128 0
+C 899 trace: NX/NY 128 0
+C 899 trace: ORX/ORY -128 0
+C 899 trace: NRX/NRY 128 0
+C 899 g F|/
+C 900 trace: OX/OY -132 0
+C 900 trace: NX/NY 124 0
+C 900 trace: ORX/ORY -132 0
+C 900 trace: NRX/NRY 124 0
+C 900 g EY(
+C 901 trace: OX/OY -136 0
+C 901 trace: NX/NY 120 0
+C 901 trace: ORX/ORY -136 0
+C 901 trace: NRX/NRY 120 0
+C 901 g DcO
+C 902 trace: OX/OY -140 0
+C 902 trace: NX/NY 116 0
+C 902 trace: ORX/ORY -140 0
+C 902 trace: NRX/NRY 116 0
+C 902 g g3
+C 903 trace: OX/OY -144 0
+C 903 trace: NX/NY 112 0
+C 903 trace: ORX/ORY -144 0
+C 903 trace: NRX/NRY 112 0
+C 903 g |P
+C 904 trace: OX/OY -148 0
+C 904 trace: NX/NY 108 0
+C 904 trace: ORX/ORY -148 0
+C 904 trace: NRX/NRY 108 0
+C 904 g BL8
+C 905 trace: OX/OY -152 0
+C 905 trace: NX/NY 104 0
+C 905 trace: ORX/ORY -152 0
+C 905 trace: NRX/NRY 104 0
+C 905 g H7v
+C 906 trace: OX/OY -156 0
+C 906 trace: NX/NY 100 0
+C 906 trace: ORX/ORY -156 0
+C 906 trace: NRX/NRY 100 0
+C 906 g nu
+C 907 trace: OX/OY -160 0
+C 907 trace: NX/NY 96 0
+C 907 trace: ORX/ORY -160 0
+C 907 trace: NRX/NRY 96 0
+C 907 g Ht_
+C 908 trace: OX/OY -164 0
+C 908 trace: NX/NY 92 0
+C 908 trace: ORX/ORY -164 0
+C 908 trace: NRX/NRY 92 0
+C 908 g D$R
+C 909 trace: OX/OY -168 0
+C 909 trace: NX/NY 88 0
+C 909 trace: ORX/ORY -168 0
+C 909 trace: NRX/NRY 88 0
+C 909 g Bv:
+C 910 trace: OX/OY -172 0
+C 910 trace: NX/NY 84 0
+C 910 trace: ORX/ORY -172 0
+C 910 trace: NRX/NRY 84 0
+C 910 g B[n
+C 911 trace: OX/OY -176 0
+C 911 trace: NX/NY 80 0
+C 911 trace: ORX/ORY -176 0
+C 911 trace: NRX/NRY 80 0
+C 911 g C0`
+C 912 trace: OX/OY -180 0
+C 912 trace: NX/NY 76 0
+C 912 trace: ORX/ORY -180 0
+C 912 trace: NRX/NRY 76 0
+C 912 g Go)
+C 913 trace: OX/OY -184 0
+C 913 trace: NX/NY 72 0
+C 913 trace: ORX/ORY -184 0
+C 913 trace: NRX/NRY 72 0
+C 913 g DNL
+C 914 trace: OX/OY -188 0
+C 914 trace: NX/NY 68 0
+C 914 trace: ORX/ORY -188 0
+C 914 trace: NRX/NRY 68 0
+C 914 g Bp?
+C 915 trace: OX/OY -192 0
+C 915 trace: NX/NY 64 0
+C 915 trace: ORX/ORY -192 0
+C 915 trace: NRX/NRY 64 0
+C 915 g w
+C 916 trace: OX/OY -196 0
+C 916 trace: NX/NY 60 0
+C 916 trace: ORX/ORY -196 0
+C 916 trace: NRX/NRY 60 0
+C 916 g Fs~
+C 917 trace: OX/OY -200 0
+C 917 trace: NX/NY 56 0
+C 917 trace: ORX/ORY -200 0
+C 917 trace: NRX/NRY 56 0
+C 917 g 1u
+C 918 trace: OX/OY -204 0
+C 918 trace: NX/NY 52 0
+C 918 trace: ORX/ORY -204 0
+C 918 trace: NRX/NRY 52 0
+C 918 g EzN
+C 919 trace: OX/OY -208 0
+C 919 trace: NX/NY 48 0
+C 919 trace: ORX/ORY -208 0
+C 919 trace: NRX/NRY 48 0
+C 919 g F<J
+C 920 trace: OX/OY -212 0
+C 920 trace: NX/NY 44 0
+C 920 trace: ORX/ORY -212 0
+C 920 trace: NRX/NRY 44 0
+C 920 g E`O
+C 921 trace: OX/OY -216 0
+C 921 trace: NX/NY 40 0
+C 921 trace: ORX/ORY -216 0
+C 921 trace: NRX/NRY 40 0
+C 921 g Gm7
+C 922 trace: OX/OY -220 0
+C 922 trace: NX/NY 36 0
+C 922 trace: ORX/ORY -220 0
+C 922 trace: NRX/NRY 36 0
+C 922 g Ff@
+C 923 trace: OX/OY -224 0
+C 923 trace: NX/NY 32 0
+C 923 trace: ORX/ORY -224 0
+C 923 trace: NRX/NRY 32 0
+C 923 g Uo
+C 924 trace: OX/OY -228 0
+C 924 trace: NX/NY 28 0
+C 924 trace: ORX/ORY -228 0
+C 924 trace: NRX/NRY 28 0
+C 924 g Frg
+C 925 trace: OX/OY -232 0
+C 925 trace: NX/NY 24 0
+C 925 trace: ORX/ORY -232 0
+C 925 trace: NRX/NRY 24 0
+C 925 g EDx
+C 926 trace: OX/OY -236 0
+C 926 trace: NX/NY 20 0
+C 926 trace: ORX/ORY -236 0
+C 926 trace: NRX/NRY 20 0
+C 926 g BMk
+C 927 trace: OX/OY -240 0
+C 927 trace: NX/NY 16 0
+C 927 trace: ORX/ORY -240 0
+C 927 trace: NRX/NRY 16 0
+C 927 g EKh
+C 928 trace: OX/OY -244 0
+C 928 trace: NX/NY 12 0
+C 928 trace: ORX/ORY -244 0
+C 928 trace: NRX/NRY 12 0
+C 928 g H:<
+C 929 trace: OX/OY -248 0
+C 929 trace: NX/NY 8 0
+C 929 trace: ORX/ORY -248 0
+C 929 trace: NRX/NRY 8 0
+C 929 g Fi=
+C 930 trace: OX/OY -252 0
+C 930 trace: NX/NY 4 0
+C 930 trace: ORX/ORY -252 0
+C 930 trace: NRX/NRY 4 0
+C 930 g E1a
+C 931 trace: OX/OY -256 0
+C 931 trace: NX/NY 0 0
+C 931 trace: ORX/ORY -256 0
+C 931 trace: NRX/NRY 0 0
+C 931 g $!
+C 932 trace: OX/OY 0 0
+C 932 trace: NX/NY 0 0
+C 932 trace: ORX/ORY 0 0
+C 932 trace: NRX/NRY 0 0
+C 932 h 0 5a
+C 932 g BEm
+C 933 trace: OX/OY 0 0
+C 933 trace: NX/NY 0 0
+C 933 trace: ORX/ORY 0 0
+C 933 trace: NRX/NRY 0 0
+C 933 h 0 5c
+C 933 g }g
+D 933 Down
+U 933 Right
+C 934 trace: OX/OY 0 0
+C 934 trace: NX/NY 0 0
+C 934 trace: ORX/ORY 0 0
+C 934 trace: NRX/NRY 0 0
+C 934 h 0 5d
+C 934 g F]y
+C 935 trace: OX/OY 0 0
+C 935 trace: NX/NY 0 0
+C 935 trace: ORX/ORY 0 0
+C 935 trace: NRX/NRY 0 0
+C 935 h 0 5f
+C 935 g E_h
+C 936 trace: OX/OY 0 0
+C 936 trace: NX/NY 0 0
+C 936 trace: ORX/ORY 0 0
+C 936 trace: NRX/NRY 0 0
+C 936 h 0 60
+C 936 g FX1
+C 937 trace: OX/OY 0 0
+C 937 trace: NX/NY 0 0
+C 937 trace: ORX/ORY 0 0
+C 937 trace: NRX/NRY 0 0
+C 937 h 0 62
+C 937 g Dqk
+C 938 trace: OX/OY 0 0
+C 938 trace: NX/NY 0 0
+C 938 trace: ORX/ORY 0 0
+C 938 trace: NRX/NRY 0 0
+C 938 h 0 63
+C 938 g Gkp
+C 939 trace: OX/OY 0 0
+C 939 trace: NX/NY 0 0
+C 939 trace: ORX/ORY 0 0
+C 939 trace: NRX/NRY 0 0
+C 939 h 0 65
+C 939 g Fsf
+C 940 trace: OX/OY 0 0
+C 940 trace: NX/NY 0 0
+C 940 trace: ORX/ORY 0 0
+C 940 trace: NRX/NRY 0 0
+C 940 h 0 66
+C 940 g FHC
+C 941 trace: OX/OY 0 0
+C 941 trace: NX/NY 0 0
+C 941 trace: ORX/ORY 0 0
+C 941 trace: NRX/NRY 0 0
+C 941 h 0 68
+C 941 g Hu{
+C 942 trace: OX/OY 0 0
+C 942 trace: NX/NY 0 0
+C 942 trace: ORX/ORY 0 0
+C 942 trace: NRX/NRY 0 0
+C 942 h 0 69
+C 942 g GHE
+C 943 trace: OX/OY 0 0
+C 943 trace: NX/NY 0 0
+C 943 trace: ORX/ORY 0 0
+C 943 trace: NRX/NRY 0 0
+C 943 h 0 6b
+C 943 g EC:
+C 944 trace: OX/OY 0 0
+C 944 trace: NX/NY 0 0
+C 944 trace: ORX/ORY 0 0
+C 944 trace: NRX/NRY 0 0
+C 944 h 0 6c
+C 944 g Hg_
+C 945 trace: OX/OY 0 0
+C 945 trace: NX/NY 0 0
+C 945 trace: ORX/ORY 0 0
+C 945 trace: NRX/NRY 0 0
+C 945 h 0 6e
+C 945 g E%K
+C 946 trace: OX/OY 0 0
+C 946 trace: NX/NY 0 0
+C 946 trace: ORX/ORY 0 0
+C 946 trace: NRX/NRY 0 0
+C 946 h 0 6f
+C 946 g Ef;
+C 947 trace: OX/OY 0 0
+C 947 trace: NX/NY 0 0
+C 947 trace: ORX/ORY 0 0
+C 947 trace: NRX/NRY 0 0
+C 947 h 0 71
+C 947 g Cot
+C 948 trace: OX/OY 0 0
+C 948 trace: NX/NY 0 0
+C 948 trace: ORX/ORY 0 0
+C 948 trace: NRX/NRY 0 0
+C 948 h 0 72
+C 948 g Fy}
+C 949 trace: OX/OY 0 0
+C 949 trace: NX/NY 0 0
+C 949 trace: ORX/ORY 0 0
+C 949 trace: NRX/NRY 0 0
+C 949 h 0 74
+C 949 g CgD
+C 950 trace: OX/OY 0 0
+C 950 trace: NX/NY 0 0
+C 950 trace: ORX/ORY 0 0
+C 950 trace: NRX/NRY 0 0
+C 950 h 0 75
+C 950 g BlT
+C 951 trace: OX/OY 0 0
+C 951 trace: NX/NY 0 0
+C 951 trace: ORX/ORY 0 0
+C 951 trace: NRX/NRY 0 0
+C 951 h 0 77
+C 951 g GA@
+C 952 trace: OX/OY 0 0
+C 952 trace: NX/NY 0 0
+C 952 trace: ORX/ORY 0 0
+C 952 trace: NRX/NRY 0 0
+C 952 h 0 78
+C 952 g G/x
+C 953 trace: OX/OY 0 0
+C 953 trace: NX/NY 0 0
+C 953 trace: ORX/ORY 0 0
+C 953 trace: NRX/NRY 0 0
+C 953 h 0 7a
+C 953 g G{c
+C 954 trace: OX/OY 0 0
+C 954 trace: NX/NY 0 0
+C 954 trace: ORX/ORY 0 0
+C 954 trace: NRX/NRY 0 0
+C 954 h 0 7b
+C 954 g Z(
+C 955 trace: OX/OY 0 0
+C 955 trace: NX/NY 0 0
+C 955 trace: ORX/ORY 0 0
+C 955 trace: NRX/NRY 0 0
+C 955 h 0 7d
+C 955 g FL
+C 956 trace: OX/OY 0 0
+C 956 trace: NX/NY 0 0
+C 956 trace: ORX/ORY 0 0
+C 956 trace: NRX/NRY 0 0
+C 956 h 0 7e
+C 956 g CpU
+C 957 trace: OX/OY 0 0
+C 957 trace: NX/NY 0 0
+C 957 trace: ORX/ORY 0 0
+C 957 trace: NRX/NRY 0 0
+C 957 h 0 80
+C 957 g Dna
+C 958 trace: OX/OY 0 0
+C 958 trace: NX/NY 0 0
+C 958 trace: ORX/ORY 0 0
+C 958 trace: NRX/NRY 0 0
+C 958 h 0 81
+C 958 g ExV
+C 959 trace: OX/OY 0 0
+C 959 trace: NX/NY 0 0
+C 959 trace: ORX/ORY 0 0
+C 959 trace: NRX/NRY 0 0
+C 959 h 0 83
+C 959 g C=K
+C 960 trace: OX/OY 0 0
+C 960 trace: NX/NY 0 0
+C 960 trace: ORX/ORY 0 0
+C 960 trace: NRX/NRY 0 0
+C 960 h 0 84
+C 960 g 3k
+C 961 trace: OX/OY 0 0
+C 961 trace: NX/NY 0 0
+C 961 trace: ORX/ORY 0 0
+C 961 trace: NRX/NRY 0 0
+C 961 h 0 86
+C 961 g F6S
+C 962 trace: OX/OY 0 0
+C 962 trace: NX/NY 0 0
+C 962 trace: ORX/ORY 0 0
+C 962 trace: NRX/NRY 0 0
+C 962 h 0 87
+C 962 g GG6
+C 963 trace: OX/OY 0 0
+C 963 trace: NX/NY 0 0
+C 963 trace: ORX/ORY 0 0
+C 963 trace: NRX/NRY 0 0
+C 963 g r&
+U 963 Down
+C 964 trace: OX/OY 0 0
+C 964 trace: NX/NY 0 0
+C 964 trace: ORX/ORY 0 0
+C 964 trace: NRX/NRY 0 0
+C 964 g GG6
+C 965 trace: OX/OY 0 0
+C 965 trace: NX/NY 0 0
+C 965 trace: ORX/ORY 0 0
+C 965 trace: NRX/NRY 0 0
+C 965 g r&
+C 966 trace: OX/OY 0 0
+C 966 trace: NX/NY 0 0
+C 966 trace: ORX/ORY 0 0
+C 966 trace: NRX/NRY 0 0
+C 966 g GG6
+C 967 trace: OX/OY 0 0
+C 967 trace: NX/NY 0 0
+C 967 trace: ORX/ORY 0 0
+C 967 trace: NRX/NRY 0 0
+C 967 g r&
+C 968 trace: OX/OY 0 0
+C 968 trace: NX/NY 0 0
+C 968 trace: ORX/ORY 0 0
+C 968 trace: NRX/NRY 0 0
+C 968 g GG6
+C 969 trace: OX/OY 0 0
+C 969 trace: NX/NY 0 0
+C 969 trace: ORX/ORY 0 0
+C 969 trace: NRX/NRY 0 0
+C 969 g r&
+C 970 trace: OX/OY 0 0
+C 970 trace: NX/NY 0 0
+C 970 trace: ORX/ORY 0 0
+C 970 trace: NRX/NRY 0 0
+C 970 g GG6
+C 971 trace: OX/OY 0 0
+C 971 trace: NX/NY 0 0
+C 971 trace: ORX/ORY 0 0
+C 971 trace: NRX/NRY 0 0
+C 971 g r&
+C 972 trace: OX/OY 0 0
+C 972 trace: NX/NY 0 0
+C 972 trace: ORX/ORY 0 0
+C 972 trace: NRX/NRY 0 0
+C 972 g GG6
+C 973 trace: OX/OY 0 0
+C 973 trace: NX/NY 0 0
+C 973 trace: ORX/ORY 0 0
+C 973 trace: NRX/NRY 0 0
+C 973 g r&
+C 974 trace: OX/OY 0 0
+C 974 trace: NX/NY 0 0
+C 974 trace: ORX/ORY 0 0
+C 974 trace: NRX/NRY 0 0
+C 974 g GG6
+C 975 trace: OX/OY 0 0
+C 975 trace: NX/NY 0 0
+C 975 trace: ORX/ORY 0 0
+C 975 trace: NRX/NRY 0 0
+C 975 g r&
+C 976 trace: OX/OY 0 0
+C 976 trace: NX/NY 0 0
+C 976 trace: ORX/ORY 0 0
+C 976 trace: NRX/NRY 0 0
+C 976 g EM*
+D 976 Left
+C 977 trace: OX/OY 0 0
+C 977 trace: NX/NY -256 0
+C 977 trace: ORX/ORY 0 0
+C 977 trace: NRX/NRY -256 0
+C 977 g )c
+C 978 scr=17
+R 978 0 257 1688180112
+C 978 trace: OX/OY 0 0
+C 978 trace: NX/NY -256 0
+C 978 trace: ORX/ORY 0 0
+C 978 trace: NRX/NRY -256 0
+C 978 g Hrs
+C 979 trace: OX/OY 0 0
+C 979 trace: NX/NY -256 0
+C 979 trace: ORX/ORY 0 0
+C 979 trace: NRX/NRY -256 0
+C 979 g Bq!
+C 980 trace: OX/OY 4 0
+C 980 trace: NX/NY -252 0
+C 980 trace: ORX/ORY 4 0
+C 980 trace: NRX/NRY -252 0
+C 980 g EOA
+C 981 trace: OX/OY 8 0
+C 981 trace: NX/NY -248 0
+C 981 trace: ORX/ORY 8 0
+C 981 trace: NRX/NRY -248 0
+C 981 g GuN
+C 982 trace: OX/OY 12 0
+C 982 trace: NX/NY -244 0
+C 982 trace: ORX/ORY 12 0
+C 982 trace: NRX/NRY -244 0
+C 982 g D;%
+C 983 trace: OX/OY 16 0
+C 983 trace: NX/NY -240 0
+C 983 trace: ORX/ORY 16 0
+C 983 trace: NRX/NRY -240 0
+C 983 g Cm)
+C 984 trace: OX/OY 20 0
+C 984 trace: NX/NY -236 0
+C 984 trace: ORX/ORY 20 0
+C 984 trace: NRX/NRY -236 0
+C 984 g G9J
+C 985 trace: OX/OY 24 0
+C 985 trace: NX/NY -232 0
+C 985 trace: ORX/ORY 24 0
+C 985 trace: NRX/NRY -232 0
+C 985 g C/5
+C 986 trace: OX/OY 28 0
+C 986 trace: NX/NY -228 0
+C 986 trace: ORX/ORY 28 0
+C 986 trace: NRX/NRY -228 0
+C 986 g f^
+C 987 trace: OX/OY 32 0
+C 987 trace: NX/NY -224 0
+C 987 trace: ORX/ORY 32 0
+C 987 trace: NRX/NRY -224 0
+C 987 g Fzl
+C 988 trace: OX/OY 36 0
+C 988 trace: NX/NY -220 0
+C 988 trace: ORX/ORY 36 0
+C 988 trace: NRX/NRY -220 0
+C 988 g D<o
+C 989 trace: OX/OY 40 0
+C 989 trace: NX/NY -216 0
+C 989 trace: ORX/ORY 40 0
+C 989 trace: NRX/NRY -216 0
+C 989 g G"i
+C 990 trace: OX/OY 44 0
+C 990 trace: NX/NY -212 0
+C 990 trace: ORX/ORY 44 0
+C 990 trace: NRX/NRY -212 0
+C 990 g X}
+C 991 trace: OX/OY 48 0
+C 991 trace: NX/NY -208 0
+C 991 trace: ORX/ORY 48 0
+C 991 trace: NRX/NRY -208 0
+C 991 g D?9
+C 992 trace: OX/OY 52 0
+C 992 trace: NX/NY -204 0
+C 992 trace: ORX/ORY 52 0
+C 992 trace: NRX/NRY -204 0
+C 992 g BJ(
+C 993 trace: OX/OY 56 0
+C 993 trace: NX/NY -200 0
+C 993 trace: ORX/ORY 56 0
+C 993 trace: NRX/NRY -200 0
+C 993 g CqC
+C 994 trace: OX/OY 60 0
+C 994 trace: NX/NY -196 0
+C 994 trace: ORX/ORY 60 0
+C 994 trace: NRX/NRY -196 0
+C 994 g H<{
+C 995 trace: OX/OY 64 0
+C 995 trace: NX/NY -192 0
+C 995 trace: ORX/ORY 64 0
+C 995 trace: NRX/NRY -192 0
+C 995 g G24
+C 996 trace: OX/OY 68 0
+C 996 trace: NX/NY -188 0
+C 996 trace: ORX/ORY 68 0
+C 996 trace: NRX/NRY -188 0
+C 996 g C(q
+C 997 trace: OX/OY 72 0
+C 997 trace: NX/NY -184 0
+C 997 trace: ORX/ORY 72 0
+C 997 trace: NRX/NRY -184 0
+C 997 g G%z
+C 998 trace: OX/OY 76 0
+C 998 trace: NX/NY -180 0
+C 998 trace: ORX/ORY 76 0
+C 998 trace: NRX/NRY -180 0
+C 998 g Bym
+C 999 trace: OX/OY 80 0
+C 999 trace: NX/NY -176 0
+C 999 trace: ORX/ORY 80 0
+C 999 trace: NRX/NRY -176 0
+C 999 g HJ%
+C 1000 trace: OX/OY 84 0
+C 1000 trace: NX/NY -172 0
+C 1000 trace: ORX/ORY 84 0
+C 1000 trace: NRX/NRY -172 0
+C 1000 g Fb(
+C 1001 trace: OX/OY 88 0
+C 1001 trace: NX/NY -168 0
+C 1001 trace: ORX/ORY 88 0
+C 1001 trace: NRX/NRY -168 0
+C 1001 g HO:
+C 1002 trace: OX/OY 92 0
+C 1002 trace: NX/NY -164 0
+C 1002 trace: ORX/ORY 92 0
+C 1002 trace: NRX/NRY -164 0
+C 1002 g DI.
+C 1003 trace: OX/OY 96 0
+C 1003 trace: NX/NY -160 0
+C 1003 trace: ORX/ORY 96 0
+C 1003 trace: NRX/NRY -160 0
+C 1003 g H%8
+C 1004 trace: OX/OY 100 0
+C 1004 trace: NX/NY -156 0
+C 1004 trace: ORX/ORY 100 0
+C 1004 trace: NRX/NRY -156 0
+C 1004 g Fpr
+C 1005 trace: OX/OY 104 0
+C 1005 trace: NX/NY -152 0
+C 1005 trace: ORX/ORY 104 0
+C 1005 trace: NRX/NRY -152 0
+C 1005 g FjQ
+C 1006 trace: OX/OY 108 0
+C 1006 trace: NX/NY -148 0
+C 1006 trace: ORX/ORY 108 0
+C 1006 trace: NRX/NRY -148 0
+C 1006 g G[;
+C 1007 trace: OX/OY 112 0
+C 1007 trace: NX/NY -144 0
+C 1007 trace: ORX/ORY 112 0
+C 1007 trace: NRX/NRY -144 0
+C 1007 g G[d
+C 1008 trace: OX/OY 116 0
+C 1008 trace: NX/NY -140 0
+C 1008 trace: ORX/ORY 116 0
+C 1008 trace: NRX/NRY -140 0
+C 1008 g EJI
+C 1009 trace: OX/OY 120 0
+C 1009 trace: NX/NY -136 0
+C 1009 trace: ORX/ORY 120 0
+C 1009 trace: NRX/NRY -136 0
+C 1009 g HQl
+C 1010 trace: OX/OY 124 0
+C 1010 trace: NX/NY -132 0
+C 1010 trace: ORX/ORY 124 0
+C 1010 trace: NRX/NRY -132 0
+C 1010 g Ems
+C 1011 trace: OX/OY 128 0
+C 1011 trace: NX/NY -128 0
+C 1011 trace: ORX/ORY 128 0
+C 1011 trace: NRX/NRY -128 0
+C 1011 g E0K
+C 1012 trace: OX/OY 132 0
+C 1012 trace: NX/NY -124 0
+C 1012 trace: ORX/ORY 132 0
+C 1012 trace: NRX/NRY -124 0
+C 1012 g Fu$
+C 1013 trace: OX/OY 136 0
+C 1013 trace: NX/NY -120 0
+C 1013 trace: ORX/ORY 136 0
+C 1013 trace: NRX/NRY -120 0
+C 1013 g HF&
+C 1014 trace: OX/OY 140 0
+C 1014 trace: NX/NY -116 0
+C 1014 trace: ORX/ORY 140 0
+C 1014 trace: NRX/NRY -116 0
+C 1014 g Bu%
+C 1015 trace: OX/OY 144 0
+C 1015 trace: NX/NY -112 0
+C 1015 trace: ORX/ORY 144 0
+C 1015 trace: NRX/NRY -112 0
+C 1015 g D%W
+C 1016 trace: OX/OY 148 0
+C 1016 trace: NX/NY -108 0
+C 1016 trace: ORX/ORY 148 0
+C 1016 trace: NRX/NRY -108 0
+C 1016 g G}G
+C 1017 trace: OX/OY 152 0
+C 1017 trace: NX/NY -104 0
+C 1017 trace: ORX/ORY 152 0
+C 1017 trace: NRX/NRY -104 0
+C 1017 g C!b
+C 1018 trace: OX/OY 156 0
+C 1018 trace: NX/NY -100 0
+C 1018 trace: ORX/ORY 156 0
+C 1018 trace: NRX/NRY -100 0
+C 1018 g B@J
+C 1019 trace: OX/OY 160 0
+C 1019 trace: NX/NY -96 0
+C 1019 trace: ORX/ORY 160 0
+C 1019 trace: NRX/NRY -96 0
+C 1019 g C|{
+C 1020 trace: OX/OY 164 0
+C 1020 trace: NX/NY -92 0
+C 1020 trace: ORX/ORY 164 0
+C 1020 trace: NRX/NRY -92 0
+C 1020 g tO
+C 1021 trace: OX/OY 168 0
+C 1021 trace: NX/NY -88 0
+C 1021 trace: ORX/ORY 168 0
+C 1021 trace: NRX/NRY -88 0
+C 1021 g EQv
+C 1022 trace: OX/OY 172 0
+C 1022 trace: NX/NY -84 0
+C 1022 trace: ORX/ORY 172 0
+C 1022 trace: NRX/NRY -84 0
+C 1022 g :9
+C 1023 trace: OX/OY 176 0
+C 1023 trace: NX/NY -80 0
+C 1023 trace: ORX/ORY 176 0
+C 1023 trace: NRX/NRY -80 0
+C 1023 g CcR
+C 1024 trace: OX/OY 180 0
+C 1024 trace: NX/NY -76 0
+C 1024 trace: ORX/ORY 180 0
+C 1024 trace: NRX/NRY -76 0
+C 1024 g C+8
+C 1025 trace: OX/OY 184 0
+C 1025 trace: NX/NY -72 0
+C 1025 trace: ORX/ORY 184 0
+C 1025 trace: NRX/NRY -72 0
+C 1025 g E@f
+C 1026 trace: OX/OY 188 0
+C 1026 trace: NX/NY -68 0
+C 1026 trace: ORX/ORY 188 0
+C 1026 trace: NRX/NRY -68 0
+C 1026 g Gi}
+C 1027 trace: OX/OY 192 0
+C 1027 trace: NX/NY -64 0
+C 1027 trace: ORX/ORY 192 0
+C 1027 trace: NRX/NRY -64 0
+C 1027 g C&j
+C 1028 trace: OX/OY 196 0
+C 1028 trace: NX/NY -60 0
+C 1028 trace: ORX/ORY 196 0
+C 1028 trace: NRX/NRY -60 0
+C 1028 g BaB
+C 1029 trace: OX/OY 200 0
+C 1029 trace: NX/NY -56 0
+C 1029 trace: ORX/ORY 200 0
+C 1029 trace: NRX/NRY -56 0
+C 1029 g BKV
+C 1030 trace: OX/OY 204 0
+C 1030 trace: NX/NY -52 0
+C 1030 trace: ORX/ORY 204 0
+C 1030 trace: NRX/NRY -52 0
+C 1030 g 9G
+C 1031 trace: OX/OY 208 0
+C 1031 trace: NX/NY -48 0
+C 1031 trace: ORX/ORY 208 0
+C 1031 trace: NRX/NRY -48 0
+C 1031 g B0b
+C 1032 trace: OX/OY 212 0
+C 1032 trace: NX/NY -44 0
+C 1032 trace: ORX/ORY 212 0
+C 1032 trace: NRX/NRY -44 0
+C 1032 g F8U
+C 1033 trace: OX/OY 216 0
+C 1033 trace: NX/NY -40 0
+C 1033 trace: ORX/ORY 216 0
+C 1033 trace: NRX/NRY -40 0
+C 1033 g DeE
+C 1034 trace: OX/OY 220 0
+C 1034 trace: NX/NY -36 0
+C 1034 trace: ORX/ORY 220 0
+C 1034 trace: NRX/NRY -36 0
+C 1034 g FE]
+C 1035 trace: OX/OY 224 0
+C 1035 trace: NX/NY -32 0
+C 1035 trace: ORX/ORY 224 0
+C 1035 trace: NRX/NRY -32 0
+C 1035 g HxT
+C 1036 trace: OX/OY 228 0
+C 1036 trace: NX/NY -28 0
+C 1036 trace: ORX/ORY 228 0
+C 1036 trace: NRX/NRY -28 0
+C 1036 g B<n
+C 1037 trace: OX/OY 232 0
+C 1037 trace: NX/NY -24 0
+C 1037 trace: ORX/ORY 232 0
+C 1037 trace: NRX/NRY -24 0
+C 1037 g h"
+C 1038 trace: OX/OY 236 0
+C 1038 trace: NX/NY -20 0
+C 1038 trace: ORX/ORY 236 0
+C 1038 trace: NRX/NRY -20 0
+C 1038 g Hj.
+C 1039 trace: OX/OY 240 0
+C 1039 trace: NX/NY -16 0
+C 1039 trace: ORX/ORY 240 0
+C 1039 trace: NRX/NRY -16 0
+C 1039 g Ge%
+C 1040 trace: OX/OY 244 0
+C 1040 trace: NX/NY -12 0
+C 1040 trace: ORX/ORY 244 0
+C 1040 trace: NRX/NRY -12 0
+C 1040 g E2l
+C 1041 trace: OX/OY 248 0
+C 1041 trace: NX/NY -8 0
+C 1041 trace: ORX/ORY 248 0
+C 1041 trace: NRX/NRY -8 0
+C 1041 g GBG
+C 1042 trace: OX/OY 252 0
+C 1042 trace: NX/NY -4 0
+C 1042 trace: ORX/ORY 252 0
+C 1042 trace: NRX/NRY -4 0
+C 1042 g B3?
+C 1043 trace: OX/OY 256 0
+C 1043 trace: NX/NY 0 0
+C 1043 trace: ORX/ORY 256 0
+C 1043 trace: NRX/NRY 0 0
+C 1043 g Pp
+C 1044 trace: OX/OY 0 0
+C 1044 trace: NX/NY 0 0
+C 1044 trace: ORX/ORY 0 0
+C 1044 trace: NRX/NRY 0 0
+C 1044 h f0 87
+C 1044 g Ccw
+C 1045 trace: OX/OY 0 0
+C 1045 trace: NX/NY 0 0
+C 1045 trace: ORX/ORY 0 0
+C 1045 trace: NRX/NRY 0 0
+C 1045 h ef 87
+C 1045 g DeK
+C 1046 trace: OX/OY 0 0
+C 1046 trace: NX/NY 0 0
+C 1046 trace: ORX/ORY 0 0
+C 1046 trace: NRX/NRY 0 0
+C 1046 h ed 87
+C 1046 g HlH
+C 1047 trace: OX/OY 0 0
+C 1047 trace: NX/NY 0 0
+C 1047 trace: ORX/ORY 0 0
+C 1047 trace: NRX/NRY 0 0
+C 1047 h ec 87
+C 1047 g C|[
+C 1048 trace: OX/OY 0 0
+C 1048 trace: NX/NY 0 0
+C 1048 trace: ORX/ORY 0 0
+C 1048 trace: NRX/NRY 0 0
+C 1048 h ea 87
+C 1048 g G@7
+C 1049 trace: OX/OY 0 0
+C 1049 trace: NX/NY 0 0
+C 1049 trace: ORX/ORY 0 0
+C 1049 trace: NRX/NRY 0 0
+C 1049 h e9 87
+C 1049 g DrU
+C 1050 trace: OX/OY 0 0
+C 1050 trace: NX/NY 0 0
+C 1050 trace: ORX/ORY 0 0
+C 1050 trace: NRX/NRY 0 0
+C 1050 h e7 87
+C 1050 g G>*
+C 1051 trace: OX/OY 0 0
+C 1051 trace: NX/NY 0 0
+C 1051 trace: ORX/ORY 0 0
+C 1051 trace: NRX/NRY 0 0
+C 1051 h e6 87
+C 1051 g E_F
+C 1052 trace: OX/OY 0 0
+C 1052 trace: NX/NY 0 0
+C 1052 trace: ORX/ORY 0 0
+C 1052 trace: NRX/NRY 0 0
+C 1052 h e4 87
+C 1052 g DCP
+C 1053 trace: OX/OY 0 0
+C 1053 trace: NX/NY 0 0
+C 1053 trace: ORX/ORY 0 0
+C 1053 trace: NRX/NRY 0 0
+C 1053 h e3 87
+C 1053 g HX5
+C 1054 trace: OX/OY 0 0
+C 1054 trace: NX/NY 0 0
+C 1054 trace: ORX/ORY 0 0
+C 1054 trace: NRX/NRY 0 0
+C 1054 h e1 87
+C 1054 g CsU
+C 1055 trace: OX/OY 0 0
+C 1055 trace: NX/NY 0 0
+C 1055 trace: ORX/ORY 0 0
+C 1055 trace: NRX/NRY 0 0
+C 1055 h e0 87
+C 1055 g F;r
+C 1056 trace: OX/OY 0 0
+C 1056 trace: NX/NY 0 0
+C 1056 trace: ORX/ORY 0 0
+C 1056 trace: NRX/NRY 0 0
+C 1056 h de 87
+C 1056 g Cp%
+C 1057 trace: OX/OY 0 0
+C 1057 trace: NX/NY 0 0
+C 1057 trace: ORX/ORY 0 0
+C 1057 trace: NRX/NRY 0 0
+C 1057 h dd 87
+C 1057 g Bk^
+C 1058 trace: OX/OY 0 0
+C 1058 trace: NX/NY 0 0
+C 1058 trace: ORX/ORY 0 0
+C 1058 trace: NRX/NRY 0 0
+C 1058 h db 87
+C 1058 g 45
+C 1059 trace: OX/OY 0 0
+C 1059 trace: NX/NY 0 0
+C 1059 trace: ORX/ORY 0 0
+C 1059 trace: NRX/NRY 0 0
+C 1059 h da 87
+C 1059 g F>Q
+C 1060 trace: OX/OY 0 0
+C 1060 trace: NX/NY 0 0
+C 1060 trace: ORX/ORY 0 0
+C 1060 trace: NRX/NRY 0 0
+C 1060 h d8 87
+C 1060 g HNL
+C 1061 trace: OX/OY 0 0
+C 1061 trace: NX/NY 0 0
+C 1061 trace: ORX/ORY 0 0
+C 1061 trace: NRX/NRY 0 0
+C 1061 h d7 87
+C 1061 g EX"
+C 1062 trace: OX/OY 0 0
+C 1062 trace: NX/NY 0 0
+C 1062 trace: ORX/ORY 0 0
+C 1062 trace: NRX/NRY 0 0
+C 1062 h d5 87
+C 1062 g H6V
+C 1063 trace: OX/OY 0 0
+C 1063 trace: NX/NY 0 0
+C 1063 trace: ORX/ORY 0 0
+C 1063 trace: NRX/NRY 0 0
+C 1063 h d4 86
+C 1063 g BRf
+D 1063 Up
+C 1064 trace: OX/OY 0 0
+C 1064 trace: NX/NY 0 0
+C 1064 trace: ORX/ORY 0 0
+C 1064 trace: NRX/NRY 0 0
+C 1064 h d3 85
+C 1064 g D]9
+C 1065 trace: OX/OY 0 0
+C 1065 trace: NX/NY 0 0
+C 1065 trace: ORX/ORY 0 0
+C 1065 trace: NRX/NRY 0 0
+C 1065 h d2 84
+C 1065 g Hz0
+C 1066 trace: OX/OY 0 0
+C 1066 trace: NX/NY 0 0
+C 1066 trace: ORX/ORY 0 0
+C 1066 trace: NRX/NRY 0 0
+C 1066 h d1 83
+C 1066 g F<
+C 1067 trace: OX/OY 0 0
+C 1067 trace: NX/NY 0 0
+C 1067 trace: ORX/ORY 0 0
+C 1067 trace: NRX/NRY 0 0
+C 1067 h d0 82
+C 1067 g H2m
+C 1068 trace: OX/OY 0 0
+C 1068 trace: NX/NY 0 0
+C 1068 trace: ORX/ORY 0 0
+C 1068 trace: NRX/NRY 0 0
+C 1068 h d0 80
+C 1068 g BPC
+U 1068 Left
+C 1069 trace: OX/OY 0 0
+C 1069 trace: NX/NY 0 0
+C 1069 trace: ORX/ORY 0 0
+C 1069 trace: NRX/NRY 0 0
+C 1069 h d0 7f
+C 1069 g B^V
+C 1070 trace: OX/OY 0 0
+C 1070 trace: NX/NY 0 0
+C 1070 trace: ORX/ORY 0 0
+C 1070 trace: NRX/NRY 0 0
+C 1070 h d0 7d
+C 1070 g H]o
+C 1071 trace: OX/OY 0 0
+C 1071 trace: NX/NY 0 0
+C 1071 trace: ORX/ORY 0 0
+C 1071 trace: NRX/NRY 0 0
+C 1071 h d0 7c
+C 1071 g E_A
+C 1072 trace: OX/OY 0 0
+C 1072 trace: NX/NY 0 0
+C 1072 trace: ORX/ORY 0 0
+C 1072 trace: NRX/NRY 0 0
+C 1072 h d0 7a
+C 1072 g CR^
+C 1073 trace: OX/OY 0 0
+C 1073 trace: NX/NY 0 0
+C 1073 trace: ORX/ORY 0 0
+C 1073 trace: NRX/NRY 0 0
+C 1073 h d0 79
+C 1073 g GEA
+C 1074 trace: OX/OY 0 0
+C 1074 trace: NX/NY 0 0
+C 1074 trace: ORX/ORY 0 0
+C 1074 trace: NRX/NRY 0 0
+C 1074 h d0 77
+C 1074 g |4
+C 1075 trace: OX/OY 0 0
+C 1075 trace: NX/NY 0 0
+C 1075 trace: ORX/ORY 0 0
+C 1075 trace: NRX/NRY 0 0
+C 1075 h d0 76
+C 1075 g @D
+C 1076 trace: OX/OY 0 0
+C 1076 trace: NX/NY 0 0
+C 1076 trace: ORX/ORY 0 0
+C 1076 trace: NRX/NRY 0 0
+C 1076 h d0 74
+C 1076 g EZz
+C 1077 trace: OX/OY 0 0
+C 1077 trace: NX/NY 0 0
+C 1077 trace: ORX/ORY 0 0
+C 1077 trace: NRX/NRY 0 0
+C 1077 h d0 73
+C 1077 g GTh
+C 1078 trace: OX/OY 0 0
+C 1078 trace: NX/NY 0 0
+C 1078 trace: ORX/ORY 0 0
+C 1078 trace: NRX/NRY 0 0
+C 1078 h cf 72
+C 1078 g H@K
+D 1078 Left
+C 1079 trace: OX/OY 0 0
+C 1079 trace: NX/NY 0 0
+C 1079 trace: ORX/ORY 0 0
+C 1079 trace: NRX/NRY 0 0
+C 1079 h ce 71
+C 1079 g B1j
+C 1080 trace: OX/OY 0 0
+C 1080 trace: NX/NY 0 0
+C 1080 trace: ORX/ORY 0 0
+C 1080 trace: NRX/NRY 0 0
+C 1080 h cc 71
+C 1080 g D%,
+U 1080 Up
+C 1081 trace: OX/OY 0 0
+C 1081 trace: NX/NY 0 0
+C 1081 trace: ORX/ORY 0 0
+C 1081 trace: NRX/NRY 0 0
+C 1081 h cb 71
+C 1081 g H.z
+C 1082 trace: OX/OY 0 0
+C 1082 trace: NX/NY 0 0
+C 1082 trace: ORX/ORY 0 0
+C 1082 trace: NRX/NRY 0 0
+C 1082 h c9 71
+C 1082 g GkA
+C 1083 trace: OX/OY 0 0
+C 1083 trace: NX/NY 0 0
+C 1083 trace: ORX/ORY 0 0
+C 1083 trace: NRX/NRY 0 0
+C 1083 h c8 71
+C 1083 g HLm
+C 1084 trace: OX/OY 0 0
+C 1084 trace: NX/NY 0 0
+C 1084 trace: ORX/ORY 0 0
+C 1084 trace: NRX/NRY 0 0
+C 1084 h c6 71
+C 1084 g e?
+C 1085 trace: OX/OY 0 0
+C 1085 trace: NX/NY 0 0
+C 1085 trace: ORX/ORY 0 0
+C 1085 trace: NRX/NRY 0 0
+C 1085 h c5 71
+C 1085 g BD%
+C 1086 trace: OX/OY 0 0
+C 1086 trace: NX/NY 0 0
+C 1086 trace: ORX/ORY 0 0
+C 1086 trace: NRX/NRY 0 0
+C 1086 h c3 71
+C 1086 g G)
+C 1087 trace: OX/OY 0 0
+C 1087 trace: NX/NY 0 0
+C 1087 trace: ORX/ORY 0 0
+C 1087 trace: NRX/NRY 0 0
+C 1087 g Bh|
+U 1087 Left
+C 1088 trace: OX/OY 0 0
+C 1088 trace: NX/NY 0 0
+C 1088 trace: ORX/ORY 0 0
+C 1088 trace: NRX/NRY 0 0
+C 1088 g G)
+C 1089 trace: OX/OY 0 0
+C 1089 trace: NX/NY 0 0
+C 1089 trace: ORX/ORY 0 0
+C 1089 trace: NRX/NRY 0 0
+C 1089 g Bh|
+C 1090 trace: OX/OY 0 0
+C 1090 trace: NX/NY 0 0
+C 1090 trace: ORX/ORY 0 0
+C 1090 trace: NRX/NRY 0 0
+C 1090 g G)
+C 1091 trace: OX/OY 0 0
+C 1091 trace: NX/NY 0 0
+C 1091 trace: ORX/ORY 0 0
+C 1091 trace: NRX/NRY 0 0
+C 1091 g Bh|
+C 1092 trace: OX/OY 0 0
+C 1092 trace: NX/NY 0 0
+C 1092 trace: ORX/ORY 0 0
+C 1092 trace: NRX/NRY 0 0
+C 1092 g G)
+C 1093 trace: OX/OY 0 0
+C 1093 trace: NX/NY 0 0
+C 1093 trace: ORX/ORY 0 0
+C 1093 trace: NRX/NRY 0 0
+C 1093 g Bh|
+C 1094 trace: OX/OY 0 0
+C 1094 trace: NX/NY 0 0
+C 1094 trace: ORX/ORY 0 0
+C 1094 trace: NRX/NRY 0 0
+C 1094 g G)
+Q 1095 3

@@ -1,3 +1,318 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7d95617c4e0f6eb9632d58979bf418ed23eedd90c13c96ce42d2a9c0bbee35a5
-size 4157
+M debug true
+M frames 235
+M length 301
+M qst playground.qst
+M qst_hash 9506D7C373EFDB4887E76825AAB77E35
+M script_trace true
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 8
+M sync_rng true
+M test_mode true
+M time_created Sun Jan 29 13:56:46 2023
+M time_updated Wed Mar 12 17:02:00 2025
+M uuid 8f26f248-b305-42ea-99ec-1a8937599244
+M version latest
+M zc_version_created 2.55.0 Nightly (Alpha 111/112)
+M zc_version_updated 2.55.8
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1675029406
+R 0 2 257 1973557558
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=8
+C 0 h 80 50
+C 0 g Dv?
+C 1 g B5R
+C 2 g Ki
+C 3 g ClZ
+C 4 g G+a
+C 5 g Dua
+C 6 g D82
+C 7 g C&l
+C 8 g D?;
+C 9 g Ewz
+C 10 g F*Q
+C 11 g B4T
+C 12 g Ba#
+C 13 g BGw
+C 14 g D1`
+C 15 g Fq%
+C 16 g HQx
+C 17 g BuJ
+C 18 g B5`
+C 19 g CV+
+C 20 g NV
+C 21 g Bbd
+C 22 g H>2
+C 23 g C]4
+C 24 g FN;
+C 25 g _F
+C 26 g D:g
+C 27 g Ex*
+C 28 g B[4
+C 29 g BKN
+C 30 g Ci?
+C 31 g Eap
+C 32 g F(X
+C 33 g GR^
+C 34 g F8n
+C 35 g C2K
+C 36 g HJ!
+C 37 g CFD
+C 38 g ,2
+C 39 g B%[
+C 40 g HhM
+C 41 g DYj
+C 42 g CnA
+C 43 g FP8
+C 44 g E0f
+C 45 g C)@
+C 46 g M@
+C 47 g H$1
+C 48 g HJ"
+C 49 g EQx
+C 50 g =>
+C 51 g Gh^
+C 52 g B=D
+C 53 g E)
+C 54 g g%
+C 55 g rf
+C 56 g E9(
+C 57 g Bk(
+C 58 g Eoi
+C 59 g CLm
+C 60 g CoT
+C 61 g E}r
+C 62 g E<E
+C 63 g Co8
+C 64 g H9H
+C 65 g FQH
+C 66 g HkG
+C 80 h 7f 50
+C 80 g B++
+D 80 Left
+C 81 h 7d 50
+C 81 g C1V
+C 82 h 7c 50
+C 82 g GZo
+C 83 h 7a 50
+C 83 g [@
+C 84 h 79 50
+C 84 g E88
+C 85 h 77 50
+C 85 g F[{
+C 86 h 76 50
+C 86 g C@Z
+C 87 h 74 50
+C 87 g BYG
+C 88 h 73 50
+C 88 g GL/
+C 89 h 71 50
+C 89 g w]
+C 90 h 70 50
+C 90 g G:H
+C 91 h 6e 50
+C 91 g Bjo
+C 92 h 6d 50
+C 92 g E@k
+C 93 h 6b 50
+C 93 g GG+
+C 94 h 6a 50
+C 94 g D3R
+C 95 h 68 50
+C 95 g E*e
+C 96 h 67 50
+C 96 g Dl]
+C 97 h 65 50
+C 97 g IL
+C 98 h 64 50
+C 98 g HKT
+C 99 h 64 52
+C 99 g El$
+D 99 Down
+U 99 Left
+C 100 h 64 53
+C 100 g B7p
+C 101 h 64 55
+C 101 g CZ~
+C 102 h 64 56
+C 102 g GQU
+C 103 h 64 58
+C 103 g CBV
+C 104 h 64 59
+C 104 g Gfn
+C 105 h 64 5b
+C 105 g Fu^
+C 106 h 64 5c
+C 106 g EMp
+C 107 h 64 5e
+C 107 g BAh
+C 108 h 64 5f
+C 108 g E>7
+U 109 Down
+C 118 h 65 5f
+C 118 g B}%
+D 118 Right
+C 119 h 67 5f
+C 119 g BHj
+C 120 h 68 5f
+C 120 g D5d
+C 121 h 6a 5f
+C 121 g C*@
+C 122 h 6b 5f
+C 122 g G&d
+C 123 h 6d 5f
+C 123 g GM;
+C 124 h 6e 5f
+C 124 g D.8
+C 125 h 70 5f
+C 125 g EVc
+C 126 h 71 5f
+C 126 g BBO
+C 127 h 73 5f
+C 127 g B2*
+C 128 h 74 5f
+C 128 g GqO
+C 129 h 76 5f
+C 129 g C={
+C 130 h 77 5f
+C 130 g H!W
+C 131 h 79 5f
+C 131 g HR,
+C 132 h 7a 5f
+C 132 g DW`
+C 133 h 7c 5f
+C 133 g Gg0
+C 134 h 7d 5f
+C 134 g G!j
+C 135 h 7f 5f
+C 135 g CM}
+C 136 h 80 5f
+C 136 g BOh
+C 137 h 82 5f
+C 137 g HsL
+C 138 h 83 5f
+C 138 g CDp
+C 139 trace: ending game
+C 140 init_game
+R 140 0 1 1675029411
+R 140 2 257 -391267337
+C 140 getitem Shield 1 (Small)
+C 140 dmap=0
+C 140 scr=8
+C 140 h 80 50
+C 140 g Dv?
+C 141 g B5R
+C 142 g Ki
+C 143 g ClZ
+C 144 g G+a
+C 145 g Dua
+C 146 g D82
+C 147 g C&l
+C 148 g D?;
+C 149 g Ewz
+C 150 g F*Q
+C 151 g B4T
+C 152 g Ba#
+C 153 g BGw
+C 154 g D1`
+C 155 g Fq%
+C 156 g HQx
+C 157 g BuJ
+C 158 g B5`
+C 159 g CV+
+C 160 g NV
+C 161 g Bbd
+C 162 g H>2
+C 163 g C]4
+C 164 g FN;
+C 165 g _F
+C 166 g D:g
+C 167 g Ex*
+C 168 g B[4
+C 169 g BKN
+C 170 g Ci?
+C 171 g Eap
+C 172 g F(X
+C 173 g GR^
+C 174 g F8n
+C 175 g C2K
+C 176 g HJ!
+C 177 g CFD
+C 178 g ,2
+C 179 g B%[
+C 180 g HhM
+C 181 g DYj
+C 182 g CnA
+C 183 g FP8
+C 184 g E0f
+C 185 g C)@
+C 186 g M@
+C 187 g H$1
+C 188 g HJ"
+C 189 g EQx
+C 190 g =>
+C 191 g Gh^
+C 192 g B=D
+C 193 g E)
+C 194 g g%
+C 195 g rf
+C 196 g E9(
+C 197 g Bk(
+C 198 g Eoi
+C 199 g CLm
+C 200 g CoT
+C 201 g E}r
+C 202 g E<E
+C 203 g Co8
+C 204 g H9H
+C 205 g FQH
+C 206 h 7f 50
+C 206 g B++
+D 206 Left
+C 207 h 7d 50
+C 207 g C1V
+C 208 h 7c 50
+C 208 g GZo
+C 209 h 7a 50
+C 209 g [@
+C 210 h 79 50
+C 210 g E88
+C 211 h 77 50
+C 211 g F[{
+C 212 h 76 50
+C 212 g C@Z
+C 213 h 74 50
+C 213 g BYG
+C 214 h 73 50
+C 214 g GL/
+C 215 h 71 50
+C 215 g w]
+C 216 h 70 50
+C 216 g G:H
+C 217 h 6e 50
+C 217 g Bjo
+C 218 h 6d 50
+C 218 g E@k
+C 219 h 6b 50
+C 219 g GG+
+C 220 h 6a 50
+C 220 g D3R
+C 221 h 68 50
+C 221 g E*e
+C 222 h 67 50
+C 222 g Dl]
+C 223 h 65 50
+C 223 g IL
+C 224 h 64 50
+C 224 g HKT
+C 225 h 62 50
+C 225 g Gk5
+C 226 h 61 50
+C 226 g G`/
+C 227 h 5f 50
+C 227 g G(`
+U 228 Left
+Q 235 3

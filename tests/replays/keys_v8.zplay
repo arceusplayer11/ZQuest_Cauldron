@@ -1,3 +1,481 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e0b975eebfcad7b063e8d8ff487117ac880658782bdbd34ee8cf6d25d2568861
-size 6112
+M debug true
+M frames 388
+M length 465
+M qst keys.qst
+M qst_hash C55010BB910DBF4BE392F06002E947FB
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 0
+M sync_rng true
+M test_mode true
+M time_created Thu Dec  8 16:44:08 2022
+M time_updated Sun Mar  2 22:23:27 2025
+M uuid ce0fdbb7-a685-48cd-8252-70a559d9a272
+M version 8
+M zc_version_created 2.55.0 Nightly (Alpha 111/112)
+M zc_version_updated 2.55.8
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1670546648
+R 0 2 257 1969074800
+C 0 getitem Shield 1 (Small)
+C 0 getitem Lift Glove 1
+C 0 getitem Lift Glove 2
+C 0 dmap=0
+C 0 scr=0
+C 0 h 80 50
+C 0 g B.L
+C 1 g D{r
+C 2 g H#?
+C 3 g FNF
+C 4 g BQP
+C 5 g H):
+C 6 g D:z
+C 7 g E}1
+C 8 g C({
+C 9 g !K
+C 10 g C)m
+C 11 g HL$
+C 12 g FLH
+C 13 g UE
+C 14 g EWj
+C 15 g D|z
+C 16 g D>8
+C 17 g GmY
+C 18 g eP
+C 19 g CDc
+C 20 g l<
+C 21 g C)A
+C 22 g E=S
+C 23 g DJe
+C 24 g F3:
+C 25 g D|r
+C 26 g 1]
+C 27 g DVi
+C 28 g BOW
+C 29 g E=C
+C 30 g F_~
+C 31 g DG_
+C 32 g Fyz
+C 33 g G7^
+C 34 g EHz
+C 35 g De3
+C 36 g GyV
+C 37 g xD
+C 38 g G@N
+C 39 g GRv
+C 40 g um
+C 41 g F:u
+C 42 g C^N
+C 43 g Fc>
+C 44 g BG"
+C 45 g n%
+C 46 g t"
+C 47 g HR*
+C 48 g C?n
+C 49 g D~`
+C 50 g CQ:
+C 51 g D~>
+C 52 g F;N
+C 53 g B)j
+C 54 g po
+C 55 g H/Y
+C 56 g Bou
+C 57 g DnP
+C 58 g H9[
+C 59 g Nq
+C 60 g Gbi
+C 61 g Coy
+C 62 g DcT
+C 63 g HEP
+C 64 g D,f
+C 65 g H@r
+C 66 g BN~
+C 67 h 7f 50
+C 67 g Eym
+D 67 Left
+C 68 h 7d 50
+C 68 g EGf
+C 69 h 7c 50
+C 69 g SA
+C 70 h 7a 50
+C 70 g G:3
+C 71 h 79 50
+C 71 g FYG
+C 72 h 77 50
+C 72 g H8j
+C 73 h 76 50
+C 73 g G*b
+C 74 h 74 50
+C 74 g EcP
+C 75 h 73 50
+C 75 g Ho(
+C 76 h 71 50
+C 76 g CeB
+C 77 h 70 50
+C 77 g EI2
+C 78 h 6e 50
+C 78 g FD8
+C 79 h 6d 50
+C 79 g Grk
+C 80 h 6b 50
+C 80 g ~M
+C 81 h 6a 50
+C 81 g F1~
+C 82 h 6a 4f
+C 82 g 4m
+D 82 Up
+U 82 Left
+C 83 h 6a 4d
+C 83 g Y,
+C 84 h 6a 4c
+C 84 g P3
+C 85 h 6a 4a
+C 85 g B7L
+C 86 h 6a 49
+C 86 g Gz=
+C 87 h 6a 47
+C 87 g C+K
+C 88 h 6a 46
+C 88 g GD%
+C 89 h 6a 44
+C 89 g Bg
+C 90 h 68 43
+C 90 g Eo`
+D 90 Left
+C 91 h 67 43
+C 91 g C?~
+U 91 Up
+C 92 h 65 43
+C 92 g C.t
+C 93 h 64 43
+C 93 g G]T
+C 94 h 62 43
+C 94 g Dlh
+C 95 h 61 43
+C 95 g DTp
+C 96 h 5f 43
+C 96 g DO/
+C 97 h 5e 43
+C 97 g FR5
+C 98 h 5c 43
+C 98 g FkA
+C 99 h 5b 43
+C 99 g 93
+C 100 h 59 43
+C 100 g B)R
+C 101 h 58 43
+C 101 g H&m
+C 102 h 56 43
+C 102 g R1
+C 103 h 55 43
+C 103 g E,M
+U 104 Left
+C 108 g CAo
+D 108 k T
+C 112 g E,M
+U 112 k T
+C 135 h 55 44
+C 135 g E!E
+D 135 Down
+C 136 h 55 46
+C 136 g DmG
+C 137 h 55 47
+C 137 g E@S
+C 138 h 55 49
+C 138 g HK$
+C 139 h 55 4a
+C 139 g DfU
+C 140 h 55 4c
+C 140 g H%U
+C 141 h 55 4d
+C 141 g B$D
+C 142 h 55 4f
+C 142 g Fsj
+C 143 h 55 50
+C 143 g y;
+C 144 h 55 52
+C 144 g CD2
+C 145 h 55 53
+C 145 g Fa*
+C 146 h 56 55
+C 146 g =n
+D 146 Right
+C 147 h 58 55
+C 147 g E}E
+U 147 Down
+C 148 h 59 55
+C 148 g B5a
+C 149 h 5b 55
+C 149 g BhH
+C 150 h 5c 55
+C 150 g D]B
+C 151 h 5e 55
+C 151 g DPs
+C 152 h 5f 55
+C 152 g D7A
+C 153 h 61 55
+C 153 g E:7
+C 154 h 62 55
+C 154 g CAo
+D 154 k T
+C 155 h 64 55
+C 156 h 65 55
+C 156 g Ck#
+U 156 k T
+C 157 h 67 55
+C 157 g `C
+C 158 h 68 55
+C 158 g C0+
+C 159 h 6a 55
+C 159 g DJZ
+C 160 h 6b 55
+C 160 g H][
+C 161 h 6d 55
+C 161 g K=
+C 162 h 6e 55
+C 162 g BmQ
+C 163 h 70 55
+C 163 g F_N
+C 164 h 71 55
+C 164 g CAo
+D 164 k T
+C 165 h 73 55
+C 166 h 74 55
+C 166 g G}>
+U 166 k T
+C 167 h 76 55
+C 167 g DZB
+C 168 h 77 55
+C 168 g CC1
+C 169 h 79 55
+C 169 g EE(
+C 170 h 7a 55
+C 170 g EA+
+C 171 h 7c 55
+C 171 g DrA
+C 172 h 7d 55
+C 172 g CAo
+D 172 k T
+C 173 h 7f 55
+C 174 h 80 55
+C 174 g FsL
+U 174 k T
+C 175 h 82 55
+C 175 g FRz
+C 176 h 83 55
+C 176 g EeK
+C 177 h 85 55
+C 177 g G<y
+C 178 h 86 55
+C 178 g fH
+C 179 h 88 55
+C 179 g Gc,
+C 180 h 89 55
+C 180 g CAo
+D 180 k T
+C 181 h 8b 55
+C 182 h 8c 55
+C 182 g H=M
+U 182 k T
+C 183 h 8e 55
+C 183 g D1k
+U 184 Right
+D 194 Start
+C 195 g Dj]
+C 196 g G#%
+C 197 g 6Z
+C 198 g FDM
+C 199 g F!E
+C 200 g ND
+C 201 g BL`
+C 202 g C)y
+C 203 g D?#
+C 204 g Go{
+C 205 g ]v
+C 206 g ^x
+C 207 g F&$
+C 208 g 8I
+C 209 g Dg~
+C 210 g H4X
+C 211 g FHV
+C 212 g 1K
+C 213 g G4`
+C 214 g EP|
+C 215 g C2O
+C 216 g DBy
+C 217 g 6w
+C 218 g Bp8
+C 219 g CN`
+C 220 g FHO
+C 221 g Ex:
+C 222 g B+:
+C 223 g HxM
+C 224 g Gec
+U 224 Start
+C 225 g Cdo
+C 226 g C}@
+C 227 g DEy
+C 228 g BmT
+C 229 g GUD
+C 230 g ELx
+C 231 g B~Q
+C 232 g 4R
+C 233 g DY5
+C 234 g D>,
+C 235 g FE;
+C 236 g E?<
+C 237 g B+:
+C 238 g HxM
+C 239 g YJ
+C 240 g Cdo
+C 241 g C}@
+D 241 Start
+C 242 g DEy
+C 243 g G<h
+C 244 g Hs$
+C 245 g FD[
+C 246 g F<T
+C 247 g C]q
+C 248 g HeZ
+C 249 g Cag
+C 250 g GuT
+C 251 g DF@
+C 252 g B~9
+C 253 g H0$
+C 254 g oQ
+C 255 g C3/
+C 256 g H;#
+C 257 g FgE
+C 258 g CyD
+C 259 g B.J
+C 260 g F26
+C 261 g D?#
+C 262 g C)y
+C 263 g BL`
+C 264 g ND
+C 265 g F!E
+C 266 g FDM
+C 267 g 6Z
+C 268 g G#%
+C 269 g Dj]
+C 270 g D1k
+C 273 h 8c 55
+C 273 g COa
+D 273 Left
+U 273 Start
+C 274 h 8b 55
+C 274 g EnD
+C 275 h 89 55
+C 275 g D4d
+C 276 h 88 55
+C 276 g CcB
+C 277 h 86 55
+C 277 g EQI
+C 278 h 85 55
+C 278 g Bv?
+C 279 h 83 55
+C 279 g Gec
+C 280 h 82 55
+C 280 g D=5
+C 281 h 80 55
+C 281 g GNK
+C 282 h 7f 55
+C 282 g DWW
+C 283 h 7d 55
+C 283 g R0
+C 284 h 7c 55
+C 284 g Hxf
+C 285 h 7a 55
+C 285 g G0M
+C 286 h 79 55
+C 286 g }%
+C 287 h 77 55
+C 287 g EGn
+C 288 h 76 55
+C 288 g BnM
+C 289 h 74 55
+C 289 g FLC
+C 290 h 73 55
+C 290 g GLd
+C 291 h 71 55
+C 291 g Hmi
+C 292 h 70 55
+C 292 g Fcn
+C 293 h 6e 55
+C 293 g D=#
+C 294 h 6d 55
+C 294 g EzU
+C 295 h 6b 55
+C 295 g HeF
+C 296 h 6a 55
+C 296 g s5
+C 297 h 68 55
+C 297 g CAo
+D 297 k T
+C 298 h 67 55
+C 299 h 65 55
+C 300 h 64 55
+C 301 h 62 55
+C 302 h 61 55
+C 302 g Go3
+U 302 k T
+C 303 h 5f 55
+C 303 g )z
+C 304 h 5e 55
+C 304 g BnC
+C 305 h 5c 55
+C 305 g E=!
+C 306 h 5b 55
+C 306 g E)z
+C 307 h 59 55
+C 307 g CAo
+D 307 k T
+C 308 h 58 55
+C 309 h 56 55
+C 310 h 55 55
+C 311 h 53 55
+C 311 g F$*
+U 311 k T
+C 312 h 52 55
+C 312 g BB@
+C 313 h 50 55
+C 313 g !u
+C 314 h 4f 55
+C 314 g F}n
+C 315 h 4d 55
+C 315 g CAo
+D 315 k T
+C 316 h 4c 55
+C 317 h 4a 55
+C 318 h 49 55
+C 318 g FzJ
+U 318 k T
+C 319 h 47 55
+C 319 g GBG
+C 320 h 46 55
+C 320 g D$M
+C 321 h 44 55
+C 321 g HAy
+U 322 Left
+C 337 h 44 53
+C 337 g %4
+D 337 Up
+C 338 h 44 52
+C 338 g Df?
+C 339 h 44 50
+C 339 g G}:
+C 340 h 44 4f
+C 340 g G"b
+C 341 h 44 4d
+C 341 g BrZ
+C 342 h 44 4c
+C 342 g F~@
+C 343 h 44 4a
+C 343 g G5.
+C 344 h 44 49
+C 344 g s,
+C 345 h 44 47
+C 345 g BKb
+U 346 Up
+Q 388 3

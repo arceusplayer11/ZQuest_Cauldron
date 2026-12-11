@@ -1,3 +1,1353 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ec716cfe1697b1b458b4393bb22d8738b3138866757455d5bcdc9fbd77ac1343
-size 37067
+M debug true
+M frames 70
+M length 1336
+M qst playground.qst
+M qst_hash 9506D7C373EFDB4887E76825AAB77E35
+M script_trace true
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 5
+M sync_rng true
+M test_mode true
+M time_created Fri Jan 13 02:05:05 2023
+M time_updated Wed Mar 12 17:01:59 2025
+M uuid cb2b359f-5724-43de-a93d-cac0fa4d5d44
+M version latest
+M zc_version_created 2.55.0 Nightly (Alpha 111/112)
+M zc_version_updated 2.55.8
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1673604305
+R 0 2 257 1972132457
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=5
+C 0 h 80 50
+C 0 g Dv?
+C 1 g B5R
+C 2 g 9,
+C 3 g F7d
+C 4 g H#t
+C 5 g ETW
+C 6 g E*b
+C 7 g GO+
+C 8 g B79
+C 9 g Esv
+C 10 g Esc
+C 11 g GWw
+C 12 g Bbd
+C 13 g JZ
+C 14 g Cc,
+C 15 g l;
+C 16 g [t
+C 17 g E0.
+C 18 g FmV
+C 19 g Gh;
+C 20 g FwN
+C 21 g D?h
+C 22 g Da^
+C 23 g D=j
+C 24 g FHg
+C 25 g C]1
+C 26 g D1c
+C 27 g DN|
+C 28 g M7
+C 29 g C7i
+C 30 g Do/
+C 31 g D/X
+C 32 g C2B
+C 33 g q%
+C 34 g BJL
+C 35 g B)4
+C 36 g G?z
+C 37 g EQe
+C 38 g H,v
+C 39 g Dh$
+C 40 g C>@
+C 41 g ?^
+C 42 g DuM
+C 43 g C7(
+C 44 g Ey
+C 45 g Bhz
+C 46 g C[&
+C 47 g B2B
+C 48 g H2^
+C 49 g BBX
+C 50 g ](
+C 51 g G%[
+C 52 g F]F
+C 53 g B_r
+C 54 g DN@
+C 55 g ErE
+C 56 g Ema
+C 57 g C~}
+C 58 g GpK
+C 59 g CCX
+C 60 g H4.
+C 61 g BH>
+C 62 g u}
+C 63 g Ha`
+C 64 g DWg
+C 65 g DfM
+C 66 trace: maths for: -10
+C 66 trace: 10 / i = -1
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = -1
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -20
+C 66 trace: i - i = 0
+C 66 trace: i * i = 100
+C 66 trace: i * -i = -100
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -10
+C 66 trace: i + 100000 = 99990
+C 66 trace: i - 100000 = -100010
+C 66 trace: i * 100000 = -141006.5408
+C 66 trace: i * -100000 = 141006.5408
+C 66 trace: i / 100000 = -0.0001
+C 66 trace: i / -100000 = 0.0001
+C 66 trace: i % 50 = -10
+C 66 trace: i % -50 = -10
+C 66 trace: maths for: -100000
+C 66 trace: 10 / i = -0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -10000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -200000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 27644.7232
+C 66 trace: i * -i = -27644.7232
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -100000
+C 66 trace: i + 100000 = 0
+C 66 trace: i - 100000 = -200000
+C 66 trace: i * 100000 = -27644.7232
+C 66 trace: i * -100000 = 27644.7232
+C 66 trace: i / 100000 = -1
+C 66 trace: i / -100000 = 1
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -141006.5408
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -14100.654
+C 66 trace: i % 10 = -6.5408
+C 66 trace: i + i = 147483.648
+C 66 trace: i - i = 0
+C 66 trace: i * i = 152445.0092
+C 66 trace: i * -i = -152445.0092
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -141006.5408
+C 66 trace: i + 100000 = -41006.5408
+C 66 trace: i - 100000 = 188490.1888
+C 66 trace: i * 100000 = 153049.4976
+C 66 trace: i * -100000 = -153049.4976
+C 66 trace: i / 100000 = -1.41
+C 66 trace: i / -100000 = 1.41
+C 66 trace: i % 50 = -6.5408
+C 66 trace: i % -50 = -6.5408
+C 66 trace: maths for: -9
+C 66 trace: 10 / i = -1.1111
+C 66 trace: 10 % i = 1
+C 66 trace: i / 10 = -0.9
+C 66 trace: i % 10 = -9
+C 66 trace: i + i = -18
+C 66 trace: i - i = 0
+C 66 trace: i * i = 81
+C 66 trace: i * -i = -81
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -9
+C 66 trace: i + 100000 = 99991
+C 66 trace: i - 100000 = -100009
+C 66 trace: i * 100000 = -41006.5408
+C 66 trace: i * -100000 = 41006.5408
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -9
+C 66 trace: i % -50 = -9
+C 66 trace: maths for: -90000
+C 66 trace: 10 / i = -0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -9000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -180000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 121176.4736
+C 66 trace: i * -i = -121176.4736
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -90000
+C 66 trace: i + 100000 = 10000
+C 66 trace: i - 100000 = -190000
+C 66 trace: i * 100000 = 103968.768
+C 66 trace: i * -100000 = -103968.768
+C 66 trace: i / 100000 = -0.9
+C 66 trace: i / -100000 = 0.9
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -41006.5408
+C 66 trace: 10 / i = -0.0002
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -4100.654
+C 66 trace: i % 10 = -6.5408
+C 66 trace: i + i = -82013.0816
+C 66 trace: i - i = 0
+C 66 trace: i * i = 56691.998
+C 66 trace: i * -i = -56691.998
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -41006.5408
+C 66 trace: i + 100000 = 58993.4592
+C 66 trace: i - 100000 = -141006.5408
+C 66 trace: i * 100000 = 180694.2208
+C 66 trace: i * -100000 = -180694.2208
+C 66 trace: i / 100000 = -0.41
+C 66 trace: i / -100000 = 0.41
+C 66 trace: i % 50 = -6.5408
+C 66 trace: i % -50 = -6.5408
+C 66 trace: maths for: -8
+C 66 trace: 10 / i = -1.25
+C 66 trace: 10 % i = 2
+C 66 trace: i / 10 = -0.8
+C 66 trace: i % 10 = -8
+C 66 trace: i + i = -16
+C 66 trace: i - i = 0
+C 66 trace: i * i = 64
+C 66 trace: i * -i = -64
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -8
+C 66 trace: i + 100000 = 99992
+C 66 trace: i - 100000 = -100008
+C 66 trace: i * 100000 = 58993.4592
+C 66 trace: i * -100000 = -58993.4592
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -8
+C 66 trace: i % -50 = -8
+C 66 trace: maths for: -80000
+C 66 trace: 10 / i = -0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -8000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -160000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 69232.2304
+C 66 trace: i * -i = -69232.2304
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -80000
+C 66 trace: i + 100000 = 20000
+C 66 trace: i - 100000 = -180000
+C 66 trace: i * 100000 = -193914.4704
+C 66 trace: i * -100000 = 193914.4704
+C 66 trace: i / 100000 = -0.8
+C 66 trace: i / -100000 = 0.8
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 58993.4592
+C 66 trace: 10 / i = 0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 5899.3459
+C 66 trace: i % 10 = 3.4592
+C 66 trace: i + i = 117986.9184
+C 66 trace: i - i = 0
+C 66 trace: i * i = 16228.4332
+C 66 trace: i * -i = -16228.4332
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 158993.4592
+C 66 trace: i - 100000 = -41006.5408
+C 66 trace: i * 100000 = 208338.944
+C 66 trace: i * -100000 = -208338.944
+C 66 trace: i / 100000 = 0.5899
+C 66 trace: i / -100000 = -0.5899
+C 66 trace: i % 50 = 43.4592
+C 66 trace: i % -50 = 43.4592
+C 66 trace: maths for: -7
+C 66 trace: 10 / i = -1.4285
+C 66 trace: 10 % i = 3
+C 66 trace: i / 10 = -0.7
+C 66 trace: i % 10 = -7
+C 66 trace: i + i = -14
+C 66 trace: i - i = 0
+C 66 trace: i * i = 49
+C 66 trace: i * -i = -49
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -7
+C 66 trace: i + 100000 = 99993
+C 66 trace: i - 100000 = -100007
+C 66 trace: i * 100000 = 158993.4592
+C 66 trace: i * -100000 = -158993.4592
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -7
+C 66 trace: i % -50 = -7
+C 66 trace: maths for: -70000
+C 66 trace: 10 / i = -0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -7000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -140000
+C 66 trace: i - i = 0
+C 66 trace: i * i = -128188.0064
+C 66 trace: i * -i = 128188.0064
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -70000
+C 66 trace: i + 100000 = 30000
+C 66 trace: i - 100000 = -170000
+C 66 trace: i * 100000 = -62300.9792
+C 66 trace: i * -100000 = 62300.9792
+C 66 trace: i / 100000 = -0.7
+C 66 trace: i / -100000 = 0.7
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 158993.4592
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 15899.3459
+C 66 trace: i % 10 = 3.4592
+C 66 trace: i + i = -111509.8112
+C 66 trace: i - i = 0
+C 66 trace: i * i = 31054.3148
+C 66 trace: i * -i = -31054.3148
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = -170503.2704
+C 66 trace: i - 100000 = 58993.4592
+C 66 trace: i * 100000 = -193513.0624
+C 66 trace: i * -100000 = 193513.0624
+C 66 trace: i / 100000 = 1.5899
+C 66 trace: i / -100000 = -1.5899
+C 66 trace: i % 50 = 43.4592
+C 66 trace: i % -50 = 43.4592
+C 66 trace: maths for: -6
+C 66 trace: 10 / i = -1.6666
+C 66 trace: 10 % i = 4
+C 66 trace: i / 10 = -0.6
+C 66 trace: i % 10 = -6
+C 66 trace: i + i = -12
+C 66 trace: i - i = 0
+C 66 trace: i * i = 36
+C 66 trace: i * -i = -36
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -6
+C 66 trace: i + 100000 = 99994
+C 66 trace: i - 100000 = -100006
+C 66 trace: i * 100000 = -170503.2704
+C 66 trace: i * -100000 = 170503.2704
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -6
+C 66 trace: i % -50 = -6
+C 66 trace: maths for: -60000
+C 66 trace: 10 / i = -0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -6000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -120000
+C 66 trace: i - i = 0
+C 66 trace: i * i = -41587.5072
+C 66 trace: i * -i = 41587.5072
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -60000
+C 66 trace: i + 100000 = 40000
+C 66 trace: i - 100000 = -160000
+C 66 trace: i * 100000 = 69312.512
+C 66 trace: i * -100000 = -69312.512
+C 66 trace: i / 100000 = -0.6
+C 66 trace: i / -100000 = 0.6
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -170503.2704
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -17050.327
+C 66 trace: i % 10 = -3.2704
+C 66 trace: i + i = 88490.1888
+C 66 trace: i - i = 0
+C 66 trace: i * i = 20080.6603
+C 66 trace: i * -i = -20080.6603
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -170503.2704
+C 66 trace: i + 100000 = -70503.2704
+C 66 trace: i - 100000 = 158993.4592
+C 66 trace: i * 100000 = -165868.3392
+C 66 trace: i * -100000 = 165868.3392
+C 66 trace: i / 100000 = -1.705
+C 66 trace: i / -100000 = 1.705
+C 66 trace: i % 50 = -3.2704
+C 66 trace: i % -50 = -3.2704
+C 66 trace: maths for: -5
+C 66 trace: 10 / i = -2
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = -0.5
+C 66 trace: i % 10 = -5
+C 66 trace: i + i = -10
+C 66 trace: i - i = 0
+C 66 trace: i * i = 25
+C 66 trace: i * -i = -25
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -5
+C 66 trace: i + 100000 = 99995
+C 66 trace: i - 100000 = -100005
+C 66 trace: i * 100000 = -70503.2704
+C 66 trace: i * -100000 = 70503.2704
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -5
+C 66 trace: i % -50 = -5
+C 66 trace: maths for: -50000
+C 66 trace: 10 / i = -0.0002
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -5000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -100000
+C 66 trace: i - i = 0
+C 66 trace: i * i = -100463.0016
+C 66 trace: i * -i = 100463.0016
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -50000
+C 66 trace: i + 100000 = 50000
+C 66 trace: i - 100000 = -150000
+C 66 trace: i * 100000 = 200926.0032
+C 66 trace: i * -100000 = -200926.0032
+C 66 trace: i / 100000 = -0.5
+C 66 trace: i / -100000 = 0.5
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -70503.2704
+C 66 trace: 10 / i = -0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -7050.327
+C 66 trace: i % 10 = -3.2704
+C 66 trace: i + i = -141006.5408
+C 66 trace: i - i = 0
+C 66 trace: i * i = 145485.4347
+C 66 trace: i * -i = -145485.4347
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -70503.2704
+C 66 trace: i + 100000 = 29496.7296
+C 66 trace: i - 100000 = -170503.2704
+C 66 trace: i * 100000 = -138223.616
+C 66 trace: i * -100000 = 138223.616
+C 66 trace: i / 100000 = -0.705
+C 66 trace: i / -100000 = 0.705
+C 66 trace: i % 50 = -3.2704
+C 66 trace: i % -50 = -3.2704
+C 66 trace: maths for: -4
+C 66 trace: 10 / i = -2.5
+C 66 trace: 10 % i = 2
+C 66 trace: i / 10 = -0.4
+C 66 trace: i % 10 = -4
+C 66 trace: i + i = -8
+C 66 trace: i - i = 0
+C 66 trace: i * i = 16
+C 66 trace: i * -i = -16
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -4
+C 66 trace: i + 100000 = 99996
+C 66 trace: i - 100000 = -100004
+C 66 trace: i * 100000 = 29496.7296
+C 66 trace: i * -100000 = -29496.7296
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -4
+C 66 trace: i % -50 = -4
+C 66 trace: maths for: -40000
+C 66 trace: 10 / i = -0.0002
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -4000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -80000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 124682.24
+C 66 trace: i * -i = -124682.24
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -40000
+C 66 trace: i + 100000 = 60000
+C 66 trace: i - 100000 = -140000
+C 66 trace: i * 100000 = -96957.2352
+C 66 trace: i * -100000 = 96957.2352
+C 66 trace: i / 100000 = -0.4
+C 66 trace: i / -100000 = 0.4
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 29496.7296
+C 66 trace: 10 / i = 0.0003
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 2949.6729
+C 66 trace: i % 10 = 6.7296
+C 66 trace: i + i = 58993.4592
+C 66 trace: i - i = 0
+C 66 trace: i * i = -103317.0741
+C 66 trace: i * -i = 103317.0741
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 129496.7296
+C 66 trace: i - 100000 = -70503.2704
+C 66 trace: i * 100000 = -110578.8928
+C 66 trace: i * -100000 = 110578.8928
+C 66 trace: i / 100000 = 0.2949
+C 66 trace: i / -100000 = -0.2949
+C 66 trace: i % 50 = 46.7296
+C 66 trace: i % -50 = 46.7296
+C 66 trace: maths for: -3
+C 66 trace: 10 / i = -3.3333
+C 66 trace: 10 % i = 1
+C 66 trace: i / 10 = -0.3
+C 66 trace: i % 10 = -3
+C 66 trace: i + i = -6
+C 66 trace: i - i = 0
+C 66 trace: i * i = 9
+C 66 trace: i * -i = -9
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -3
+C 66 trace: i + 100000 = 99997
+C 66 trace: i - 100000 = -100003
+C 66 trace: i * 100000 = 129496.7296
+C 66 trace: i * -100000 = -129496.7296
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -3
+C 66 trace: i % -50 = -3
+C 66 trace: maths for: -30000
+C 66 trace: 10 / i = -0.0003
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -3000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -60000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 204351.488
+C 66 trace: i * -i = -204351.488
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -30000
+C 66 trace: i + 100000 = 70000
+C 66 trace: i - 100000 = -130000
+C 66 trace: i * 100000 = 34656.256
+C 66 trace: i * -100000 = -34656.256
+C 66 trace: i / 100000 = -0.3
+C 66 trace: i / -100000 = 0.3
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 129496.7296
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 12949.6729
+C 66 trace: i % 10 = 6.7296
+C 66 trace: i + i = -170503.2704
+C 66 trace: i - i = 0
+C 66 trace: i * i = 132666.5931
+C 66 trace: i * -i = -132666.5931
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = -200000
+C 66 trace: i - 100000 = 29496.7296
+C 66 trace: i * 100000 = -82934.1696
+C 66 trace: i * -100000 = 82934.1696
+C 66 trace: i / 100000 = 1.2949
+C 66 trace: i / -100000 = -1.2949
+C 66 trace: i % 50 = 46.7296
+C 66 trace: i % -50 = 46.7296
+C 66 trace: maths for: -2
+C 66 trace: 10 / i = -5
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = -0.2
+C 66 trace: i % 10 = -2
+C 66 trace: i + i = -4
+C 66 trace: i - i = 0
+C 66 trace: i * i = 4
+C 66 trace: i * -i = -4
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -2
+C 66 trace: i + 100000 = 99998
+C 66 trace: i - 100000 = -100002
+C 66 trace: i * 100000 = -200000
+C 66 trace: i * -100000 = 200000
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -2
+C 66 trace: i % -50 = -2
+C 66 trace: maths for: -20000
+C 66 trace: 10 / i = -0.0005
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -2000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -40000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 138544.7424
+C 66 trace: i * -i = -138544.7424
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -20000
+C 66 trace: i + 100000 = 80000
+C 66 trace: i - 100000 = -120000
+C 66 trace: i * 100000 = 166269.7472
+C 66 trace: i * -100000 = -166269.7472
+C 66 trace: i / 100000 = -0.2
+C 66 trace: i / -100000 = 0.2
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -200000
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -20000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 29496.7296
+C 66 trace: i - i = 0
+C 66 trace: i * i = 110578.8928
+C 66 trace: i * -i = -110578.8928
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -200000
+C 66 trace: i + 100000 = -100000
+C 66 trace: i - 100000 = 129496.7296
+C 66 trace: i * 100000 = -55289.4464
+C 66 trace: i * -100000 = 55289.4464
+C 66 trace: i / 100000 = -2
+C 66 trace: i / -100000 = 2
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -1
+C 66 trace: 10 / i = -10
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = -0.1
+C 66 trace: i % 10 = -1
+C 66 trace: i + i = -2
+C 66 trace: i - i = 0
+C 66 trace: i * i = 1
+C 66 trace: i * -i = -1
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -1
+C 66 trace: i + 100000 = 99999
+C 66 trace: i - 100000 = -100001
+C 66 trace: i * 100000 = -100000
+C 66 trace: i * -100000 = 100000
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = -1
+C 66 trace: i % -50 = -1
+C 66 trace: maths for: -10000
+C 66 trace: 10 / i = -0.001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -1000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -20000
+C 66 trace: i - i = 0
+C 66 trace: i * i = -72737.9968
+C 66 trace: i * -i = 72737.9968
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -10000
+C 66 trace: i + 100000 = 90000
+C 66 trace: i - 100000 = -110000
+C 66 trace: i * 100000 = -131613.4912
+C 66 trace: i * -100000 = 131613.4912
+C 66 trace: i / 100000 = -0.1
+C 66 trace: i / -100000 = 0.1
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -100000
+C 66 trace: 10 / i = -0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -10000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -200000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 27644.7232
+C 66 trace: i * -i = -27644.7232
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -100000
+C 66 trace: i + 100000 = 0
+C 66 trace: i - 100000 = -200000
+C 66 trace: i * 100000 = -27644.7232
+C 66 trace: i * -100000 = 27644.7232
+C 66 trace: i / 100000 = -1
+C 66 trace: i / -100000 = 1
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 0
+C 66 trace: 10 / i = 214748.3647
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = 0
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 0
+C 66 trace: i - i = 0
+C 66 trace: i * i = 0
+C 66 trace: i * -i = 0
+C 66 trace: i / i = 214748.3647
+C 66 trace: i / -i = 214748.3647
+C 66 trace: i % (i - 50) = 0
+C 66 trace: i + 100000 = 100000
+C 66 trace: i - 100000 = -100000
+C 66 trace: i * 100000 = 0
+C 66 trace: i * -100000 = 0
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 0
+C 66 trace: 10 / i = 214748.3647
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = 0
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 0
+C 66 trace: i - i = 0
+C 66 trace: i * i = 0
+C 66 trace: i * -i = 0
+C 66 trace: i / i = 214748.3647
+C 66 trace: i / -i = 214748.3647
+C 66 trace: i % (i - 50) = 0
+C 66 trace: i + 100000 = 100000
+C 66 trace: i - 100000 = -100000
+C 66 trace: i * 100000 = 0
+C 66 trace: i * -100000 = 0
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 0
+C 66 trace: 10 / i = 214748.3647
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = 0
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 0
+C 66 trace: i - i = 0
+C 66 trace: i * i = 0
+C 66 trace: i * -i = 0
+C 66 trace: i / i = 214748.3647
+C 66 trace: i / -i = 214748.3647
+C 66 trace: i % (i - 50) = 0
+C 66 trace: i + 100000 = 100000
+C 66 trace: i - 100000 = -100000
+C 66 trace: i * 100000 = 0
+C 66 trace: i * -100000 = 0
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 1
+C 66 trace: 10 / i = 10
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = 0.1
+C 66 trace: i % 10 = 1
+C 66 trace: i + i = 2
+C 66 trace: i - i = 0
+C 66 trace: i * i = 1
+C 66 trace: i * -i = -1
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 1
+C 66 trace: i + 100000 = 100001
+C 66 trace: i - 100000 = -99999
+C 66 trace: i * 100000 = 100000
+C 66 trace: i * -100000 = -100000
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 1
+C 66 trace: i % -50 = 1
+C 66 trace: maths for: 10000
+C 66 trace: 10 / i = 0.001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 1000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 20000
+C 66 trace: i - i = 0
+C 66 trace: i * i = -72737.9968
+C 66 trace: i * -i = 72737.9968
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 110000
+C 66 trace: i - 100000 = -90000
+C 66 trace: i * 100000 = 131613.4912
+C 66 trace: i * -100000 = -131613.4912
+C 66 trace: i / 100000 = 0.1
+C 66 trace: i / -100000 = -0.1
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 100000
+C 66 trace: 10 / i = 0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 10000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 200000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 27644.7232
+C 66 trace: i * -i = -27644.7232
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 200000
+C 66 trace: i - 100000 = 0
+C 66 trace: i * 100000 = 27644.7232
+C 66 trace: i * -100000 = -27644.7232
+C 66 trace: i / 100000 = 1
+C 66 trace: i / -100000 = -1
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 2
+C 66 trace: 10 / i = 5
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = 0.2
+C 66 trace: i % 10 = 2
+C 66 trace: i + i = 4
+C 66 trace: i - i = 0
+C 66 trace: i * i = 4
+C 66 trace: i * -i = -4
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 2
+C 66 trace: i + 100000 = 100002
+C 66 trace: i - 100000 = -99998
+C 66 trace: i * 100000 = 200000
+C 66 trace: i * -100000 = -200000
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 2
+C 66 trace: i % -50 = 2
+C 66 trace: maths for: 20000
+C 66 trace: 10 / i = 0.0005
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 2000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 40000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 138544.7424
+C 66 trace: i * -i = -138544.7424
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 120000
+C 66 trace: i - 100000 = -80000
+C 66 trace: i * 100000 = -166269.7472
+C 66 trace: i * -100000 = 166269.7472
+C 66 trace: i / 100000 = 0.2
+C 66 trace: i / -100000 = -0.2
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 200000
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 20000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = -29496.7296
+C 66 trace: i - i = 0
+C 66 trace: i * i = 110578.8928
+C 66 trace: i * -i = -110578.8928
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = -129496.7296
+C 66 trace: i - 100000 = 100000
+C 66 trace: i * 100000 = 55289.4464
+C 66 trace: i * -100000 = -55289.4464
+C 66 trace: i / 100000 = 2
+C 66 trace: i / -100000 = -2
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 3
+C 66 trace: 10 / i = 3.3333
+C 66 trace: 10 % i = 1
+C 66 trace: i / 10 = 0.3
+C 66 trace: i % 10 = 3
+C 66 trace: i + i = 6
+C 66 trace: i - i = 0
+C 66 trace: i * i = 9
+C 66 trace: i * -i = -9
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 3
+C 66 trace: i + 100000 = 100003
+C 66 trace: i - 100000 = -99997
+C 66 trace: i * 100000 = -129496.7296
+C 66 trace: i * -100000 = 129496.7296
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 3
+C 66 trace: i % -50 = 3
+C 66 trace: maths for: 30000
+C 66 trace: 10 / i = 0.0003
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 3000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 60000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 204351.488
+C 66 trace: i * -i = -204351.488
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 130000
+C 66 trace: i - 100000 = -70000
+C 66 trace: i * 100000 = -34656.256
+C 66 trace: i * -100000 = 34656.256
+C 66 trace: i / 100000 = 0.3
+C 66 trace: i / -100000 = -0.3
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -129496.7296
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -12949.6729
+C 66 trace: i % 10 = -6.7296
+C 66 trace: i + i = 170503.2704
+C 66 trace: i - i = 0
+C 66 trace: i * i = 132666.5931
+C 66 trace: i * -i = -132666.5931
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -129496.7296
+C 66 trace: i + 100000 = -29496.7296
+C 66 trace: i - 100000 = 200000
+C 66 trace: i * 100000 = 82934.1696
+C 66 trace: i * -100000 = -82934.1696
+C 66 trace: i / 100000 = -1.2949
+C 66 trace: i / -100000 = 1.2949
+C 66 trace: i % 50 = -46.7296
+C 66 trace: i % -50 = -46.7296
+C 66 trace: maths for: 4
+C 66 trace: 10 / i = 2.5
+C 66 trace: 10 % i = 2
+C 66 trace: i / 10 = 0.4
+C 66 trace: i % 10 = 4
+C 66 trace: i + i = 8
+C 66 trace: i - i = 0
+C 66 trace: i * i = 16
+C 66 trace: i * -i = -16
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 4
+C 66 trace: i + 100000 = 100004
+C 66 trace: i - 100000 = -99996
+C 66 trace: i * 100000 = -29496.7296
+C 66 trace: i * -100000 = 29496.7296
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 4
+C 66 trace: i % -50 = 4
+C 66 trace: maths for: 40000
+C 66 trace: 10 / i = 0.0002
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 4000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 80000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 124682.24
+C 66 trace: i * -i = -124682.24
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 140000
+C 66 trace: i - 100000 = -60000
+C 66 trace: i * 100000 = 96957.2352
+C 66 trace: i * -100000 = -96957.2352
+C 66 trace: i / 100000 = 0.4
+C 66 trace: i / -100000 = -0.4
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -29496.7296
+C 66 trace: 10 / i = -0.0003
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -2949.6729
+C 66 trace: i % 10 = -6.7296
+C 66 trace: i + i = -58993.4592
+C 66 trace: i - i = 0
+C 66 trace: i * i = -103317.0741
+C 66 trace: i * -i = 103317.0741
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -29496.7296
+C 66 trace: i + 100000 = 70503.2704
+C 66 trace: i - 100000 = -129496.7296
+C 66 trace: i * 100000 = 110578.8928
+C 66 trace: i * -100000 = -110578.8928
+C 66 trace: i / 100000 = -0.2949
+C 66 trace: i / -100000 = 0.2949
+C 66 trace: i % 50 = -46.7296
+C 66 trace: i % -50 = -46.7296
+C 66 trace: maths for: 5
+C 66 trace: 10 / i = 2
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = 0.5
+C 66 trace: i % 10 = 5
+C 66 trace: i + i = 10
+C 66 trace: i - i = 0
+C 66 trace: i * i = 25
+C 66 trace: i * -i = -25
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 5
+C 66 trace: i + 100000 = 100005
+C 66 trace: i - 100000 = -99995
+C 66 trace: i * 100000 = 70503.2704
+C 66 trace: i * -100000 = -70503.2704
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 5
+C 66 trace: i % -50 = 5
+C 66 trace: maths for: 50000
+C 66 trace: 10 / i = 0.0002
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 5000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 100000
+C 66 trace: i - i = 0
+C 66 trace: i * i = -100463.0016
+C 66 trace: i * -i = 100463.0016
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 150000
+C 66 trace: i - 100000 = -50000
+C 66 trace: i * 100000 = -200926.0032
+C 66 trace: i * -100000 = 200926.0032
+C 66 trace: i / 100000 = 0.5
+C 66 trace: i / -100000 = -0.5
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 70503.2704
+C 66 trace: 10 / i = 0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 7050.327
+C 66 trace: i % 10 = 3.2704
+C 66 trace: i + i = 141006.5408
+C 66 trace: i - i = 0
+C 66 trace: i * i = 145485.4347
+C 66 trace: i * -i = -145485.4347
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 170503.2704
+C 66 trace: i - 100000 = -29496.7296
+C 66 trace: i * 100000 = 138223.616
+C 66 trace: i * -100000 = -138223.616
+C 66 trace: i / 100000 = 0.705
+C 66 trace: i / -100000 = -0.705
+C 66 trace: i % 50 = 3.2704
+C 66 trace: i % -50 = 3.2704
+C 66 trace: maths for: 6
+C 66 trace: 10 / i = 1.6666
+C 66 trace: 10 % i = 4
+C 66 trace: i / 10 = 0.6
+C 66 trace: i % 10 = 6
+C 66 trace: i + i = 12
+C 66 trace: i - i = 0
+C 66 trace: i * i = 36
+C 66 trace: i * -i = -36
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 6
+C 66 trace: i + 100000 = 100006
+C 66 trace: i - 100000 = -99994
+C 66 trace: i * 100000 = 170503.2704
+C 66 trace: i * -100000 = -170503.2704
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 6
+C 66 trace: i % -50 = 6
+C 66 trace: maths for: 60000
+C 66 trace: 10 / i = 0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 6000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 120000
+C 66 trace: i - i = 0
+C 66 trace: i * i = -41587.5072
+C 66 trace: i * -i = 41587.5072
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 160000
+C 66 trace: i - 100000 = -40000
+C 66 trace: i * 100000 = -69312.512
+C 66 trace: i * -100000 = 69312.512
+C 66 trace: i / 100000 = 0.6
+C 66 trace: i / -100000 = -0.6
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 170503.2704
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 17050.327
+C 66 trace: i % 10 = 3.2704
+C 66 trace: i + i = -88490.1888
+C 66 trace: i - i = 0
+C 66 trace: i * i = 20080.6603
+C 66 trace: i * -i = -20080.6603
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = -158993.4592
+C 66 trace: i - 100000 = 70503.2704
+C 66 trace: i * 100000 = 165868.3392
+C 66 trace: i * -100000 = -165868.3392
+C 66 trace: i / 100000 = 1.705
+C 66 trace: i / -100000 = -1.705
+C 66 trace: i % 50 = 3.2704
+C 66 trace: i % -50 = 3.2704
+C 66 trace: maths for: 7
+C 66 trace: 10 / i = 1.4285
+C 66 trace: 10 % i = 3
+C 66 trace: i / 10 = 0.7
+C 66 trace: i % 10 = 7
+C 66 trace: i + i = 14
+C 66 trace: i - i = 0
+C 66 trace: i * i = 49
+C 66 trace: i * -i = -49
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 7
+C 66 trace: i + 100000 = 100007
+C 66 trace: i - 100000 = -99993
+C 66 trace: i * 100000 = -158993.4592
+C 66 trace: i * -100000 = 158993.4592
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 7
+C 66 trace: i % -50 = 7
+C 66 trace: maths for: 70000
+C 66 trace: 10 / i = 0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 7000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 140000
+C 66 trace: i - i = 0
+C 66 trace: i * i = -128188.0064
+C 66 trace: i * -i = 128188.0064
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 170000
+C 66 trace: i - 100000 = -30000
+C 66 trace: i * 100000 = 62300.9792
+C 66 trace: i * -100000 = -62300.9792
+C 66 trace: i / 100000 = 0.7
+C 66 trace: i / -100000 = -0.7
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -158993.4592
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -15899.3459
+C 66 trace: i % 10 = -3.4592
+C 66 trace: i + i = 111509.8112
+C 66 trace: i - i = 0
+C 66 trace: i * i = 31054.3148
+C 66 trace: i * -i = -31054.3148
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -158993.4592
+C 66 trace: i + 100000 = -58993.4592
+C 66 trace: i - 100000 = 170503.2704
+C 66 trace: i * 100000 = 193513.0624
+C 66 trace: i * -100000 = -193513.0624
+C 66 trace: i / 100000 = -1.5899
+C 66 trace: i / -100000 = 1.5899
+C 66 trace: i % 50 = -43.4592
+C 66 trace: i % -50 = -43.4592
+C 66 trace: maths for: 8
+C 66 trace: 10 / i = 1.25
+C 66 trace: 10 % i = 2
+C 66 trace: i / 10 = 0.8
+C 66 trace: i % 10 = 8
+C 66 trace: i + i = 16
+C 66 trace: i - i = 0
+C 66 trace: i * i = 64
+C 66 trace: i * -i = -64
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 8
+C 66 trace: i + 100000 = 100008
+C 66 trace: i - 100000 = -99992
+C 66 trace: i * 100000 = -58993.4592
+C 66 trace: i * -100000 = 58993.4592
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 8
+C 66 trace: i % -50 = 8
+C 66 trace: maths for: 80000
+C 66 trace: 10 / i = 0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 8000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 160000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 69232.2304
+C 66 trace: i * -i = -69232.2304
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 180000
+C 66 trace: i - 100000 = -20000
+C 66 trace: i * 100000 = 193914.4704
+C 66 trace: i * -100000 = -193914.4704
+C 66 trace: i / 100000 = 0.8
+C 66 trace: i / -100000 = -0.8
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: -58993.4592
+C 66 trace: 10 / i = -0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = -5899.3459
+C 66 trace: i % 10 = -3.4592
+C 66 trace: i + i = -117986.9184
+C 66 trace: i - i = 0
+C 66 trace: i * i = 16228.4332
+C 66 trace: i * -i = -16228.4332
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = -58993.4592
+C 66 trace: i + 100000 = 41006.5408
+C 66 trace: i - 100000 = -158993.4592
+C 66 trace: i * 100000 = -208338.944
+C 66 trace: i * -100000 = 208338.944
+C 66 trace: i / 100000 = -0.5899
+C 66 trace: i / -100000 = 0.5899
+C 66 trace: i % 50 = -43.4592
+C 66 trace: i % -50 = -43.4592
+C 66 trace: maths for: 9
+C 66 trace: 10 / i = 1.1111
+C 66 trace: 10 % i = 1
+C 66 trace: i / 10 = 0.9
+C 66 trace: i % 10 = 9
+C 66 trace: i + i = 18
+C 66 trace: i - i = 0
+C 66 trace: i * i = 81
+C 66 trace: i * -i = -81
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 9
+C 66 trace: i + 100000 = 100009
+C 66 trace: i - 100000 = -99991
+C 66 trace: i * 100000 = 41006.5408
+C 66 trace: i * -100000 = -41006.5408
+C 66 trace: i / 100000 = 0
+C 66 trace: i / -100000 = 0
+C 66 trace: i % 50 = 9
+C 66 trace: i % -50 = 9
+C 66 trace: maths for: 90000
+C 66 trace: 10 / i = 0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 9000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 180000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 121176.4736
+C 66 trace: i * -i = -121176.4736
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 190000
+C 66 trace: i - 100000 = -10000
+C 66 trace: i * 100000 = -103968.768
+C 66 trace: i * -100000 = 103968.768
+C 66 trace: i / 100000 = 0.9
+C 66 trace: i / -100000 = -0.9
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 41006.5408
+C 66 trace: 10 / i = 0.0002
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 4100.654
+C 66 trace: i % 10 = 6.5408
+C 66 trace: i + i = 82013.0816
+C 66 trace: i - i = 0
+C 66 trace: i * i = 56691.998
+C 66 trace: i * -i = -56691.998
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 141006.5408
+C 66 trace: i - 100000 = -58993.4592
+C 66 trace: i * 100000 = -180694.2208
+C 66 trace: i * -100000 = 180694.2208
+C 66 trace: i / 100000 = 0.41
+C 66 trace: i / -100000 = -0.41
+C 66 trace: i % 50 = 6.5408
+C 66 trace: i % -50 = 6.5408
+C 66 trace: maths for: 10
+C 66 trace: 10 / i = 1
+C 66 trace: 10 % i = 0
+C 66 trace: i / 10 = 1
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 20
+C 66 trace: i - i = 0
+C 66 trace: i * i = 100
+C 66 trace: i * -i = -100
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 10
+C 66 trace: i + 100000 = 100010
+C 66 trace: i - 100000 = -99990
+C 66 trace: i * 100000 = 141006.5408
+C 66 trace: i * -100000 = -141006.5408
+C 66 trace: i / 100000 = 0.0001
+C 66 trace: i / -100000 = -0.0001
+C 66 trace: i % 50 = 10
+C 66 trace: i % -50 = 10
+C 66 trace: maths for: 100000
+C 66 trace: 10 / i = 0.0001
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 10000
+C 66 trace: i % 10 = 0
+C 66 trace: i + i = 200000
+C 66 trace: i - i = 0
+C 66 trace: i * i = 27644.7232
+C 66 trace: i * -i = -27644.7232
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = 200000
+C 66 trace: i - 100000 = 0
+C 66 trace: i * 100000 = 27644.7232
+C 66 trace: i * -100000 = -27644.7232
+C 66 trace: i / 100000 = 1
+C 66 trace: i / -100000 = -1
+C 66 trace: i % 50 = 0
+C 66 trace: i % -50 = 0
+C 66 trace: maths for: 141006.5408
+C 66 trace: 10 / i = 0
+C 66 trace: 10 % i = 10
+C 66 trace: i / 10 = 14100.654
+C 66 trace: i % 10 = 6.5408
+C 66 trace: i + i = -147483.648
+C 66 trace: i - i = 0
+C 66 trace: i * i = 152445.0092
+C 66 trace: i * -i = -152445.0092
+C 66 trace: i / i = 1
+C 66 trace: i / -i = -1
+C 66 trace: i % (i - 50) = 50
+C 66 trace: i + 100000 = -188490.1888
+C 66 trace: i - 100000 = 41006.5408
+C 66 trace: i * 100000 = -153049.4976
+C 66 trace: i * -100000 = 153049.4976
+C 66 trace: i / 100000 = 1.41
+C 66 trace: i / -100000 = -1.41
+C 66 trace: i % 50 = 6.5408
+C 66 trace: i % -50 = 6.5408
+C 66 g F#E
+Q 70 3

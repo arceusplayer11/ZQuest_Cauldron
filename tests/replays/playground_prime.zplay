@@ -1,3 +1,102 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:535634c5c87007df7c97a8035c6564ac6dc8b86d56f69373630e897a8f58b1e9
-size 1496
+M debug true
+M frames 69
+M length 85
+M qst playground.qst
+M qst_hash 9506D7C373EFDB4887E76825AAB77E35
+M script_trace true
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 2
+M sync_rng true
+M test_mode true
+M time_created Mon Jan  9 22:00:06 2023
+M time_updated Wed Mar 12 17:01:59 2025
+M uuid c5abef32-ed0a-4d06-9e3f-652f3b92b5c8
+M version latest
+M zc_version_created 2.55.0 Nightly (Alpha 111/112)
+M zc_version_updated 2.55.8
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1673330406
+R 0 2 257 1971858558
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=2
+C 0 h 80 50
+C 0 g Dv?
+C 1 g B5R
+C 2 g HA?
+C 3 g Esx
+C 4 g Dl}
+C 5 g E;=
+C 6 g Cq:
+C 7 g 8+
+C 8 g ER]
+C 9 g HfO
+C 10 g DCd
+C 11 g HO"
+C 12 g CU(
+C 13 g EV!
+C 14 g F%K
+C 15 g GUa
+C 16 g FzL
+C 17 g #e
+C 18 g F;f
+C 19 g Bph
+C 20 g Ey`
+C 21 g Fj9
+C 22 g EP%
+C 23 g Epy
+C 24 g EDb
+C 25 g D`x
+C 26 g gE
+C 27 g B`k
+C 28 g BYC
+C 29 g B4f
+C 30 g FoJ
+C 31 g Bv%
+C 32 g BGa
+C 33 g C#:
+C 34 g EKS
+C 35 g Gc3
+C 36 g B(0
+C 37 g C_*
+C 38 g FN}
+C 39 g Cf^
+C 40 g Dp*
+C 41 g Dqp
+C 42 g FKV
+C 43 g DX
+C 44 g Fed
+C 45 g C7{
+C 46 g H+:
+C 47 g EPD
+C 48 g DGG
+C 49 g F]7
+C 50 g CCL
+C 51 g E}K
+C 52 g G6K
+C 53 g D&H
+C 54 g E|0
+C 55 g Cl[
+C 56 g DZ,
+C 57 g B9G
+C 58 g {/
+C 59 g H=A
+C 60 g D3}
+C 61 g DbU
+C 62 g D/U
+C 63 g DzY
+C 64 g B5*
+C 65 g H0Q
+C 66 trace: 2.0000
+C 66 trace: 3.0000
+C 66 trace: 643.0000
+C 66 g Fo5
+C 67 trace: 2.0000
+C 67 trace: 3.0000
+C 67 trace: 643.0000
+C 68 trace: 2.0000
+C 68 trace: 3.0000
+C 68 trace: 643.0000
+Q 69 3

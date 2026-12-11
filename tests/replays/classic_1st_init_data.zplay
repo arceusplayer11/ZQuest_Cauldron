@@ -1,3 +1,736 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4a31a56430d6705c34e94d3702d788ac15a251e5508b72d81768afdbd595ded6
-size 9716
+M author Connor
+M debug true
+M frames 524
+M init_data VERSION=2 counter[2]=7 items[0]=8 items[4]=16
+M length 717
+M qst classic_1st.qst
+M qst_hash 5833FF169985B186D58058417E918408
+M qst_title Original NES 1st Quest
+M starting_dmap 7
+M starting_retsqr 0
+M starting_scr 101
+M sync_rng true
+M test_mode true
+M time_created Tue Jul 15 19:58:23 2025
+M time_updated Tue Jul 15 21:32:43 2025
+M uuid 4fc47a87-560c-41ed-a7f0-30d24f76ded9
+M version 42
+M zc_version_created 3.0.0-prerelease.119+2025-07-14.local
+M zc_version_updated 2.55.9
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1752634703
+R 0 2 257 2051162855
+C 0 getitem Bomb (Normal)
+C 0 getitem Sword 4 (Master)
+C 0 getitem Shield 1 (Small)
+C 0 getitem Bomb (Normal)
+C 0 getitem Sword 4 (Master)
+C 0 getitem Shield 1 (Small)
+C 0 dmap=7
+C 0 scr=101
+C 0 h 80 50
+C 0 g CM[
+C 5 g b6
+C 10 g H4i
+C 15 g God
+C 20 g Co)
+C 25 g GZ_
+C 30 g E(N
+C 35 g F6W
+C 40 g :O
+C 45 g Fwu
+C 50 g Dn)
+C 55 g E;w
+C 60 g Hb2
+C 65 g Hp!
+C 70 g H<>
+C 75 g CWm
+C 80 h 80 51
+C 80 g EHH
+C 81 h 80 52
+C 81 g Hgg
+C 82 h 80 54
+C 82 g D7K
+C 83 h 80 55
+C 83 g GXa
+C 84 h 80 57
+C 84 g bc
+C 85 h 80 58
+C 85 g HNP
+C 86 h 80 59
+C 86 g H?k
+C 87 h 80 5a
+C 87 g DeI
+C 88 h 80 5c
+C 88 g G0b
+C 89 h 80 5d
+C 89 g FY9
+C 90 h 80 5f
+C 90 g ErD
+C 91 h 80 60
+C 91 g )n
+C 93 g G$~
+C 94 g D%w
+C 95 g CMt
+C 96 g D}&
+C 97 g CMt
+C 98 g xh
+C 99 g CMt
+C 100 g H.<
+C 101 g Fr1
+C 102 g D()
+C 103 g H7<
+C 104 g E[z
+C 105 g Bf%
+C 106 g ~q
+C 107 g E.<
+C 108 g H7i
+C 109 g Gb[
+C 110 g DsC
+C 111 g B|^
+C 112 g FMh
+C 113 g FC0
+C 114 g Fx.
+C 115 h 7f 60
+C 115 g B%|
+D 115 Left
+C 116 h 7e 60
+C 116 g B`e
+C 117 h 7d 60
+C 117 g D2o
+C 118 h 7b 60
+C 118 g H0|
+C 119 h 7a 60
+C 119 g C6F
+C 120 h 78 60
+C 120 g Gw;
+C 121 g Gkq
+U 121 Left
+C 122 g B,:
+C 123 g CP"
+C 124 g Gw0
+C 125 g Ee3
+C 126 g G4?
+C 127 g B[s
+C 128 g CUe
+C 129 g HS,
+C 130 g G4<
+C 131 g GDc
+C 132 g BK7
+C 133 g D1w
+C 134 g H$f
+C 135 g ES0
+C 136 sfx Sword
+C 136 g Cu5
+D 136 A
+C 137 g FbD
+C 138 g H!$
+C 139 g HK]
+C 140 g H/#
+C 141 g CzF
+C 142 g 8k
+U 142 A
+C 143 g Fhy
+C 144 g EO4
+C 145 g E"K
+C 146 g F/5
+C 147 g G&6
+C 148 sfx Sword beam
+C 148 g C7!
+C 149 g D7@
+C 150 g c`
+C 151 sfx Enemy is hit
+C 151 g H<L
+C 152 g M;
+C 153 g H6[
+C 154 g &_
+C 155 g GE8
+C 156 g C|*
+C 157 g 4m
+C 158 sfx Enemy dies
+C 158 g F`P
+C 159 g C@1
+C 160 g C_p
+C 161 g _N
+C 162 g E<{
+C 163 g G,.
+C 164 g DXJ
+C 165 g ER{
+C 166 g lo
+C 167 g Crl
+C 168 g C;j
+C 169 g CL8
+C 170 enemy died Stalfos (L1)
+C 170 h 78 5f
+C 170 g BX`
+D 170 Up
+C 171 h 78 5e
+C 171 g Cd|
+C 172 h 78 5d
+C 172 g Di?
+C 173 h 78 5b
+C 173 g HDR
+C 174 h 78 5a
+C 174 g Ct.
+C 175 h 78 58
+C 175 g G"$
+C 176 h 78 57
+C 176 g DDj
+C 177 h 78 56
+C 177 g DJu
+C 178 h 78 55
+C 178 g D9|
+C 179 h 78 53
+C 179 g Ho{
+C 180 h 78 52
+C 180 g Hkf
+C 181 h 78 50
+C 181 g HWM
+C 182 h 78 4f
+C 182 g G++
+C 183 h 78 4e
+C 183 g CXX
+C 184 h 78 4d
+C 184 g $>
+C 185 h 78 4b
+C 185 g Bf@
+C 186 h 78 4a
+C 186 g DG/
+C 187 h 78 48
+C 187 g F{:
+C 188 h 78 47
+C 188 g EiC
+C 189 h 78 46
+C 189 g D{o
+C 190 h 78 45
+C 190 g EHb
+C 191 h 78 43
+C 191 g E6]
+U 191 Up
+D 191 Left
+C 192 h 78 42
+C 192 g CSz
+C 193 h 78 40
+C 193 g HkA
+C 194 h 77 40
+C 194 g l5
+C 195 h 76 40
+C 195 g Hxw
+C 196 h 75 40
+C 196 g Bjl
+C 197 h 73 40
+C 197 g Bx3
+C 198 h 72 40
+C 198 g DIN
+C 199 h 70 40
+C 199 g C[.
+C 200 h 6f 40
+C 200 g @,
+C 201 h 6e 40
+C 201 g F39
+C 202 h 6d 40
+C 202 g B3`
+C 203 h 6b 40
+C 203 g FK9
+C 204 h 6a 40
+C 204 g Evd
+C 205 h 68 40
+C 205 g GMR
+C 206 sfx Bomb placed
+C 206 g D5H
+D 206 B
+C 207 g HIq
+C 208 g Bt(
+U 208 Left
+C 209 g D*
+C 210 g H00
+C 211 g Es3
+U 211 B
+C 212 g F)G
+C 213 g CN<
+C 214 g H9B
+C 215 g Gqg
+C 216 g D_6
+C 217 g G[S
+C 218 g F*}
+C 219 g DQ0
+C 220 g G?}
+C 221 g Bxk
+C 222 g Cwf
+C 223 h 69 40
+C 223 g l"
+D 223 Right
+C 224 h 6a 40
+C 224 g DXb
+C 225 h 6c 40
+C 225 g Ez_
+C 226 h 6d 40
+C 226 g H#0
+C 227 h 6f 40
+C 227 g F}R
+C 228 h 70 40
+C 228 g %q
+C 229 h 71 40
+C 229 g Ez+
+C 230 h 72 40
+C 230 g DbU
+C 231 h 74 40
+C 231 g D=c
+C 232 h 75 40
+C 232 g FOq
+C 233 h 77 40
+C 233 g ECE
+C 234 h 78 40
+C 234 g Zs
+C 235 h 79 40
+C 235 g CSL
+C 236 h 7a 40
+C 236 g D2l
+C 237 h 7c 40
+C 237 g GG*
+C 238 h 7d 40
+C 238 g Dmb
+C 239 h 7f 40
+C 239 g DJ5
+C 240 h 80 40
+C 240 g Etz
+C 241 h 81 40
+C 241 g G9k
+C 242 h 82 40
+C 242 g E6|
+C 243 h 84 40
+C 243 g Gu5
+C 244 h 85 40
+C 244 g {g
+C 245 h 87 40
+C 245 g DqS
+C 246 h 88 40
+C 246 g F5"
+C 247 g Euk
+U 247 Right
+C 248 g C$!
+C 249 g F+9
+C 250 g Bu%
+C 251 g B0J
+C 252 g DJD
+C 253 g HpX
+C 254 g H$
+C 255 sfx Bomb blast
+C 255 g #U
+C 256 g G`M
+C 257 g D{k
+C 258 g Cb2
+C 259 g Fl!
+C 260 g FXD
+C 261 g BC9
+C 262 g HE~
+C 263 g 3X
+C 264 g hq
+C 265 g G)H
+C 266 g HB|
+C 267 g Ha3
+C 268 g H(8
+C 269 g E{E
+C 270 h 88 41
+C 270 g Boq
+D 270 Down
+C 271 h 88 42
+C 271 g Dh&
+C 272 h 88 44
+C 272 g E$r
+C 273 h 88 45
+C 273 g EoZ
+C 274 h 88 47
+C 274 g E]M
+C 275 sfx Enemy is hit
+C 275 h 88 48
+C 275 g H#v
+C 276 h 88 49
+C 276 g Bh2
+C 277 h 88 4a
+C 277 g Fdh
+C 278 h 88 4c
+C 278 g H#f
+C 279 h 88 4d
+C 279 g ErI
+C 280 h 88 4f
+C 280 g EQ(
+C 281 h 88 50
+C 281 g E|.
+C 282 sfx Enemy dies
+C 282 h 88 51
+C 282 g H)f
+C 283 h 88 52
+C 283 g G)Q
+C 284 h 88 54
+C 284 g G`C
+C 285 h 88 55
+C 285 g C*e
+C 286 h 88 57
+C 286 g C~+
+C 287 h 88 58
+C 287 g oI
+C 288 h 88 59
+C 288 g CBL
+C 289 sfx Bomb placed
+C 289 g HoJ
+U 289 Down
+D 289 B
+C 290 g DTR
+C 291 g B5l
+C 292 g B_w
+C 293 g D<|
+C 294 enemy died Stalfos (L1)
+C 294 g B*6
+U 294 B
+C 295 g EJ"
+C 296 g Fu%
+C 297 g B>.
+C 298 sfx Player is hit
+C 298 g E+[
+C 299 h 88 55
+C 299 g FP+
+C 300 h 88 51
+C 300 g Cn}
+C 301 h 88 4d
+C 301 g EF"
+C 302 h 88 49
+C 302 g B*B
+D 302 Up
+C 303 h 88 45
+C 303 g FMQ
+C 304 h 88 41
+C 304 g BO"
+C 305 h 88 3d
+C 305 g oT
+C 306 h 88 39
+C 306 g FG.
+C 307 g E!n
+C 308 h 88 38
+C 308 g D2]
+C 309 h 88 37
+C 309 g GB[
+C 310 h 88 36
+C 310 g Gse
+C 311 h 88 35
+C 311 g Gy!
+C 312 h 88 33
+C 312 g Frd
+C 313 h 88 32
+C 313 g G@u
+C 314 h 88 30
+C 314 g GB+
+C 315 h 88 2f
+C 315 g Dx&
+C 316 h 88 2e
+C 316 g $/
+C 317 h 88 2d
+C 317 g GY1
+C 318 h 88 2b
+C 318 g CGH
+C 319 h 88 2a
+C 319 g DO#
+C 320 h 88 28
+C 320 g GJT
+C 321 g lh
+U 321 Up
+C 322 h 87 28
+C 322 g Fq~
+D 322 Left
+C 323 h 86 28
+C 323 g G=:
+C 324 h 85 28
+C 324 g C?=
+C 325 h 83 28
+C 325 g |,
+C 326 h 82 28
+C 326 g Dd/
+C 327 h 80 28
+C 327 g Dhf
+C 328 h 7f 28
+C 328 g D6a
+C 329 g FMe
+U 329 Left
+C 330 g Fc6
+C 331 g HdB
+C 332 h 80 28
+C 332 g FA<
+D 332 Down
+C 333 h 80 29
+C 333 g HO.
+C 334 h 80 2a
+C 334 g ^:
+C 335 h 80 2c
+C 335 g C0u
+C 336 h 80 2d
+C 336 g Bmj
+C 337 h 80 2f
+C 337 g F9(
+C 338 sfx Bomb blast
+C 338 sfx Enemy is hit
+C 338 h 80 30
+C 338 g H73
+C 339 h 80 31
+C 339 g <I
+C 340 h 80 32
+C 340 g E]o
+C 341 h 80 34
+C 341 g BjQ
+C 342 h 80 35
+C 342 g HD@
+C 343 h 80 37
+C 343 g Hw"
+C 344 h 80 38
+C 344 g BQ8
+C 345 sfx Enemy dies
+C 345 h 80 39
+C 345 g C51
+C 346 h 80 3a
+C 346 g DK~
+C 347 h 80 3c
+C 347 g CEm
+C 348 h 80 3d
+C 348 g C1:
+C 349 h 80 3f
+C 349 g B?@
+C 350 h 80 40
+C 350 g CI[
+C 351 g Dl>
+U 351 Down
+C 352 g H%A
+C 353 g |&
+C 354 g G>{
+C 355 g ,s
+C 356 g G`}
+C 357 enemy died Stalfos (L1)
+C 357 g DfG
+C 358 g HB)
+C 359 g EJP
+C 360 g B;q
+C 361 g Cw%
+C 362 g Br@
+C 363 g CW~
+C 364 g C}?
+C 365 g CBk
+C 366 g ExP
+C 367 sfx Sword
+C 367 g HSm
+D 367 A
+C 368 g H%4
+C 369 g D:M
+C 370 g C0N
+C 371 g DtC
+U 371 A
+C 372 g C`V
+C 373 g BTP
+C 374 g FU9
+C 375 g Etk
+C 376 g HtQ
+C 377 g C8X
+C 378 g nB
+C 379 g %z
+C 380 g D*
+C 381 g xg
+C 382 g _/
+C 383 g )z
+C 384 g Hx#
+C 385 g C1F
+C 386 g B{L
+C 387 g D3m
+C 388 g <U
+C 389 g GTm
+C 390 g E)H
+C 391 g EK(
+C 392 g FyJ
+C 393 g Gk$
+C 394 g G]H
+C 395 g BPG
+C 396 g B*|
+C 397 g a1
+C 398 g F#X
+C 399 g ;8
+C 400 g Ez=
+C 401 h 81 40
+C 401 g CkI
+D 401 Right
+C 402 h 82 40
+C 402 g Hgf
+C 403 h 84 40
+C 403 g OY
+C 404 h 85 40
+C 404 g C`;
+C 405 h 87 40
+C 405 g Fv_
+C 406 sfx Bomb placed
+C 406 g BoA
+D 406 B
+C 407 g BuG
+C 408 g F^1
+C 409 g D@V
+C 410 g GYX
+U 410 Right
+C 411 g B2(
+C 412 g F>:
+U 412 B
+C 413 g FDl
+C 414 g Dji
+C 415 g DQ8
+C 416 g Cnq
+C 417 g DxJ
+C 418 g F~H
+C 419 g G/o
+C 420 g E?y
+C 421 g By4
+C 422 g GGw
+C 423 g G,a
+C 424 g HhU
+C 425 h 86 40
+C 425 g H$c
+D 425 Left
+C 426 h 85 40
+C 426 g D$V
+C 427 h 83 40
+C 427 g E7t
+C 428 h 82 40
+C 428 g Cbt
+D 428 Down
+C 429 h 80 40
+C 429 g CW#
+C 430 h 80 41
+C 430 g Ck@
+C 431 h 80 42
+C 431 g HRy
+C 432 h 80 44
+C 432 g C@s
+C 433 h 80 45
+C 433 g GPr
+C 434 h 80 47
+C 434 g C(l
+C 435 h 80 48
+C 435 g Cv?
+C 436 h 80 49
+C 436 g HRw
+C 437 h 80 4a
+C 437 g 1/
+C 438 h 80 4c
+C 438 g GdT
+U 438 Down
+C 439 h 80 4d
+C 439 g Gcq
+C 440 h 80 4f
+C 440 g Dd(
+C 441 h 80 50
+C 441 g HN9
+C 442 h 7f 50
+C 442 g Ch:
+C 443 h 7e 50
+C 443 g E8<
+C 444 h 7d 50
+C 444 g (g
+C 445 h 7b 50
+C 445 g }X
+C 446 h 7a 50
+C 446 g B.h
+C 447 h 78 50
+C 447 g Fb2
+C 448 h 77 50
+C 448 g E&.
+C 449 h 76 50
+C 449 g 0,
+C 450 h 75 50
+C 450 g HS$
+C 451 h 73 50
+C 451 g B]S
+C 452 h 72 50
+C 452 g E5n
+C 453 h 70 50
+C 453 g HM*
+C 454 h 6f 50
+C 454 g Zp
+C 455 sfx Bomb blast
+C 455 sfx Enemy is hit
+C 455 h 6e 50
+C 455 g E<R
+C 456 h 6d 50
+C 456 g F<W
+C 457 h 6b 50
+C 457 g E]!
+C 458 h 6a 50
+C 458 g Czu
+C 459 h 68 50
+C 459 g FO$
+C 460 h 67 50
+C 460 g Fe?
+C 461 h 66 50
+C 461 g D@Z
+C 462 sfx Enemy dies
+C 462 h 65 50
+C 462 g FOG
+C 463 h 63 50
+C 463 g E)g
+C 464 h 62 50
+C 464 g FQZ
+C 465 h 60 50
+C 465 g GP8
+C 466 g SS
+U 466 Left
+C 467 g C%s
+C 468 g Hhk
+C 469 g DNo
+C 470 g BD9
+C 471 g [(
+C 472 g G5C
+C 473 g CG_
+C 474 enemy died Stalfos (L1)
+C 474 g DnP
+C 475 g +h
+C 476 g Ge$
+C 477 g CIW
+C 478 g E#3
+C 479 g GB4
+C 480 g F5!
+C 481 g HZp
+C 482 g E#
+C 483 g r,
+C 484 g FY6
+C 485 g B@t
+C 486 g FXT
+C 487 g Ec/
+C 488 g B8)
+C 489 g DeC
+C 490 g Em[
+C 491 g fx
+C 492 g Fzq
+C 493 g FGv
+C 494 g Bg}
+C 495 g fo
+C 496 g ,J
+C 497 g F:>
+C 498 g Cpm
+C 499 g Eju
+C 500 g G{d
+C 501 g CDJ
+C 502 g H=U
+C 503 g G?G
+C 504 g E.D
+C 505 g GZ+
+C 506 g Byw
+C 507 g H1o
+C 508 g CFv
+C 509 g H!{
+C 510 g D(c
+C 511 g Cux
+C 512 g CYD
+C 513 g E&|
+C 514 g FC3
+C 515 g wo
+C 516 g DLV
+C 517 g GZx
+C 518 g BX~
+C 519 g E(F
+C 520 g E)k
+C 521 g CB{
+C 522 g dt
+C 523 g E{Y
+Q 524 3

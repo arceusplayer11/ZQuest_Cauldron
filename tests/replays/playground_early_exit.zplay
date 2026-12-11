@@ -1,3 +1,96 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:69a8736dad867879ab7de96e5df87828e7f3b14980010d03b9bcac89e353fc65
-size 1370
+M debug true
+M frames 80
+M length 79
+M qst playground.qst
+M qst_hash 9506D7C373EFDB4887E76825AAB77E35
+M script_trace true
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 6
+M sync_rng true
+M test_mode true
+M time_created Sat Jan 21 08:37:54 2023
+M time_updated Wed Mar 12 17:01:59 2025
+M uuid add59cb7-e171-4ff6-94d4-c5add75a1a2d
+M version latest
+M zc_version_created 2.55.0 Nightly (Alpha 111/112)
+M zc_version_updated 2.55.8
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1674319074
+R 0 2 257 1972847226
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=6
+C 0 h 80 50
+C 0 g Dv?
+C 1 g B5R
+C 2 g Ki
+C 3 g Fbw
+C 4 g HUU
+C 5 g Eo}
+C 6 g D_D
+C 7 g Cc[
+C 8 g B*,
+C 9 g /`
+C 10 g Ep(
+C 11 g HNa
+C 12 g Bkb
+C 13 g Chx
+C 14 g C_*
+C 15 g E,M
+C 16 g Di0
+C 17 g HP:
+C 18 g GRH
+C 19 g G,?
+C 20 g Evk
+C 21 g HJ%
+C 22 g C;;
+C 23 g HH|
+C 24 g F^y
+C 25 g DM
+C 26 g G@[
+C 27 g CXP
+C 28 g G|c
+C 29 g CBm
+C 30 g Hp)
+C 31 g D_e
+C 32 g %K
+C 33 g CC7
+C 34 g Hpr
+C 35 g BG`
+C 36 g G^x
+C 37 g C*G
+C 38 g F=Z
+C 39 g Fv7
+C 40 g GbL
+C 41 g Djs
+C 42 g HUR
+C 43 g GC/
+C 44 g R4
+C 45 g Hl6
+C 46 g FH)
+C 47 g DbS
+C 48 g Bo/
+C 49 g DhF
+C 50 g B3P
+C 51 g E^X
+C 52 g Us
+C 53 g Er^
+C 54 g D;|
+C 55 g E3?
+C 56 g Fo&
+C 57 g GA3
+C 58 g Fn<
+C 59 g F,9
+C 60 g Cl{
+C 61 g FI+
+C 62 g >=
+C 63 g HwA
+C 64 g Crk
+C 65 g EpC
+C 66 trace: id: 0
+C 66 trace: id: 1
+C 66 trace: x: 1
+C 66 g BF)
+Q 80 3

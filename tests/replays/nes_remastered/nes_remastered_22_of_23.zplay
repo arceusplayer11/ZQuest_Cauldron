@@ -1,3 +1,887 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7680d0d237e626786ddb11f652ab37e61cdebd4c821102f226d6c1ddedd4d33e
-size 11655
+M author NightmareJames
+M debug true
+M frames 829
+M length 874
+M next nes_remastered_23_of_23.zplay
+M parent_replay_frame_offset 695392
+M qst nes_remastered.qst
+M sav nes_remastered_22_of_23.sav
+M sync_rng true
+M time_created Sun Oct 30 01:40:44 2022
+M time_updated Sat Mar  2 22:47:21 2024
+M version 2
+M zc_version_updated 3.0.0-prerelease.43+2024-02-26.local
+C 0 init_game
+R 0 0 1 1667239743
+R 0 2 257 53725663
+C 0 dmap=0 Overworld Normal
+C 0 scr=119
+C 0 h 78 50
+C 0 g C60
+C 1 g G,i
+D 25 Right
+C 26 h 79 50
+C 26 g J<
+C 27 h 7a 50
+C 27 g FE^
+C 28 h 7c 50
+C 28 g Fla
+C 29 h 7d 50
+C 29 g ,;
+C 30 h 7f 50
+C 30 g CS$
+C 31 h 80 50
+C 31 g H)Q
+C 32 h 81 50
+C 32 g FA`
+C 33 h 82 50
+C 33 g CE1
+C 34 h 84 50
+C 34 g D}O
+C 35 h 85 50
+C 35 g Feg
+C 36 h 87 50
+C 36 g E?r
+C 37 h 88 50
+C 37 g GHc
+C 38 h 89 50
+C 38 g E1,
+C 39 h 8a 50
+C 39 g ^B
+C 40 h 8c 50
+C 40 g ESY
+C 41 h 8d 50
+C 41 g B_(
+C 42 h 8f 50
+C 42 g GK)
+C 43 h 90 50
+C 43 g Gbm
+C 44 h 91 50
+C 44 g FBx
+C 45 h 92 50
+C 45 g BA>
+C 46 h 94 50
+C 46 g EFG
+C 47 h 95 50
+C 47 g Cz`
+C 48 h 97 50
+C 48 g G*o
+C 49 h 98 50
+C 49 g C,i
+C 50 h 99 50
+C 50 g D)2
+C 51 h 9a 50
+C 51 g F(G
+C 52 h 9c 50
+C 52 g CuO
+C 53 h 9d 50
+C 53 g G?m
+C 54 h 9f 50
+C 54 g H=4
+C 55 h a0 50
+C 55 g DNh
+C 56 h a1 50
+C 56 g BcN
+C 57 h a2 50
+C 57 g Fa!
+C 58 h a4 50
+C 58 g EGK
+C 59 h a5 50
+C 59 g BtS
+C 60 h a7 50
+C 60 g qn
+C 61 h a8 50
+C 61 g EkM
+C 62 h a9 50
+C 62 g GTG
+C 63 h aa 50
+C 63 g Eeq
+C 64 h ac 50
+C 64 g Gw1
+C 65 h ad 50
+C 65 g F*S
+C 66 h af 50
+C 66 g E:?
+C 67 h b0 50
+C 67 g BaX
+C 68 h b1 50
+C 68 g !?
+C 69 h b2 50
+C 69 g D$c
+C 70 h b4 50
+C 70 g Fcd
+C 71 h b5 50
+C 71 g FTH
+C 72 h b7 50
+C 72 g *T
+C 73 h b8 50
+C 73 g HKr
+C 74 h b9 50
+C 74 g CG9
+C 75 h ba 50
+C 75 g H]9
+C 76 h bc 50
+C 76 g Da~
+C 77 h bd 50
+C 77 g GEg
+C 78 h bf 50
+C 78 g B<>
+C 79 h c0 50
+C 79 g 2s
+C 80 h c1 50
+C 80 g C&R
+C 81 h c2 50
+C 81 g FyA
+C 82 h c4 50
+C 82 g CRK
+C 83 h c5 50
+C 83 g BS)
+C 84 h c7 50
+C 84 g Hn+
+C 85 h c8 50
+C 85 g BvN
+C 86 h c9 50
+C 86 g EAH
+C 87 h ca 50
+C 87 g Gi~
+C 88 h cc 50
+C 88 g HHW
+C 89 h cd 50
+C 89 g E|"
+C 90 h cf 50
+C 90 g G}l
+C 91 h d0 50
+C 91 g GC2
+C 92 h d1 50
+C 92 g El)
+C 93 h d2 50
+C 93 g El>
+C 94 h d4 50
+C 94 g CDr
+C 95 h d5 50
+C 95 g Gnt
+C 96 h d7 50
+C 96 g C]b
+C 97 h d8 50
+C 97 g Eks
+C 98 h d9 50
+C 98 g Ew^
+C 99 h da 50
+C 99 g p@
+C 100 h dc 50
+C 100 g FGg
+C 101 h dd 50
+C 101 g BE]
+C 102 h df 50
+C 102 g Fwn
+C 103 h e0 50
+C 103 g F=F
+C 104 h e1 50
+C 104 g GTk
+C 105 h e2 50
+C 105 g Y#
+C 106 h e4 50
+C 106 g Hct
+C 107 h e5 50
+C 107 g B[b
+C 108 h e7 50
+C 108 g DoE
+C 109 h e8 50
+C 109 g DC$
+C 110 h e9 50
+C 110 g E$/
+C 111 h ea 50
+C 111 g K
+C 112 h ec 50
+C 112 g F4q
+C 113 h ed 50
+C 113 g G)O
+C 114 h ef 50
+C 114 g B!p
+C 115 h f0 50
+C 115 g HDh
+C 116 scr=120
+R 116 0 257 1667239747
+C 116 trigger secrets scr=120
+C 116 g HOO
+C 117 g Bz~
+C 118 g ?I
+C 119 g BB)
+C 120 g D~9
+C 121 g `s
+C 122 g F^D
+C 123 g BGD
+C 124 g DL@
+C 125 g DV|
+C 126 g BNh
+C 127 g G%=
+C 128 g Esh
+C 129 g 5K
+C 130 g F3s
+C 131 g C#E
+C 132 g E5X
+C 133 g DG<
+C 134 g /^
+C 135 g HMJ
+C 136 g w1
+C 137 g 1Q
+C 138 g BLz
+C 139 g E%_
+C 140 g G89
+C 141 g Fpx
+C 142 g Gmo
+C 143 g FAF
+C 144 g Hjo
+C 145 g CH1
+C 146 g GRM
+C 147 g HI{
+C 148 g D8L
+C 149 g Fl[
+C 150 g G{4
+C 151 g BfW
+C 152 g G&V
+C 153 g C"Y
+C 154 g F~^
+C 155 g zC
+C 156 g T%
+C 157 g Bl*
+C 158 g Cy=
+C 159 g H$`
+C 160 g D%d
+C 161 g E!f
+C 162 g EmP
+C 163 g DgY
+C 164 g BY=
+C 165 g }
+C 166 g 58
+C 167 g FNw
+C 168 g FJ]
+C 169 g DN(
+C 170 g BYY
+C 171 g DTC
+C 172 g M9
+C 173 g CZ>
+C 174 g FJ@
+C 175 g B_N
+C 176 g F"2
+C 177 g Ch1
+C 178 g GEs
+C 179 g GF
+C 180 g H=C
+C 181 g EWG
+C 182 h 0 50
+C 183 h 1 50
+C 183 g EsQ
+C 184 h 2 50
+C 184 g C@9
+C 185 h 4 50
+C 185 g E61
+C 186 h 5 50
+C 186 g BqW
+C 187 h 7 50
+C 187 g Hnl
+C 188 h 8 50
+C 188 g F6_
+C 189 h 9 50
+C 189 g D0W
+C 190 h a 50
+C 190 g Dz.
+C 191 h c 50
+C 191 g d|
+C 192 h d 50
+C 192 g F)`
+C 193 h f 50
+C 193 g DKR
+C 194 h 10 50
+C 194 g 3+
+C 195 h 11 50
+C 195 g Fu)
+C 196 h 12 50
+C 196 g C+O
+C 197 h 14 50
+C 197 g F1{
+C 198 h 15 50
+C 198 g Emf
+C 199 h 17 50
+C 199 g G*W
+C 200 h 18 50
+C 200 g De^
+C 201 h 19 50
+C 201 g F13
+C 202 h 1a 50
+C 202 g 7D
+C 203 h 1c 50
+C 203 g 8#
+C 204 h 1d 50
+C 204 g GUv
+C 205 h 1f 50
+C 205 g Eto
+C 206 h 20 50
+C 206 g G~;
+C 207 h 21 50
+C 207 g G/k
+C 208 h 22 50
+C 208 g D3~
+C 209 h 24 50
+C 209 g Bp]
+C 210 h 25 50
+C 210 g B=@
+C 211 h 27 50
+C 211 g 0D
+C 212 h 28 50
+C 212 g GH;
+C 213 h 29 50
+C 213 g G1y
+C 214 h 2a 50
+C 214 g F5;
+C 215 h 2c 50
+C 215 g Bru
+C 216 h 2d 50
+C 216 g ,+
+C 217 h 2f 50
+C 217 g Gj[
+C 218 h 30 50
+C 218 g Cu(
+C 219 h 31 50
+C 219 g G|u
+C 220 h 32 50
+C 220 g 2]
+C 221 h 34 50
+C 221 g FDV
+C 222 h 35 50
+C 222 g GrV
+C 223 h 37 50
+C 223 g CEU
+C 224 h 38 50
+C 224 g cA
+D 224 Down
+C 225 h 38 51
+C 225 g Hk<
+C 226 h 38 52
+C 226 g Ca^
+U 226 Right
+C 227 h 38 54
+C 227 g EZp
+C 228 h 38 55
+C 228 g Cm>
+C 229 h 38 57
+C 229 g 0b
+C 230 h 38 58
+C 230 g H=<
+C 231 h 38 59
+C 231 g B:3
+C 232 h 38 5a
+C 232 g F;P
+C 233 h 38 5c
+C 233 g 7U
+C 234 h 38 5d
+C 234 g Gmk
+C 235 h 38 5f
+C 235 g BL>
+C 236 h 38 60
+C 236 g Bh0
+C 237 h 38 61
+C 237 g F%)
+C 238 h 38 62
+C 238 g EHH
+C 239 h 38 64
+C 239 g {_
+C 240 h 38 65
+C 240 g G0Z
+C 241 h 38 67
+C 241 g CXa
+C 242 h 38 68
+C 242 g E"U
+C 243 h 38 69
+C 243 g D@6
+C 244 h 38 6a
+C 244 g C`7
+C 245 h 38 6c
+C 245 g ;;
+U 245 Down
+C 247 g HA:
+C 249 g CA;
+C 251 g C++
+C 253 g GX[
+C 255 g H$9
+D 255 Right
+C 256 h 38 6d
+C 256 g CR_
+C 257 h 38 6f
+C 257 g DF?
+C 258 h 38 70
+C 258 g F(9
+C 259 h 39 70
+C 259 g C+m
+C 260 h 3a 70
+C 260 g E!
+C 261 h 3c 70
+C 261 g F_3
+D 261 Up
+C 262 h 3d 70
+C 262 g F3h
+U 262 Right
+C 263 h 3f 70
+C 263 g Fi`
+C 264 h 40 70
+C 264 g CkZ
+C 265 h 40 6f
+C 265 g EFy
+C 266 h 40 6e
+C 266 g )_
+C 267 h 40 6d
+C 267 g C}^
+C 268 h 40 6b
+C 268 g Hc!
+C 269 h 40 6a
+C 269 g D[y
+C 270 h 40 68
+C 270 g FI]
+C 271 h 40 67
+C 271 g B,E
+C 272 h 40 66
+C 272 g Ewy
+C 273 h 40 65
+C 273 g H;C
+C 274 h 40 63
+C 274 g BdS
+C 275 h 40 62
+C 275 g H4I
+C 276 dmap=0 Overworld Normal
+C 276 scr=128
+R 276 0 257 1667239750
+C 276 trigger secrets scr=128
+C 276 h 70 98
+C 276 g H#X
+U 276 Up
+C 277 g FjB
+C 278 g E=h
+C 282 g DM~
+C 283 g C!<
+C 284 g H(:
+C 288 g H$m
+C 289 g C${
+C 290 g eW
+C 291 g CpV
+C 293 g DO@
+C 294 g F3E
+C 295 g B1p
+C 296 sfx Message
+C 297 g CJ;
+C 300 g HzL
+C 301 g nQ
+C 302 sfx Message
+C 303 g O
+C 306 g GVY
+C 307 g H1"
+C 308 sfx Message
+C 309 g BFQ
+C 312 g F3J
+C 313 g EEJ
+C 314 sfx Message
+C 317 g Bg+
+C 318 g &*
+C 319 g ([
+C 320 sfx Message
+C 321 g FO4
+C 324 g H!p
+C 325 g D_k
+C 326 sfx Message
+C 327 g B@)
+C 330 g BEM
+C 331 g Cxr
+C 332 sfx Message
+C 333 g B+E
+C 336 g Ebb
+C 337 g BX(
+C 338 sfx Message
+C 339 g D+]
+C 341 g Gel
+C 342 g BHX
+C 343 g DSE
+C 344 sfx Message
+C 345 g F|:
+C 348 g Dfq
+D 348 A
+C 349 g 2*
+C 350 sfx Message
+C 351 g Hge
+C 354 g GHz
+C 355 g D_t
+C 356 sfx Message
+C 357 g Be,
+C 360 g C,n
+C 361 g B_D
+C 362 sfx Message
+C 363 g B5L
+C 365 g B,/
+C 366 g FAN
+C 367 g Chq
+C 368 sfx Message
+C 372 g D%X
+C 373 g B5L
+C 374 sfx Message
+C 375 g EoD
+C 378 g FjW
+U 378 A
+C 379 g EJ^
+C 380 sfx Message
+C 381 g HkS
+C 384 g c2
+C 385 g Ce!
+C 386 sfx Message
+C 387 g E,1
+C 389 g D?M
+C 390 g :e
+C 391 g E!$
+C 392 sfx Message
+C 393 g DPp
+C 396 g Dts
+C 397 g G:d
+C 398 sfx Message
+C 399 g BN`
+C 402 g Hti
+C 403 g h2
+C 404 sfx Message
+D 404 Up
+C 405 g G`w
+C 408 g H1x
+C 409 g B>"
+C 410 sfx Message
+C 411 g BBT
+C 413 g Cjn
+C 414 g Hid
+C 415 g Bch
+C 416 sfx Message
+C 417 g P5
+C 420 g CHH
+C 421 g @B
+C 422 sfx Message
+C 423 g HNg
+C 426 g HPd
+C 427 g Hm!
+C 428 sfx Message
+C 429 g D]b
+C 432 g Bst
+C 433 g Ep[
+C 434 sfx Message
+C 435 g C?o
+C 437 g :z
+C 438 g BI}
+C 439 g Dl[
+C 440 sfx Message
+C 441 g Cx#
+C 444 g FOF
+C 445 g E;7
+C 446 sfx Message
+C 447 h 70 97
+C 447 g DBA
+C 448 h 70 96
+C 448 g B2c
+C 449 h 70 95
+C 449 g Cv2
+C 450 h 70 93
+C 450 g FK|
+C 451 h 70 92
+C 451 g CDb
+C 452 h 70 90
+C 452 g DYo
+C 453 h 70 8f
+C 453 g k1
+C 454 h 70 8e
+C 454 g s%
+C 455 h 70 8d
+C 455 g Ct"
+C 456 h 70 8b
+C 456 g BD>
+C 457 h 70 8a
+C 457 g F7>
+C 458 h 70 88
+C 458 g GvT
+C 459 h 70 87
+C 459 g F|^
+C 460 h 70 86
+C 460 g HCX
+C 461 h 70 85
+C 461 g DH4
+C 462 h 70 83
+C 462 g DO+
+C 463 h 70 82
+C 463 g BBN
+C 464 h 70 80
+C 464 g GHA
+C 465 h 70 7f
+C 465 g sL
+C 466 h 70 7e
+C 466 g Hrz
+C 467 h 70 7d
+C 467 g Hgy
+C 468 h 70 7b
+C 468 g Cip
+C 469 h 70 7a
+C 469 g B9C
+C 470 h 70 78
+C 470 g E%<
+C 471 h 70 77
+C 471 g ETf
+C 472 h 70 76
+C 472 g E6{
+C 473 h 70 75
+C 473 g GJ<
+C 474 h 70 73
+C 474 g ,O
+C 475 h 70 72
+C 475 g GTN
+C 476 h 70 70
+C 476 g Qz
+C 477 h 70 6f
+C 477 g C_8
+C 478 h 70 6e
+C 478 g H.H
+C 479 h 70 6d
+C 479 g Gxe
+C 480 h 70 6b
+C 480 g CIR
+C 481 h 70 6a
+C 481 g DU,
+C 482 h 70 68
+C 482 g Edb
+C 483 h 70 67
+C 483 g E*N
+C 484 h 70 66
+C 484 g KB
+C 485 h 70 65
+C 485 g FAv
+C 486 h 70 63
+C 486 g G9^
+C 487 h 70 62
+C 487 g Csc
+C 488 h 70 60
+C 488 g FhC
+C 489 h 70 5f
+C 489 g GTv
+C 490 h 70 5e
+C 490 g G#R
+U 490 Up
+C 492 g CWQ
+D 492 Left
+C 493 h 70 5f
+C 493 g Cc+
+C 494 h 70 60
+C 494 g HQj
+C 495 h 6f 60
+C 495 g DC"
+C 496 h 6e 60
+C 496 g G2=
+C 497 h 6d 60
+C 497 g EPs
+C 498 h 6b 60
+C 498 g Gl%
+C 499 h 6a 60
+C 499 g B#?
+C 500 h 68 60
+C 500 g gJ
+C 501 h 67 60
+C 501 g De(
+C 502 h 66 60
+C 502 g FOA
+C 503 h 65 60
+C 503 g GRR
+C 504 h 63 60
+C 504 g CsL
+C 505 h 62 60
+C 505 g y;
+C 506 h 60 60
+C 506 g Ce2
+C 507 h 5f 60
+C 507 g oH
+C 508 h 5e 60
+C 508 g D(T
+C 509 h 5d 60
+C 509 g Eij
+C 510 h 5b 60
+C 510 g lK
+C 511 h 5a 60
+C 511 g Eb;
+C 512 getitem Potion 2 (Red)
+C 512 sfx Item pickup 2
+C 512 sfx Item fanfare
+C 512 sfx Message
+C 512 h 58 60
+C 512 g G7x
+C 513 g B&Y
+C 514 sfx Message
+C 514 g `V
+C 515 g B<H
+C 516 sfx Message
+C 516 g DX=
+C 517 g HR/
+U 517 Left
+C 518 sfx Message
+C 518 g G`^
+C 519 g Dn)
+C 520 sfx Message
+C 520 g GN[
+C 521 g G{>
+C 522 sfx Message
+C 522 g ~2
+C 523 g E,@
+C 524 sfx Message
+C 524 g F1~
+C 525 g Fsd
+C 526 sfx Message
+C 526 g H*Q
+C 527 g G60
+C 528 sfx Message
+C 528 g F6m
+C 529 g C&P
+C 530 sfx Message
+C 530 g HQ*
+C 531 g B@W
+C 532 sfx Message
+C 532 g F&=
+C 533 g F=r
+C 534 sfx Message
+C 534 g D!=
+C 535 g C4K
+C 536 sfx Message
+C 536 g HP.
+C 537 g Hw2
+C 538 sfx Message
+C 538 g BY[
+C 539 g H)U
+C 540 sfx Message
+C 540 g Hka
+C 541 g ~&
+C 542 sfx Message
+C 542 g E/k
+C 543 g D2G
+C 544 sfx Message
+C 544 g HWi
+C 545 g <~
+C 546 sfx Message
+C 546 g tk
+D 546 Start
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 sfx Message
+C 547 g Da?
+U 547 Start
+C 548 g DC$
+C 549 g HU"
+C 557 g DC$
+C 565 g HU"
+D 571 Start
+C 572 g D"L
+U 572 Start
+C 573 g EGX
+C 574 g D"L
+C 575 g EGX
+C 576 g D"L
+C 577 g B.B
+C 578 g Gi
+C 579 g FxO
+C 580 g Gi
+C 581 g FxO
+C 582 g Gi
+C 583 g BJN
+C 584 g D"L
+C 585 g EGX
+C 586 g D"L
+C 587 g EGX
+C 588 g D"L
+C 589 g B.B
+C 590 g Gi
+C 591 g FxO
+C 592 g Gi
+C 593 g FxO
+C 594 g Gi
+C 595 g BJN
+C 596 g D"L
+C 597 g EGX
+C 598 g D"L
+C 599 g EGX
+C 600 g D"L
+C 601 g B.B
+C 602 g Gi
+C 603 enemy died Ama
+C 603 g FxO
+C 607 g BJN
+C 608 g EGX
+C 613 g B.B
+C 614 g FxO
+C 619 g BJN
+C 620 g EGX
+C 625 g B.B
+C 626 g FxO
+C 631 g BJN
+C 632 g EGX
+C 637 g B.B
+C 638 g FxO
+C 643 g BJN
+C 644 g EGX
+C 649 g B.B
+C 650 g FxO
+C 655 g BJN
+C 656 g EGX
+C 661 g B.B
+C 662 g FxO
+C 667 g Bx/
+C 668 g D1D
+C 673 g D5m
+C 674 g D54
+C 679 g Bx/
+C 680 g D1D
+C 685 g D5m
+C 686 g D54
+C 691 g Bx/
+C 692 g D1D
+Q 694 1
+C 694 g CHc
+D 694 Start
+C 697 g E}}
+U 702 Start
+D 716 Down
+C 717 sfx Shield is hit
+C 717 g C[A
+U 723 Down
+D 764 Start
+C 768 g HOA
+U 770 Start
+C 772 g C[A
+C 776 g HOA
+C 780 g C[A
+C 784 g HOA
+C 788 g C[A
+C 792 g HOA
+C 796 g C[A
+C 800 g HOA
+C 804 g C[A
+C 808 g HOA
+C 812 g C[A
+C 816 g HOA
+C 820 g C[A
+C 824 g HOA
+C 828 g C[A
+C 829 game_over selection made
+C 829 game_over
+C 829 save game

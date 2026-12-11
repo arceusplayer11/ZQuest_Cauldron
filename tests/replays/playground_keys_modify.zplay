@@ -1,3 +1,378 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9734db067e494756db2e3565aae3ae5cc9898e1014ff518857db91125dbf2780
-size 4932
+M author Connor
+M debug true
+M frames 443
+M length 361
+M qst playground.qst
+M qst_hash 9506D7C373EFDB4887E76825AAB77E35
+M starting_dmap 0
+M starting_retsqr 0
+M starting_scr 18
+M sync_rng true
+M test_mode true
+M time_created Sat Jul  8 22:36:39 2023
+M time_updated Wed Mar 12 17:01:59 2025
+M uuid 96e90db2-cd67-4c85-a9f6-03bf3ba9e0ba
+M version latest
+M zc_version_created 2.55.0 Nightly (Alpha 114/115)
+M zc_version_updated 2.55.8
+K 0 84 85 82 83 26 24 67 17 23 75 1 19 4 3
+C 0 init_game
+R 0 0 1 1688880999
+R 0 2 257 1987409151
+C 0 getitem Shield 1 (Small)
+C 0 dmap=0
+C 0 scr=18
+C 0 h 80 50
+C 0 g Dv?
+C 1 g B5R
+C 2 g HA?
+C 3 g k
+C 4 g DgP
+C 5 g C"K
+C 6 g {p
+C 7 g D7q
+C 8 g E</
+C 9 g Dk[
+C 10 g F=&
+C 11 g By<
+C 12 g FJP
+C 13 g E!R
+C 14 g Ea<
+C 15 g DH;
+C 16 g J&
+C 17 g Lt
+C 18 g EIo
+C 19 g HTP
+C 20 g D7*
+C 21 g B<Y
+C 22 g @&
+C 23 g E{8
+C 24 g l#
+C 25 g FqH
+C 26 g H3e
+C 27 g !C
+C 28 g E<|
+C 29 g Ci"
+C 30 g FPO
+C 31 g D+u
+C 32 g B.Q
+C 33 g WI
+C 34 g HwR
+C 35 g bs
+C 36 g Cq"
+C 37 g EyS
+C 38 g D^L
+C 39 g B)/
+C 40 g CVQ
+C 41 g DHs
+C 42 g Bi^
+C 43 g Dd/
+C 44 g FLL
+C 45 g G]7
+C 46 g EL
+C 47 g BwM
+C 48 g D~K
+C 49 g HFR
+C 50 g FVD
+C 51 g E18
+C 52 g HeT
+C 53 g E]Y
+C 54 g DL|
+C 55 g Fgn
+C 56 g HK[
+C 57 g GFL
+C 58 g DF#
+C 59 g C"f
+C 60 g FGd
+C 61 g HYJ
+C 62 g Hk|
+C 63 g GK*
+C 64 g Fc2
+C 65 g Cvj
+C 66 g HxP
+C 96 h 82 50
+C 96 g FWu
+D 96 Right
+C 97 h 83 50
+C 97 g Hk|
+C 98 h 85 50
+C 98 g Hc5
+C 99 h 86 50
+C 99 g E9_
+C 100 h 88 50
+C 100 g E_S
+C 101 h 89 50
+C 101 g B<C
+C 102 h 8b 50
+C 102 g B}^
+C 103 h 8c 50
+C 103 g G`^
+C 104 h 8e 50
+C 104 g DoJ
+C 105 h 8f 50
+C 105 g H]g
+C 106 h 91 50
+C 106 g F*n
+C 107 h 92 50
+C 107 g BNk
+C 108 h 94 50
+C 108 g EF)
+C 109 h 95 50
+C 109 g CA4
+C 110 h 97 50
+C 110 g C7)
+C 111 h 98 50
+C 111 g DK]
+C 112 h 9a 50
+C 112 g GQe
+C 113 h 9b 50
+C 113 g CmN
+C 114 h 9d 50
+C 114 g C`C
+C 115 h 9e 50
+C 115 g EXq
+C 116 h a0 50
+C 116 g D/
+C 117 h a1 50
+C 117 g BSn
+C 118 h a3 50
+C 118 g Hzo
+C 119 h a4 50
+C 119 g Ejf
+C 120 h a6 50
+C 120 g H*T
+C 121 h a7 50
+C 121 g D/y
+U 122 Right
+D 148 B
+D 148 Ex4
+U 151 Ex4
+U 159 B
+X 172 PlayerData items[5]=1
+C 172 getitem Sword 1 (Wooden)
+C 172 g Ek9
+D 186 B
+U 192 B
+D 204 A
+U 212 A
+C 275 h a7 52
+C 275 g Bsa
+D 275 Down
+C 276 h a7 53
+C 276 g HP7
+C 277 h a7 55
+C 277 g SS
+C 278 h a7 56
+C 278 g B+G
+C 279 h a7 58
+C 279 g BE
+C 280 h a7 59
+C 280 g G}P
+C 281 h a7 5b
+C 281 g C<b
+C 282 h a7 5c
+C 282 g 9c
+C 283 h a7 5e
+C 283 g V~
+D 283 A
+U 284 Down
+U 293 A
+C 303 h a9 5e
+C 303 g HT1
+D 303 Right
+C 304 h aa 5e
+C 304 g BA#
+C 305 h ac 5e
+C 305 g Fk$
+C 306 h ad 5e
+C 306 g )t
+C 307 h af 5e
+C 307 g Ddg
+C 308 h b0 5e
+C 308 g Fhh
+C 309 h b2 5e
+C 309 g F%|
+C 310 h b3 5e
+C 310 g G=C
+C 311 h b5 5e
+C 311 g zP
+C 312 h b6 5e
+C 312 g Ehi
+C 313 h b7 5c
+C 313 g GdJ
+D 313 Up
+C 314 h b7 5b
+C 314 g Df^
+U 314 Right
+C 315 h b7 59
+C 315 g CGr
+C 316 h b7 58
+C 316 g COR
+C 317 h b7 56
+C 317 g Dj.
+C 318 h b7 55
+C 318 g DA|
+C 319 h b7 53
+C 319 g JO
+C 320 h b7 52
+C 320 g G]E
+C 321 h b7 50
+C 321 g E(,
+C 322 h b7 4f
+C 322 g Fy~
+C 323 h b7 4d
+C 323 g HIE
+C 324 h b7 4c
+C 324 g E=!
+C 325 h b7 4a
+C 325 g h]
+C 326 h b7 49
+C 326 g B%j
+C 327 h b7 47
+C 327 g C4k
+C 328 h b7 46
+C 328 g Go?
+C 329 h b7 44
+C 329 g B>9
+C 330 h b7 43
+C 330 g Gj9
+C 331 h b7 41
+C 331 g HpG
+C 332 h b7 40
+C 332 g tC
+C 333 h b7 3e
+C 333 g B.(
+U 334 Up
+D 334 A
+C 359 h b6 3e
+C 359 g Hu1
+D 359 Left
+C 360 h b4 3e
+C 360 g Bc4
+C 361 h b3 3e
+C 361 g DwU
+C 362 h b1 3e
+C 362 g D,o
+C 363 h b0 3e
+C 363 g FP}
+C 364 h ae 3e
+C 364 g E[}
+C 365 h ad 3e
+C 365 g Elo
+C 366 h ab 3e
+C 366 g HBP
+C 367 h aa 3e
+C 367 g F`X
+C 368 h a9 40
+C 368 g HZv
+D 368 Down
+C 369 h a7 41
+C 369 g DG|
+C 370 h a7 42
+C 370 g F|w
+U 370 Left
+C 371 h a7 44
+C 371 g O^
+C 372 h a7 45
+C 372 g ]}
+C 373 h a7 47
+C 373 g FBF
+C 374 h a7 48
+C 374 g Hz[
+C 375 h a7 4a
+C 375 g F{X
+C 376 h a7 4b
+C 376 g B4]
+C 377 h a7 4d
+C 377 g DPI
+U 377 A
+C 378 h a7 4e
+C 378 g C6R
+C 379 h a7 50
+C 379 g H/!
+C 380 h a7 51
+C 380 g DY~
+C 381 h a7 53
+C 381 g HP7
+C 382 h a7 54
+C 382 g DK&
+D 382 A
+C 383 h a7 56
+C 383 g E^t
+C 384 h a7 57
+C 384 g F,J
+C 385 h a7 59
+C 385 g B9s
+C 386 h a7 5a
+C 386 g F*J
+C 387 h a7 5c
+C 387 g Cm9
+C 388 h a7 5d
+C 388 g Ew,
+C 389 h a7 5f
+C 389 g d#
+C 390 h a7 60
+C 390 g CeU
+C 391 h a7 62
+C 391 g Gs2
+C 392 h a7 63
+C 392 g D/W
+C 393 h a7 65
+C 393 g E3*
+C 394 h a7 66
+C 394 g >g
+C 395 h a7 68
+C 395 g D[b
+U 395 A
+C 396 h a7 69
+C 396 g C?0
+C 397 h a7 6b
+C 397 g DQ0
+C 398 h a7 6c
+C 398 g bA
+C 399 h a7 6e
+C 399 g =#
+C 400 h a7 6f
+C 400 g HnU
+C 401 h a7 71
+C 401 g EfB
+C 402 h a7 72
+C 402 g H(C
+C 403 h a7 74
+C 403 g HYS
+C 404 h a7 75
+C 404 g BKF
+C 405 h a7 77
+C 405 g D}s
+C 406 h a7 78
+C 406 g GkF
+C 407 h a7 7a
+C 407 g ba
+C 408 h a7 7b
+C 408 g D!y
+C 409 h a7 7d
+C 409 g C_I
+U 410 Down
+C 413 h a9 7d
+C 413 g E=T
+D 413 Right
+C 414 h aa 7d
+C 414 g CX9
+C 415 h ac 7d
+C 415 g o(
+C 416 h ad 7d
+C 416 g C=s
+C 417 h af 7d
+C 417 g C/+
+C 418 h b0 7d
+C 418 g D^7
+C 419 h b2 7d
+C 419 g Di6
+C 420 h b3 7d
+C 420 g B5A
+C 421 h b5 7d
+C 421 g F8~
+C 422 h b6 7d
+C 422 g Fx|
+U 423 Right
+Q 443 3
